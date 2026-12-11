@@ -19,3 +19,48 @@ function enhance(t) { if (t._enh) return; const {head, body} = rowsOf(t); if (!h
 const scan = () => root.querySelectorAll('table').forEach(enhance);
 new MutationObserver(() => scan()).observe(root, {childList: true, subtree: true}); scan();
 })();
+
+// ---- Solo en móvil (pantallas de 700 px o menos): nada de esto actúa en PC.
+(() => {
+const root = document.querySelector('.ob'); if (!root) return;
+const MQ = window.matchMedia('(max-width: 700px)');
+const css = document.createElement('style');
+css.textContent = `@media (max-width: 700px){
+.ob .hrow{grid-template-columns:minmax(0,42%) minmax(0,1fr) auto !important}
+.ob .hrow .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ob .hrow .val{min-width:0}
+.ob .pt-sw{min-width:0;flex-basis:100%}
+.ob .pt-sw input{max-width:none;width:100%}
+.ob .tl button{min-width:7.5rem}
+.ob .ex-wrap{height:72vh !important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.ob .nn-cols{gap:26px !important;padding:0 8px !important}
+.ob .nn-col{width:calc(100vw - 64px) !important;scroll-snap-align:start}
+.ob .nn-it{font-size:13.5px;padding:6px 4px}
+.ob .nn-hint{display:block}
+.ob .pt-modal{left:6px !important;right:6px !important;width:auto !important;max-width:none !important}
+.ob table{font-size:12.5px}
+.ob .card{padding:12px}
+}
+.ob .nn-hint{display:none;font-size:11.5px;color:var(--color-fg-muted);margin:2px 0 6px}`;
+document.head.append(css);
+let busy = false;
+const fit = () => {
+  if (!MQ.matches || busy) return; busy = true;
+  try {
+    root.querySelectorAll('svg').forEach((s) => {
+      if (s.classList.contains('nn-svg') || s.hasAttribute('viewBox') || s.closest('.scroll')) return;
+      const w = +s.getAttribute('width'), h = +s.getAttribute('height');
+      const host = s.parentElement; if (!w || !h || !host) return;
+      const avail = host.clientWidth; if (!avail || w <= avail + 2) return;
+      s.setAttribute('viewBox', `0 0 ${w} ${h}`); s.setAttribute('width', '100%'); s.removeAttribute('height');
+      s.style.height = 'auto'; s.style.maxWidth = '100%'; s.style.display = 'block';
+    });
+    root.querySelectorAll('div').forEach((d) => { if (d.style.minWidth === '520px' && !d.closest('.scroll')) { const w = document.createElement('div'); w.className = 'scroll'; w.style.overflowX = 'auto'; d.before(w); w.append(d); } });
+    const ex = root.querySelector('.ex-wrap'); if (ex && !root.querySelector('.nn-hint')) { const h = document.createElement('div'); h.className = 'nn-hint'; h.textContent = 'Desliza a la izquierda o a la derecha para pasar de una capa a otra.'; ex.before(h); }
+  } finally { setTimeout(() => { busy = false; }, 0); }
+};
+let t = null; const sched = () => { clearTimeout(t); t = setTimeout(fit, 120); };
+new MutationObserver(sched).observe(root, {childList: true, subtree: true});
+MQ.addEventListener ? MQ.addEventListener('change', sched) : MQ.addListener(sched);
+sched();
+})();

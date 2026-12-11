@@ -1,0 +1,278 @@
+[
+ {
+  "ccaa": "Andalucía",
+  "presidente": "Juan Manuel Moreno Bonilla",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP",
+   "Vox"
+  ],
+  "n_consejerias": 13,
+  "presupuesto_anual_eur": 51597900000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://theobjective.com/espana/politica/2025-12-18/parlamento-andaluz-aprueba-presupuesto-2026/",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Third_government_of_Juanma_Moreno ; https://www.democrata.es/andalucia/en-directo-juanma-moreno-nuevo-gobierno-andaluz/",
+  "nota": "Aprobado 18-12-2025"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Jorge Azcón Navarro",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP",
+   "Vox"
+  ],
+  "n_consejerias": 9,
+  "presupuesto_anual_eur": 8546300921.43,
+  "anio_presupuesto": 2024,
+  "fuente": "https://laadministracionaldia.inap.es/noticia.asp?id=1240019",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Second_government_of_Jorge_Azcón ; https://www.elindependiente.com/espana/aragon/2026/05/06/nuevo-gobierno-aragon/amp/",
+  "nota": "Consolidado Ley 17/2023 (presupuesto 2024), prorrogado en 2025 y 2026; el de 2027 está en tramitación"
+ },
+ {
+  "ccaa": "Asturias",
+  "presidente": "Adrián Barbón Rodríguez",
+  "partido_presidente": "PSOE",
+  "partidos_gobierno": [
+   "PSOE",
+   "IU (Convocatoria por Asturies)"
+  ],
+  "n_consejerias": 10,
+  "presupuesto_anual_eur": 6872657299,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.iberley.es/legislacion/articulo-2-presupuestos-generales-2026-principado-asturias",
+  "fuente_gobierno": "https://transparencia.asturias.es/ast/gobierno/equipo-gobierno ; https://actualidad.asturias.es/documents/533407/0/2023_07_29+NP+Composicion+nuevo+gobierno.pdf",
+  "nota": "Ley 5/2025; créditos de la Administración del Principado y organismos (art. 2, entes a-c); no es el consolidado total con empresas y entes"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Marga Prohens Rigo",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 11,
+  "presupuesto_anual_eur": 7469000000,
+  "anio_presupuesto": 2025,
+  "fuente": "https://www.vozpopuli.com/espana/politica/prohens-aprueba-sus-segundos-presupuestos-con-el-voto-a-favor-de-vox.html",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Government_of_Marga_Prohens",
+  "nota": "Aprobado 09-07-2025; prorrogado en 2026"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Fernando Clavijo Batlle",
+  "partido_presidente": "CC",
+  "partidos_gobierno": [
+   "CC",
+   "PP",
+   "AHI"
+  ],
+  "n_consejerias": 12,
+  "presupuesto_anual_eur": 12491000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://rtvc.es/presupuesto-canarias-aumentara-7-2026-20-octubre-2025/ ; https://rtvc.es/presupuesto-canarias-2026-parlamento-de-canarias-16-diciembre-2025/",
+  "fuente_gobierno": "https://www3.gobiernodecanarias.org/noticias/2026/11/03/ ; https://www.gobiernodecanarias.org/principal/consejerias/ ; https://en.wikipedia.org/wiki/Second_government_of_Fernando_Clavijo",
+  "nota": "Cifra del proyecto (12.491 M); aprobado 16-12-2025 con enmiendas que reasignan 95 M"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "María José Sáenz de Buruaga Gómez",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 9,
+  "presupuesto_anual_eur": 3925000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.redaccionmedica.com/autonomias/20260427/aprobado-el-presupuesto-de-la-sanidad-cantabra-millones-un-mas/262074_0.amp.html",
+  "fuente_gobierno": "https://www.democrata.es/cantabria/agueeros-inaugurara-el-10-de-noviembre-en-el-parlamento-la-ronda-del-gobierno-para-explicar-los-presupuestos-de-2027/ ; https://www.democrata.es/cantabria/buruaga-justifica-la-remodelacion-de-su-gobierno-y-rechaza-que-responda-a-a-una-crisis/",
+  "nota": "Aprobado 27-04-2026 tras acuerdo PP-PRC"
+ },
+ {
+  "ccaa": "Castilla y León",
+  "presidente": "Alfonso Fernández Mañueco",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP",
+   "Vox"
+  ],
+  "n_consejerias": 11,
+  "presupuesto_anual_eur": 13150669634,
+  "anio_presupuesto": 2024,
+  "fuente": "https://vlex.es/vid/ley-5-2024-9-1043551122",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Third_government_of_Alfonso_Fernández_Mañueco ; https://www.moncloa.com/2026/06/13/gobierno-manueco-vox-castilla-leon-3384652/",
+  "nota": "Ley 5/2024 (Administración General incl. Cortes, instituciones y PAC); prorrogado en 2025 y 2026. Incluye la vicepresidencia segunda sin cartera"
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "presidente": "Emiliano García-Page Sánchez",
+  "partido_presidente": "PSOE",
+  "partidos_gobierno": [
+   "PSOE"
+  ],
+  "n_consejerias": 12,
+  "presupuesto_anual_eur": 12903400000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.castillalamancha.es/sites/default/files/documentos/archivosnoticias/20251021/proyecto_ley_presupuestos_clm_2026.pdf",
+  "fuente_gobierno": "https://www.castillalamancha.es/gobierno ; https://www.eldiario.es/castilla-la-mancha/politica/page-reforma-mitad-gobierno-nueva-portavoz-vicepresidente-cambio-igualdad_1_10363099.amp.html",
+  "nota": "Cifra del proyecto de ley 2026 (total); la ley aprobada puede diferir ligeramente"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Salvador Illa Roca",
+  "partido_presidente": "PSC",
+  "partidos_gobierno": [
+   "PSC"
+  ],
+  "n_consejerias": 16,
+  "presupuesto_anual_eur": 49162000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.catalannews.com/society-science/item/catalonia-approves-record-49bn-budget",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Government_of_Salvador_Illa",
+  "nota": "Aprobado ~02-07-2026 con apoyo de ERC y Comuns"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Juanfran Pérez Llorca",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 10,
+  "presupuesto_anual_eur": 33305000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.vozpopuli.com/espana/comunidad-valenciana/las-cortes-valencianas-aprueban-los-presupuestos-de-la-generalitat-para-2026-y-llorca-fortifica-su-mandato.html",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Government_of_Juanfran_Pérez_Llorca ; https://www.vozpopuli.com/espana/comunidad-valenciana/llorca-reordena-su-gobierno-y-crea-el-area-de-servicios-sociales-y-justicia-que-dirigira-nuria-martinez.html",
+  "nota": "Aprobado jul-2026 con apoyo de Vox (que no forma parte del Consell). Diez consellerías tras fusionar Servicios Sociales con Justicia (oct-2026); relevo pendiente de Susana Camarero (senadora)"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "María Guardiola Martín",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP",
+   "Vox"
+  ],
+  "n_consejerias": 10,
+  "presupuesto_anual_eur": 8853971896,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.boe.es/boe/dias/2026/08/17/pdfs/BOE-A-2026-17839.pdf",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Second_government_of_María_Guardiola",
+  "nota": "Ley 2/2026, de 3 de agosto; consolidado art. 2.13"
+ },
+ {
+  "ccaa": "Galicia",
+  "presidente": "Alfonso Rueda Valenzuela",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 12,
+  "presupuesto_anual_eur": 14240000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.eldebate.com/espana/galicia/20251216/aprobados-presupuestos-xunta-2026-voto-unico-pp_365991_amp.html",
+  "fuente_gobierno": "https://www.xunta.gal/es/conselleiros-do-goberno-galego ; https://en.wikipedia.org/wiki/Second_government_of_Alfonso_Rueda ; https://www.esdiario.com/galicia/261026/201329/rueda-remodela-xunta-fabiola-garcia-elecciones-29n-angeles-vazquez.html",
+  "nota": "Aprobado 16-12-2025"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Isabel Díaz Ayuso",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 9,
+  "presupuesto_anual_eur": 30663000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.vozpopuli.com/espana/madrid/el-gobierno-de-ayuso-saca-adelante-en-la-asamblea-los-presupuestos-de-la-comunidad-de-madrid-para-2026.html",
+  "fuente_gobierno": "https://www.comunidad.madrid/gobierno/institucion/equipo-gobierno ; https://en.wikipedia.org/wiki/Third_government_of_Isabel_Díaz_Ayuso",
+  "nota": "Aprobado dic-2025; la fuente no precisa si es consolidado"
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "presidente": "Fernando López Miras",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 9,
+  "presupuesto_anual_eur": 7941667980,
+  "anio_presupuesto": 2025,
+  "fuente": "https://www.boe.es/boe/dias/2025/08/05/pdfs/BOE-A-2025-16147.pdf",
+  "fuente_gobierno": "https://transparencia.carm.es/wres/transparencia/doc/Consejo_Gobierno/actas/2026_07_02_ActasCG.pdf ; https://www.vozpopuli.com/espana/murcia/lopez-miras-rearma-su-ejecutivo-isabel-ayala-asume-salud-y-joaquin-buendia-desembarca-en-agricultura.html",
+  "nota": "Ley 3/2025 (Administración General + organismos autónomos); prorrogado en 2026. n_consejerias cuenta 9 titulares verificados; Turismo, Cultura y Deportes quedó sin titular verificado tras la salida de Carmen Conesa (oct-2026)"
+ },
+ {
+  "ccaa": "Navarra",
+  "presidente": "María Chivite Navascués",
+  "partido_presidente": "PSN-PSOE",
+  "partidos_gobierno": [
+   "PSN-PSOE",
+   "Geroa Bai",
+   "Contigo-Zurekin"
+  ],
+  "n_consejerias": 13,
+  "presupuesto_anual_eur": 6741500000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://orain.eus/es/politica/2025/12/18/los-socios-sacan-adelante-los-presupuestos-navarra-2026-el-rechazo-upn-ppn-vox/",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Second_government_of_María_Chivite ; https://www.navarra.es/es/gobierno-de-navarra",
+  "nota": "Aprobado 18-12-2025 (la entradilla de la fuente dice 6.471 M, el cuerpo 6.741,5 M)"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "Imanol Pradales Gil",
+  "partido_presidente": "EAJ-PNV",
+  "partidos_gobierno": [
+   "EAJ-PNV",
+   "PSE-EE"
+  ],
+  "n_consejerias": 15,
+  "presupuesto_anual_eur": 16378000000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.eldiario.es/euskadi/segundo-presupuesto-pradales-17-300-millones-gasto-guino-seguridad-vivienda-50-salud-educacion_1_12719949.html",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Government_of_Imanol_Pradales",
+  "nota": "Presupuesto 'ordinario' 16.378 M; el techo de gasto incluye 17.313 M. Aprobado 23-12-2025"
+ },
+ {
+  "ccaa": "La Rioja",
+  "presidente": "Gonzalo Capellán de Miguel",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 7,
+  "presupuesto_anual_eur": 2118600000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://nuevecuatrouno.com/2025/12/22/rioja-mayoria-absoluta-pp-aprueba-presupuesto/",
+  "fuente_gobierno": "https://en.wikipedia.org/wiki/Government_of_Gonzalo_Capellán ; https://vivirediciones.es/?p=1146636",
+  "nota": "Aprobado 22-12-2025"
+ },
+ {
+  "ccaa": "Ceuta",
+  "presidente": "Juan Jesús Vivas Lara",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 6,
+  "presupuesto_anual_eur": 423900000,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.rtvce.es/media/rtvce/files/2025/11/10/Presupuestos%20Ceuta%202026.pdf ; https://elfarodeceuta.es/luz-verde-presupuesto-ceuta-2026-votos-club-sensatos/",
+  "fuente_gobierno": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1949-2025/23027-acta-c-gob-25-12-04?Itemid=0 ; https://www.ceuta.es/ceuta/component/jdownloads/finish/1958-julio/22853-bocce-extra-27-09-07-2025?Itemid=0",
+  "nota": "Consolidado del proyecto; aprobado definitivamente 19-12-2025. n_consejerias cuenta 6 titulares verificados (acta dic-2025) sin Urbanismo y Transporte, vacante por la salida de Rafael Martínez Peñalver (oct-2026)"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Juan José Imbroda Ortiz",
+  "partido_presidente": "PP",
+  "partidos_gobierno": [
+   "PP"
+  ],
+  "n_consejerias": 8,
+  "presupuesto_anual_eur": 421447924.31,
+  "anio_presupuesto": 2026,
+  "fuente": "https://www.melilla.es/melillaPortal/RecursosWeb/SITES/presup2026/pres2026/docpres/MEMORIA_PRESIDENTE.pdf",
+  "fuente_gobierno": "https://www.melilla.es/melillaportal/RecursosWeb/DOCUMENTOS/1/0_37745_1.pdf ; https://www.melilla.es/melillaportal/RecursosWeb/DOCUMENTOS/1/0_38327_1.pdf ; https://bomemelilla.es/bome/descargar/BOME-A-2026-833.pdf",
+  "nota": "Consolidado de todos los entes. Incluye 4 consejeros cuya consejería no se ha verificado"
+ }
+]

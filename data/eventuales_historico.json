@@ -1,0 +1,173 @@
+[
+  {
+    "anio": 2005,
+    "fecha_referencia": "2005-07-01",
+    "gobierno": "zapatero1",
+    "n_eventuales_total": 503,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos",
+    "fuente": "BEPSAP Julio 2005 (extracto), tabla 'Otro personal por Ministerio' 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/sgad/sefp/es/portalsefp/funcion-publica/rcp/boletin/Boletines/extracto_julio_2005.pdf [col. 'Func. Empleo Event.']"
+  },
+  {
+    "anio": 2006,
+    "fecha_referencia": "2006-07-01",
+    "gobierno": "zapatero1",
+    "n_eventuales_total": 518,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos",
+    "fuente": "BEPSAP Julio 2006 (extracto), tabla 'Otro personal por Ministerio' 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2006_07/extracto_julio_2006.pdf"
+  },
+  {
+    "anio": 2007,
+    "fecha_referencia": "2007-07-01",
+    "gobierno": "zapatero1",
+    "n_eventuales_total": 573,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos",
+    "fuente": "BEPSAP Julio 2007 (extracto), tabla 'Otro personal por Ministerio' 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2007_07/extracto_julio_2007.pdf"
+  },
+  {
+    "anio": 2008,
+    "fecha_referencia": "2008-07-01",
+    "gobierno": "zapatero2",
+    "n_eventuales_total": 580,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos",
+    "fuente": "BEPSAP Julio 2008 (extracto), tabla 'Otro personal por Ministerio' 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2008_07/extracto_julio_2008.pdf"
+  },
+  {
+    "anio": 2011,
+    "fecha_referencia": "2011-12-01",
+    "gobierno": "zapatero2",
+    "n_eventuales_total": 629,
+    "coste_total_eur": null,
+    "ambito": "Administración General del Estado según Registro Central de Personal (respuesta parlamentaria del Gobierno a Rosa Díez, UPyD); ámbito exacto no detallado — posiblemente incluye OO.AA.; dato a 1 dic 2011, no a 1 julio",
+    "fuente": "Respuesta del Gobierno a pregunta parlamentaria (UPyD), recogida por Europa Press/Libertad Digital 28/01/2013: https://www.libertaddigital.com/libremercado/2013-01-28/rajoy-cuenta-con-578-asesores-de-confianza-1276480558/ (fuente secundaria; no se ha localizado el texto en congreso.es)"
+  },
+  {
+    "anio": 2012,
+    "fecha_referencia": "2012-11-01",
+    "gobierno": "rajoy1",
+    "n_eventuales_total": 578,
+    "coste_total_eur": null,
+    "ambito": "Administración General del Estado según Registro Central de Personal (respuesta parlamentaria); ámbito exacto no detallado; dato a 1 nov 2012",
+    "fuente": "Misma respuesta parlamentaria, vía Libertad Digital 28/01/2013 (fuente secundaria)"
+  },
+  {
+    "anio": 2014,
+    "fecha_referencia": "2014-07-01",
+    "gobierno": "rajoy1",
+    "n_eventuales_total": 588,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos",
+    "fuente": "BEPSAP Julio 2014, Tabla 2.4 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2014_07/bep-julio-2014.pdf"
+  },
+  {
+    "anio": 2015,
+    "fecha_referencia": "2015-01-01",
+    "gobierno": "rajoy1",
+    "n_eventuales_total": 595,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos. Dato de 1 de enero (el de julio 2015 no es legible en el PDF)",
+    "fuente": "BEPSAP Enero 2015, Tabla 2.4 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2015_01/bep-enero-2105.pdf"
+  },
+  {
+    "anio": 2016,
+    "fecha_referencia": "2016-07-01",
+    "gobierno": "rajoy1",
+    "n_eventuales_total": 573,
+    "coste_total_eur": 35559000,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos. Gobierno en funciones. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2016, Tabla 2.4 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2016_07/bepsap_2016_julio_corregido.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2016: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-16.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-17.pdf)"
+  },
+  {
+    "anio": 2017,
+    "fecha_referencia": "2017-10-01",
+    "gobierno": "rajoy2",
+    "n_eventuales_total": 595,
+    "coste_total_eur": 38501000,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos. Fecha de referencia 1 oct 2017 (edición 'julio 2017'). El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2017, Tabla 2.4 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2017_07/bol_semestral_201707_completo_v4_acc.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2017: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-17.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-18.pdf)"
+  },
+  {
+    "anio": 2018,
+    "fecha_referencia": "2018-06-01",
+    "gobierno": "rajoy2",
+    "n_eventuales_total": 604,
+    "coste_total_eur": 41358000,
+    "ambito": "Departamentos ministeriales (incluye Presidencia del Gobierno y Área de Patrimonio Nacional dentro de Presidencia); excluye organismos autónomos. Fecha de referencia 1 jun 2018 (edición 'julio 2018'): gabinete Rajoy; a 1 julio ya gobernaba Sánchez (moción de censura). El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2018, Tabla 2.4 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2018_07/Bol_Semestral_201807.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2018: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-18.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-19.pdf)"
+  },
+  {
+    "anio": 2019,
+    "fecha_referencia": "2019-07-01",
+    "gobierno": "sanchez1",
+    "n_eventuales_total": 639,
+    "coste_total_eur": 49655000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. Gobierno en funciones. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2019, Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2019_07/200214_BEPSAP_INVESPE_201907.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2019: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-19.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-20.pdf)"
+  },
+  {
+    "anio": 2020,
+    "fecha_referencia": "2020-07-01",
+    "gobierno": "sanchez2",
+    "n_eventuales_total": 730,
+    "coste_total_eur": 55532000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2020, Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2020_07/200701_Boletin_julio_2020.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2020: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-20.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-21.pdf)"
+  },
+  {
+    "anio": 2021,
+    "fecha_referencia": "2021-07-01",
+    "gobierno": "sanchez2",
+    "n_eventuales_total": 785,
+    "coste_total_eur": 61761000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2021, Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2021_07/bepsap_julio_2021_ACC.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2021: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-21.pdf"
+  },
+  {
+    "anio": 2022,
+    "fecha_referencia": "2022-07-01",
+    "gobierno": "sanchez2",
+    "n_eventuales_total": 801,
+    "coste_total_eur": 66666000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2022, Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2006_2022/2022_07/BEPSAP_JULIO_2022_ACCESIBLE.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2022: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-22.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-23.pdf)"
+  },
+  {
+    "anio": 2023,
+    "fecha_referencia": "2023-07-01",
+    "gobierno": "sanchez2",
+    "n_eventuales_total": 879,
+    "coste_total_eur": 69501000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. La edición revisada (ago. 2026) da 879; la edición original citada por Maldita daba 869. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2023 (revisión ago. 2026), Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2023_07/revision-agosto2026/BEPSAP_Julio_2023.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2023: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-23.pdf"
+  },
+  {
+    "anio": 2024,
+    "fecha_referencia": "2024-07-01",
+    "gobierno": "sanchez3",
+    "n_eventuales_total": 928,
+    "coste_total_eur": 75419000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2024 (revisión ago. 2026), Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2024_07/revision-agosto2026/BEPSAP_Julio_2024.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2024: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-24.pdf (cifra confirmada en https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-25.pdf)"
+  },
+  {
+    "anio": 2025,
+    "fecha_referencia": "2025-07-01",
+    "gobierno": "sanchez3",
+    "n_eventuales_total": 985,
+    "coste_total_eur": 79642000,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. El coste (IGAE) cubre todo el art. 11 del Presupuesto del Estado (todas las secciones con personal eventual), ejercicio natural completo, no solo los efectivos contados",
+    "fuente": "BEPSAP Julio 2025 (revisión ago. 2026), Tabla 2.3 'Otro personal por ministerio', col. personal eventual (total): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2025_07/revision-agosto2026/BEPSAP_Julio_2025.pdf | Coste: IGAE, Avance comentado de pagos a 31 dic, Presupuesto del Estado, cap. 1 art. 11 'Personal eventual', pagos totales (corriente + cerrados) del año 2025: https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-25.pdf"
+  },
+  {
+    "anio": 2026,
+    "fecha_referencia": "2026-01-01",
+    "gobierno": "sanchez3",
+    "n_eventuales_total": 959,
+    "coste_total_eur": null,
+    "ambito": "Departamentos ministeriales (incluye Área de la Presidencia del Gobierno dentro de Presidencia); excluye organismos autónomos. Dato de 1 de enero de 2026 (último publicado; Julio 2026 no disponible)",
+    "fuente": "BEPSAP Enero 2026 (Ministerio para la Transformación Digital y de la Función Pública), Tabla 2.3 'Otro personal por ministerio', col. personal eventual, datos a 01/01/2026 (Presidencia: 15/12/2025): https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/EPSAP_Enero_2026.pdf"
+  }
+]

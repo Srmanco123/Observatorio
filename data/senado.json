@@ -1,0 +1,972 @@
+[
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "PP",
+  "escanos": 112,
+  "electos": 112,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "PSOE",
+  "escanos": 81,
+  "electos": 81,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "CiU",
+  "escanos": 8,
+  "electos": 8,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "PNV",
+  "escanos": 4,
+  "electos": 4,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "CC",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "Eivissa i Formentera al Senat (PSOE-EU-ENE-ERC-EV-Eiv)",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VI",
+  "anio_eleccion": 1996,
+  "partido": "PIL",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/1996_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "PP",
+  "escanos": 127,
+  "electos": 127,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "PSOE-Progresistas",
+  "escanos": 53,
+  "electos": 53,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "Entesa Catalana de Progrés (PSC-ERC-IC-V)",
+  "escanos": 8,
+  "electos": 8,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "CiU",
+  "escanos": 8,
+  "electos": 8,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "PNV",
+  "escanos": 6,
+  "electos": 6,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "CC",
+  "escanos": 5,
+  "electos": 5,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VII",
+  "anio_eleccion": 2000,
+  "partido": "PIL",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2000_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "PP",
+  "escanos": 102,
+  "electos": 102,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "PSOE",
+  "escanos": 81,
+  "electos": 81,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "Entesa Catalana de Progrés (PSC-ERC-ICV-EUiA)",
+  "escanos": 12,
+  "electos": 12,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "CiU",
+  "escanos": 4,
+  "electos": 4,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "PNV",
+  "escanos": 6,
+  "electos": 6,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "VIII",
+  "anio_eleccion": 2004,
+  "partido": "CC",
+  "escanos": 3,
+  "electos": 3,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2004_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "PP",
+  "escanos": 101,
+  "electos": 101,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "PSOE",
+  "escanos": 86,
+  "electos": 86,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "Entesa Catalana de Progrés (PSC-ERC-ICV-EUiA)",
+  "escanos": 12,
+  "electos": 12,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "CiU",
+  "escanos": 4,
+  "electos": 4,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "PNV",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "CC-PNC",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "PSOE-Eivissa pel Canvi",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "IX",
+  "anio_eleccion": 2008,
+  "partido": "PSOE-EU-PSM-Verds (Menorca)",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2008_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "PP",
+  "escanos": 136,
+  "electos": 136,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "PSOE",
+  "escanos": 48,
+  "electos": 48,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "Entesa pel Progrés de Catalunya (PSC-ICV-EUiA)",
+  "escanos": 7,
+  "electos": 7,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "CiU",
+  "escanos": 9,
+  "electos": 9,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "Amaiur",
+  "escanos": 3,
+  "electos": 3,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "PNV",
+  "escanos": 4,
+  "electos": 4,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "X",
+  "anio_eleccion": 2011,
+  "partido": "CC-NC-PNC",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2011_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "PP",
+  "escanos": 124,
+  "electos": 124,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "PSOE",
+  "escanos": 47,
+  "electos": 47,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "Podemos y confluencias",
+  "escanos": 16,
+  "electos": 16,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "ERC-CatSí",
+  "escanos": 6,
+  "electos": 6,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "Democràcia i Llibertat (DiL)",
+  "escanos": 6,
+  "electos": 6,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "PNV",
+  "escanos": 6,
+  "electos": 6,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "Cambio-Aldaketa",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "CC-PNC",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XI",
+  "anio_eleccion": 2015,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2015_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "PP",
+  "escanos": 130,
+  "electos": 130,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "PSOE",
+  "escanos": 43,
+  "electos": 43,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "Unidos Podemos y confluencias",
+  "escanos": 16,
+  "electos": 16,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "ERC-CatSí",
+  "escanos": 10,
+  "electos": 10,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "CDC",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "PNV",
+  "escanos": 5,
+  "electos": 5,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "CC-PNC",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XII",
+  "anio_eleccion": 2016,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2016_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "PSOE",
+  "escanos": 123,
+  "electos": 123,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "PP",
+  "escanos": 54,
+  "electos": 54,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "Cs",
+  "escanos": 4,
+  "electos": 4,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "ERC-Sobiranistes",
+  "escanos": 11,
+  "electos": 11,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "JxCat-Junts",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "PNV",
+  "escanos": 9,
+  "electos": 9,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "EH Bildu",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "Navarra Suma",
+  "escanos": 3,
+  "electos": 3,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIII",
+  "anio_eleccion": 2019,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/April_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "PSOE",
+  "escanos": 93,
+  "electos": 93,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "PP",
+  "escanos": 83,
+  "electos": 83,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "ERC-Sobiranistes",
+  "escanos": 11,
+  "electos": 11,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "PNV",
+  "escanos": 9,
+  "electos": 9,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "JxCat-Junts",
+  "escanos": 3,
+  "electos": 3,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "Navarra Suma",
+  "escanos": 3,
+  "electos": 3,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "Vox",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "Teruel Existe",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "EH Bildu",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XIV",
+  "anio_eleccion": 2019,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/November_2019_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "PP",
+  "escanos": 143,
+  "electos": 120,
+  "designados_ccaa": 23,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. Designados autonómicos según Demócrata (26/10/2026, situación al final de la legislatura): https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/"
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "PSOE",
+  "escanos": 91,
+  "electos": 72,
+  "designados_ccaa": 19,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. Designados autonómicos según Demócrata (26/10/2026, situación al final de la legislatura): https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/"
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "ERC-EH Bildu (Esquerra per la Independència)",
+  "escanos": 7,
+  "electos": 7,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "PNV",
+  "escanos": 5,
+  "electos": 4,
+  "designados_ccaa": 1,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. Designados autonómicos según Demócrata (26/10/2026, situación al final de la legislatura): https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/"
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Junts",
+  "escanos": 4,
+  "electos": 1,
+  "designados_ccaa": 3,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. Designados autonómicos según Demócrata (26/10/2026, situación al final de la legislatura): https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/"
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "UPN",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "AHI",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Eivissa i Formentera al Senat",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://en.wikipedia.org/wiki/2023_Spanish_general_election",
+  "nota": "Escaños electos (208/209) según la tabla de resultados del Senado de Wikipedia, que remite a la Junta Electoral Central; infoelectoral.interior.gob.es y senado.es no fueron accesibles desde este entorno: pendiente contraste. 'escanos' = solo electos; designados por partido no localizados para esta legislatura."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Vox",
+  "escanos": 5,
+  "electos": 0,
+  "designados_ccaa": 5,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "ERC",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "BNG",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Geroa Bai",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "EH Bildu",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Compromís",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "Más Madrid",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XV",
+  "anio_eleccion": 2023,
+  "partido": "CC",
+  "escanos": 1,
+  "electos": 0,
+  "designados_ccaa": 1,
+  "fuente": "https://www.democrata.es/en/politics/the-senate-starts-with-almost-60-designated-seats-initial-advantage-for-pp-psoe-and-vox/",
+  "nota": "Solo senadores de designación autonómica (situación 26/10/2026). ERC y EH Bildu obtuvieron además 7 electos en coalición (fila propia)."
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "PP",
+  "escanos": 126,
+  "electos": 126,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "Senado de Progreso (PSOE, IU, MS, MM, Compromís, CHA, Batzarre)",
+  "escanos": 54,
+  "electos": 54,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "PSOE",
+  "escanos": 14,
+  "electos": 14,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "ERC-EH Bildu",
+  "escanos": 9,
+  "electos": 9,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "UPN-PP",
+  "escanos": 2,
+  "electos": 2,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "PSIB-PSOE-Més per Mallorca-Sumar-EUIB",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "ASG",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "AHI",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ },
+ {
+  "legislatura": "XVI (provisional)",
+  "anio_eleccion": 2026,
+  "partido": "PSOE-GxF-Movimiento Sumar",
+  "escanos": 1,
+  "electos": 1,
+  "designados_ccaa": null,
+  "fuente": "https://www.ultimahora.es/elecciones/2026/29n/senado.html",
+  "nota": "Resultado provisional del 29/11/2026 con el 99,36% escrutado (209 electos). La izquierda 'Senado de Progreso' suma 70 con sus candidaturas asociadas (El Salto). Designados autonómicos aún no renovados: The Objective (1/12/2026) cifra 23 PP y 5 Vox entre ellos; el PP mantiene mayoría absoluta y PP+Vox+UPN (~156) no llegan a 3/5 (161). https://theobjective.com/espana/tribunales/2026-12-01/pp-vox-psoe-salida-pumpido-constitucional/ ; https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado"
+ }
+]

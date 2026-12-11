@@ -1,0 +1,180 @@
+[
+ {
+  "partido": "PAL",
+  "nombre_completo": "Partido de Almería",
+  "ambito": "Provincia de Almería",
+  "partido_origen": "PP",
+  "fundadores": [
+   "Juan Antonio Enciso (exalcalde del PP de El Ejido, expulsado en 2005)"
+  ],
+  "anio_fundacion": 2005,
+  "destino": "Sin representación desde 2015; no se presentó en 2019. No consta disolución formal. Muchos de sus cargos volvieron al PP (sin nombres ni fechas en las fuentes). No consta paso a Vox.",
+  "casos_relacionados": [
+   "poniente"
+  ],
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partido_de_Almer%C3%ADa",
+   "https://www.publico.es/actualidad/trama-ejido-ayudo-crear-partido.html",
+   "https://www.eldiario.es/andalucia/almeria/condenado-cinco-anos-carcel-exalcalde-ejido-malversacion-58-8-millones_1_10084301.html",
+   "https://sevilla.abc.es/andalucia/sevi-psoe-rompe-diputacion-almeria-200910210300-113814369311_noticia.html"
+  ],
+  "nota": "Inscrito el 29-07-2005. En 2007: 61 concejales, 2 diputados provinciales y 6 alcaldías (El Ejido, Alboloduy, Dalías, Olula de Castro, Urrácal, Felix). En 2011: 7 concejales y ninguna alcaldía. En 2015 solo se presentó en El Ejido (3,28 %, sin concejales). Tras la operación Poniente (2009) el PSOE rompió el pacto en la Diputación y la mayoría de alcaldes y concejales dejaron el partido. Según la denuncia, la trama financió sedes del partido (sin probar). No se ha encontrado ninguna fuente sobre dirigentes o concejales del PAL que se pasaran a Vox."
+ },
+ {
+  "partido": "GIL",
+  "nombre_completo": "Grupo Independiente Liberal",
+  "ambito": "Marbella y Costa del Sol; también Ceuta y Melilla",
+  "partido_origen": null,
+  "fundadores": [
+   "Jesús Gil y Gil"
+  ],
+  "anio_fundacion": 1991,
+  "destino": "Sin actividad desde 2007 (no se presentó a las municipales tras el caso Malaya y la disolución del Ayuntamiento de Marbella en 2006)",
+  "casos_relacionados": [
+   "malaya"
+  ],
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Grupo_Independiente_Liberal",
+   "https://elpais.com/diario/2006/06/26/andalucia/1151274128_850215.html",
+   "https://en.wikipedia.org/wiki/Marbella_City_Council_dissolution"
+  ],
+  "nota": "En 2003, 8 concejales rebeldes del GIL desalojaron con PSOE y PA a su alcalde Julián Muñoz y llevaron a la alcaldía a Marisol Yagüe. Las fuentes consultadas no documentan a qué partidos fueron después sus cargos."
+ },
+ {
+  "partido": "UM",
+  "nombre_completo": "Unió Mallorquina",
+  "ambito": "Mallorca",
+  "partido_origen": "UCD (continuación nacionalista)",
+  "fundadores": [
+   "Jeroni Albertí"
+  ],
+  "anio_fundacion": 1982,
+  "destino": "disuelta en febrero de 2011; le sucede Convergència per les Illes, integrada en El Pi-Proposta per les Illes (2012)",
+  "casos_relacionados": [
+   "can-domenge"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Majorcan_Union",
+   "https://www.ultimahora.es/noticias/local/2011/02/28/33843/um-se-disuelve-para-dar-paso-a-un-nuevo-proyecto-convergencia-per-balears.html",
+   "https://en.wikipedia.org/wiki/Proposta_per_les_Illes",
+   "https://www.ultimahora.es/noticias/local/2012/09/18/81231/lliga-regionalista-convergencia-per-les-illes-anuncian-fusion.html"
+  ],
+  "nota": "No es una escisión surgida de un caso, pero se disolvió por los escándalos (Can Domenge, Maquillaje y otros). Munar y Nadal se dieron de baja en 2010. Las fuentes no documentan pasos individuales al PP."
+ },
+ {
+  "partido": "CxI",
+  "nombre_completo": "Convergència per les Illes",
+  "ambito": "Illes Balears",
+  "partido_origen": "UM",
+  "fundadores": [
+   "Estructura de UM; presidente Josep Melià"
+  ],
+  "anio_fundacion": 2011,
+  "destino": "integrada en El Pi-Proposta per les Illes 2012",
+  "casos_relacionados": [
+   "can-domenge"
+  ],
+  "fuentes": [
+   "https://www.ultimahora.es/noticias/local/2011/02/28/33843/um-se-disuelve-para-dar-paso-a-un-nuevo-proyecto-convergencia-per-balears.html",
+   "https://en.wikipedia.org/wiki/Proposta_per_les_Illes"
+  ],
+  "nota": "Sucesora directa de UM. Fundó El Pi (2-11-2012) junto a la Lliga Regionalista, Unió Menorquina y Es Nou Partit."
+ },
+ {
+  "partido": "PIL",
+  "nombre_completo": "Partido de Independientes de Lanzarote",
+  "ambito": "Lanzarote",
+  "partido_origen": "AIL (Agrupación Independiente de Lanzarote, 1985)",
+  "fundadores": [
+   "Dimas Martín (líder histórico)"
+  ],
+  "anio_fundacion": 1989,
+  "destino": "Sigue activo: pactó con CC en 2008 y con UPY y ASL en 2019 ('Lanzarote Avanza')",
+  "casos_relacionados": [
+   "union-lanzarote"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Lanzarote_Independents_Party",
+   "https://www.lavozdelanzarote.com/en/news/politics/dimas-martin-confronts-antonio-hernandez-and-distances-himself-from-the-party-and-the-alliance-with-cc_48108_102.html",
+   "https://www.lavozdelanzarote.com/en/news/politics/the-pil-seals-an-electoral-alliance-with-the-party-of-gladys-acuna-and-the-socialist-grouping-of-montelongo_134754_102.html"
+  ],
+  "nota": "Fundador de CC, con la que rompió después. Dimas Martín fue condenado varias veces entre 1998 y 2004 y otra en el caso Unión. En 2019 se alió con UPY, el partido de la exalcaldesa de Yaiza Gladys Acuña (condenada en el caso Stratvs), que ya había militado en el PIL."
+ },
+ {
+  "partido": "UPY",
+  "nombre_completo": "Unidos por Yaiza",
+  "ambito": "Yaiza (Lanzarote)",
+  "partido_origen": "PIL (según La Voz de Lanzarote, su líder procedía del PIL)",
+  "fundadores": [
+   "Gladys Acuña (presidenta)"
+  ],
+  "anio_fundacion": null,
+  "destino": "coalición 'Lanzarote Avanza' con el PIL y ASL en 2019; Acuña dimite como presidenta de UPY",
+  "casos_relacionados": [],
+  "fuentes": [
+   "https://www.lavozdelanzarote.com/en/news/politics/the-pil-seals-an-electoral-alliance-with-the-party-of-gladys-acuna-and-the-socialist-grouping-of-montelongo_134754_102.html",
+   "https://www.lavozdelanzarote.com/en/news/politics/gladys-acuna-resigns-as-president-of-upy_212496_102.html"
+  ],
+  "nota": "El caso Stratvs no figura en casos_v3. No se ha confirmado el año de fundación ni que naciera como escisión formal del PIL."
+ },
+ {
+  "partido": "CpM",
+  "nombre_completo": "Coalición por Melilla",
+  "ambito": "Melilla",
+  "partido_origen": "PSOE (escisión de militantes)",
+  "fundadores": [
+   "Militantes salidos del PSOE; líder Mustafa Aberchán"
+  ],
+  "anio_fundacion": 1995,
+  "destino": "Activo: federado con IU (2008-2013), socio del gobierno de Melilla (2019-2023) y 5 de 25 escaños en 2023",
+  "casos_relacionados": [
+   "melilla-voto-correo-2008",
+   "melilla-voto-correo-2023"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Coalition_for_Melilla",
+   "https://en.wikipedia.org/wiki/Mustafa_Aberch%C3%A1n",
+   "https://elpais.com/diario/1999/07/06/espana/931212009_850215.html"
+  ],
+  "nota": "Aberchán, condenado en firme en 2021 por el voto por correo de 2008, sigue siendo su líder."
+ },
+ {
+  "partido": "PSA",
+  "nombre_completo": "Partido Socialista de Andalucía (2001)",
+  "ambito": "Andalucía (núcleo en Jerez)",
+  "partido_origen": "PA",
+  "fundadores": [
+   "Pedro Pacheco"
+  ],
+  "anio_fundacion": 2001,
+  "destino": "reintegrado en el PA en 2011 (Pacheco no volvió al PA)",
+  "casos_relacionados": [
+   "pacheco-asesores"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Socialist_Party_of_Andalusia_(2001)",
+   "https://partidosocialistadeandalucia.wordpress.com/2011/05/01/el-partido-socialista-de-andalucia-psa-se-integra-en-el-partido-andalucista/"
+  ],
+  "nota": "55 concejales en 2003 y 64 en 2007. Concurrió con el PA en las autonómicas de 2008. Pacheco dejó la dirección en 2008 y en 2011 promovió la Plataforma Andaluza-Foro Ciudadano."
+ },
+ {
+  "partido": "Foro",
+  "nombre_completo": "Foro Asturias (Foro de Ciudadanos)",
+  "ambito": "Asturias",
+  "partido_origen": "PP",
+  "fundadores": [
+   "Francisco Álvarez-Cascos"
+  ],
+  "anio_fundacion": 2011,
+  "destino": "Activo. Concurrió con el PP a las generales de 2015, 2016 y 2019; expulsó a su fundador en 2020; 1 escaño autonómico en 2023",
+  "casos_relacionados": [
+   "cascos-foro-gastos"
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Asturias_Forum",
+   "https://www.ultimahora.es/noticias/nacional/2020/06/20/1174755/alvarez-cascos-denunciado-expulsado-partido-por-apropiacion-indebida.html",
+   "https://www.moncloa.com/2019/11/25/foro-asturias-cascos-62871/"
+  ],
+  "nota": "Cascos fue presidente del Principado (2011-2012). El caso por los gastos cargados a Foro acabó en absolución firme (2025)."
+ }
+]

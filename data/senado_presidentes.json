@@ -1,0 +1,92 @@
+[
+ {
+  "legislatura": "VI",
+  "nombre": "Juan Ignacio Barrero Valverde",
+  "partido": "PP",
+  "desde": "1996-03-27",
+  "hasta": "1999-02-08",
+  "partido_mas_electos": "PP",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "VI-VII",
+  "nombre": "Esperanza Aguirre Gil de Biedma",
+  "partido": "PP",
+  "desde": "1999-02-08",
+  "hasta": "2002-10-21",
+  "partido_mas_electos": "PP",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "VII",
+  "nombre": "Juan José Lucas Giménez",
+  "partido": "PP",
+  "desde": "2002-10-22",
+  "hasta": "2004-01-20",
+  "partido_mas_electos": "PP",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "VIII-IX",
+  "nombre": "Javier Rojo García",
+  "partido": "PSOE",
+  "desde": "2004-04-02",
+  "hasta": "2011-09-27",
+  "partido_mas_electos": "PP (más electos; presidencia PSOE)",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "X-XII",
+  "nombre": "Pío García-Escudero Márquez",
+  "partido": "PP",
+  "desde": "2011-12-13",
+  "hasta": "2019-05-20",
+  "partido_mas_electos": "PP",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "XIII",
+  "nombre": "Manuel Cruz Rodríguez",
+  "partido": "PSOE",
+  "desde": "2019-05-21",
+  "hasta": "2019-12-02",
+  "partido_mas_electos": "PSOE",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "XIV",
+  "nombre": "Pilar Llop Cuenca",
+  "partido": "PSOE",
+  "desde": "2019-12-03",
+  "hasta": "2021-07-08",
+  "partido_mas_electos": "PSOE",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "XIV",
+  "nombre": "Ander Gil García",
+  "partido": "PSOE",
+  "desde": "2021-07-12",
+  "hasta": "2023-08-16",
+  "partido_mas_electos": "PSOE",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json."
+ },
+ {
+  "legislatura": "XV",
+  "nombre": "Pedro Rollán Ojeda",
+  "partido": "PP",
+  "desde": "2023-08-17",
+  "hasta": null,
+  "partido_mas_electos": "PP (mayoría absoluta)",
+  "fuente": "https://en.wikipedia.org/wiki/Senate_of_Spain",
+  "nota": "Fechas y partido según la lista de presidentes del Senado (Wikipedia), pendiente contraste con senado.es (no accesible). 'partido_mas_electos' calculado a partir de senado.json. Sigue en el cargo hasta la constitución de la XVI legislatura tras el 29/11/2026."
+ }
+]

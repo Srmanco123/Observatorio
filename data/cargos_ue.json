@@ -1,0 +1,123 @@
+[
+ {
+  "nombre": "Manuel Marín González",
+  "cargo": "Comisario europeo (vicepresidente)",
+  "institucion": "Comisión Europea",
+  "desde": "1986",
+  "hasta": "1999",
+  "gobierno_propone": "Gobierno González",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": "En el cargo en 1996 (Comisión Santer)."
+ },
+ {
+  "nombre": "Marcelino Oreja Aguirre",
+  "cargo": "Comisario europeo (Transportes y Energía; Relaciones con el PE)",
+  "institucion": "Comisión Europea",
+  "desde": "1994",
+  "hasta": "1999",
+  "gobierno_propone": "Gobierno González",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": "Político del PP propuesto por el Gobierno socialista; la fuente da fechas inconsistentes."
+ },
+ {
+  "nombre": "Pedro Solbes Mira",
+  "cargo": "Comisario europeo (Asuntos Económicos y Monetarios)",
+  "institucion": "Comisión Europea",
+  "desde": "1999",
+  "hasta": "2004",
+  "gobierno_propone": "Gobierno Aznar",
+  "partido_gobierno": "PP",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": "Exministro socialista propuesto por el Gobierno del PP."
+ },
+ {
+  "nombre": "Loyola de Palacio del Valle-Lersundi",
+  "cargo": "Vicepresidenta de la Comisión (Transportes y Energía, Relaciones con el PE)",
+  "institucion": "Comisión Europea",
+  "desde": "1999",
+  "hasta": "2004",
+  "gobierno_propone": "Gobierno Aznar",
+  "partido_gobierno": "PP",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": null
+ },
+ {
+  "nombre": "Joaquín Almunia Amann",
+  "cargo": "Comisario (Economía 2004-2010); vicepresidente y comisario de Competencia (2010-2014)",
+  "institucion": "Comisión Europea",
+  "desde": "2004",
+  "hasta": "2014",
+  "gobierno_propone": "Gobierno Zapatero",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": "Propuesto y renovado por el Gobierno Zapatero."
+ },
+ {
+  "nombre": "Miguel Arias Cañete",
+  "cargo": "Comisario europeo (Acción por el Clima y Energía)",
+  "institucion": "Comisión Europea",
+  "desde": "2014",
+  "hasta": "2019",
+  "gobierno_propone": "Gobierno Rajoy",
+  "partido_gobierno": "PP",
+  "fuente": "https://www.libertaddigital.com/libremercado/2014-10-08/arias-canete-el-septimo-comisario-espanol-en-la-ue-1276530297/",
+  "nota": null
+ },
+ {
+  "nombre": "Josep Borrell Fontelles",
+  "cargo": "Alto Representante para Asuntos Exteriores y vicepresidente de la Comisión",
+  "institucion": "Comisión Europea / Consejo",
+  "desde": "2019-12-01",
+  "hasta": "2024-11-30",
+  "gobierno_propone": "Gobierno Sánchez",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://commissioners.ec.europa.eu/josep-borrell-fontelles_es",
+  "nota": "Antes, presidente del Parlamento Europeo (2004-2007; fuente no consultada en esta carga)."
+ },
+ {
+  "nombre": "Teresa Ribera Rodríguez",
+  "cargo": "Vicepresidenta ejecutiva (Transición Limpia, Justa y Competitiva)",
+  "institucion": "Comisión Europea",
+  "desde": "2024-12-01",
+  "hasta": null,
+  "gobierno_propone": "Gobierno Sánchez",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://commission.europa.eu/about/organisation/college-commissioners/teresa-ribera_es",
+  "nota": "Cabeza de lista del PSOE en las europeas de 2024; renunció al escaño. Sustituida como vicepresidenta del Gobierno el 25/11/2024 (La Moncloa)."
+ },
+ {
+  "nombre": "Javier Solana de Madariaga",
+  "cargo": "Alto Representante para la PESC y secretario general del Consejo",
+  "institucion": "Consejo de la UE",
+  "desde": "1999",
+  "hasta": "2009",
+  "gobierno_propone": "Consejo Europeo (apoyo del Gobierno Aznar)",
+  "partido_gobierno": "PSOE (militancia)",
+  "fuente": "https://www.eldiario.es/politica/borrell-testigo-solana-diplomacia-europea_1_1453962.html",
+  "nota": "Nombramiento del Consejo Europeo; fechas aproximadas por año."
+ },
+ {
+  "nombre": "Luis de Guindos Jurado",
+  "cargo": "Vicepresidente del Banco Central Europeo",
+  "institucion": "BCE",
+  "desde": "2018-06-01",
+  "hasta": "2026-05-31",
+  "gobierno_propone": "Gobierno Rajoy",
+  "partido_gobierno": "PP",
+  "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/mineco/Paginas/2018/070218guindos-bce.aspx",
+  "nota": "Exministro de Economía. Sucedido por Boris Vujčić el 1/06/2026 (BCE: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260225~44db0697e5.es.html)."
+ },
+ {
+  "nombre": "Nadia Calviño Santamaría",
+  "cargo": "Presidenta del Banco Europeo de Inversiones",
+  "institucion": "BEI",
+  "desde": "2024-01-01",
+  "hasta": null,
+  "gobierno_propone": "Gobierno Sánchez",
+  "partido_gobierno": "PSOE",
+  "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2023/081223-calvino-presidencia-bei.aspx",
+  "nota": "Elegida por los ministros de Finanzas de la UE el 8/12/2023; exvicepresidenta primera del Gobierno."
+ }
+]

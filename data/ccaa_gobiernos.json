@@ -1,0 +1,920 @@
+[
+ {
+  "ccaa": "Andalucía",
+  "presidente": "Manuel Chaves",
+  "partido": "PSOE",
+  "inicio": "1990-07-26",
+  "fin": "2009-04-23",
+  "coalicion": "PSOE-PA 1996-2004; incluye a Gaspar Zarrías en funciones 7-23/04/2009",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Andalucía",
+  "presidente": "José Antonio Griñán",
+  "partido": "PSOE",
+  "inicio": "2009-04-23",
+  "fin": "2013-09-07",
+  "coalicion": "PSOE-IU 2012-2013",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Andalucía",
+  "presidente": "Susana Díaz",
+  "partido": "PSOE",
+  "inicio": "2013-09-07",
+  "fin": "2019-01-18",
+  "coalicion": "PSOE-IU hasta 2015; luego apoyo de Cs",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Andalucía",
+  "presidente": "Juanma Moreno",
+  "partido": "PP",
+  "inicio": "2019-01-18",
+  "fin": null,
+  "coalicion": "PP-Cs 2019-2022; mayoría absoluta 2022; acuerdo con Vox tras elecciones 2026 (no verificado en detalle)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Santiago Lanzuela",
+  "partido": "PP",
+  "inicio": "1995-07-11",
+  "fin": "1999-08-02",
+  "coalicion": "PP-PAR",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Marcelino Iglesias",
+  "partido": "PSOE",
+  "inicio": "1999-08-02",
+  "fin": "2011-07-14",
+  "coalicion": "PSOE-PAR",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Luisa Fernanda Rudi",
+  "partido": "PP",
+  "inicio": "2011-07-14",
+  "fin": "2015-07-05",
+  "coalicion": "PP-PAR (acuerdo de gobernabilidad)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Javier Lambán",
+  "partido": "PSOE",
+  "inicio": "2015-07-05",
+  "fin": "2023-08-11",
+  "coalicion": "PSOE-CHA 2015-2019; PSOE-Podemos-CHA-PAR 2019-2023",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Aragón",
+  "presidente": "Jorge Azcón",
+  "partido": "PP",
+  "inicio": "2023-08-11",
+  "fin": null,
+  "coalicion": "PP-Vox 2023-2024; tras elecciones de 2026 sigue Azcón (socios no verificados)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Principado de Asturias",
+  "presidente": "Sergio Marqués",
+  "partido": "PP",
+  "inicio": "1995-07-17",
+  "fin": "1999-07-22",
+  "coalicion": "Gobierno PP; Marqués abandona el PP en 1998 y funda URAS (no se parte la fila)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Principado de Asturias",
+  "presidente": "Vicente Álvarez Areces",
+  "partido": "PSOE",
+  "inicio": "1999-07-22",
+  "fin": "2011-07-16",
+  "coalicion": "PSOE-IU 2003-2011",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Principado de Asturias",
+  "presidente": "Francisco Álvarez-Cascos",
+  "partido": "Foro",
+  "inicio": "2011-07-16",
+  "fin": "2012-05-26",
+  "coalicion": "Gobierno de Foro en minoría",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Principado de Asturias",
+  "presidente": "Javier Fernández",
+  "partido": "PSOE",
+  "inicio": "2012-05-26",
+  "fin": "2019-07-20",
+  "coalicion": "PSOE (con IU 2012-2015 por acuerdo)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Principado de Asturias",
+  "presidente": "Adrián Barbón",
+  "partido": "PSOE",
+  "inicio": "2019-07-20",
+  "fin": null,
+  "coalicion": "PSOE; PSOE-IU desde 2023",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Cristòfol Soler",
+  "partido": "PP",
+  "inicio": "1995-07-31",
+  "fin": "1996-06-17",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Jaume Matas",
+  "partido": "PP",
+  "inicio": "1996-06-17",
+  "fin": "1999-07-26",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Francesc Antich",
+  "partido": "PSOE",
+  "inicio": "1999-07-26",
+  "fin": "2003-06-26",
+  "coalicion": "Pacte de Progrés (PSIB, UM, PSM, EU, Verds)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Jaume Matas",
+  "partido": "PP",
+  "inicio": "2003-06-26",
+  "fin": "2007-07-05",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Francesc Antich",
+  "partido": "PSOE",
+  "inicio": "2007-07-05",
+  "fin": "2011-06-17",
+  "coalicion": "PSIB-Bloc-UM (UM sale en 2010)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "José Ramón Bauzá",
+  "partido": "PP",
+  "inicio": "2011-06-17",
+  "fin": "2015-07-02",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Francina Armengol",
+  "partido": "PSOE",
+  "inicio": "2015-07-02",
+  "fin": "2023-07-07",
+  "coalicion": "PSIB-Més (2015); PSIB-Unidas Podemos-Més (2019); incluye a Mae de la Concha en funciones 20/06-07/07/2023",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Illes Balears",
+  "presidente": "Marga Prohens",
+  "partido": "PP",
+  "inicio": "2023-07-07",
+  "fin": null,
+  "coalicion": "PP en minoría con apoyo de Vox",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Manuel Hermoso",
+  "partido": "CC",
+  "inicio": "1993-04-05",
+  "fin": "1999-07-17",
+  "coalicion": "CC-PP 1996-1999",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Román Rodríguez",
+  "partido": "CC",
+  "inicio": "1999-07-17",
+  "fin": "2003-07-05",
+  "coalicion": "CC-PP",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Adán Martín",
+  "partido": "CC",
+  "inicio": "2003-07-05",
+  "fin": "2007-07-13",
+  "coalicion": "CC-PP hasta 2005; luego CC en minoría (no verificado)",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Paulino Rivero",
+  "partido": "CC",
+  "inicio": "2007-07-13",
+  "fin": "2015-07-09",
+  "coalicion": "CC-PP 2007-2010; CC-PSOE 2011-2015",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Fernando Clavijo",
+  "partido": "CC",
+  "inicio": "2015-07-09",
+  "fin": "2019-07-16",
+  "coalicion": "CC-PSOE hasta 2016; luego CC en minoría",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Ángel Víctor Torres",
+  "partido": "PSOE",
+  "inicio": "2019-07-16",
+  "fin": "2023-07-14",
+  "coalicion": "Pacto de las Flores: PSOE-NC-Podemos-ASG",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Canarias",
+  "presidente": "Fernando Clavijo",
+  "partido": "CC",
+  "inicio": "2023-07-14",
+  "fin": null,
+  "coalicion": "CC-PP (con ASG)",
+  "fuente_url": "https://en.wikipedia.org/wiki/President_of_the_Canary_Islands"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "José Joaquín Martínez Sieso",
+  "partido": "PP",
+  "inicio": "1995-07-19",
+  "fin": "2003-07-02",
+  "coalicion": "PP-PRC",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "Miguel Ángel Revilla",
+  "partido": "PRC",
+  "inicio": "2003-07-02",
+  "fin": "2011-06-27",
+  "coalicion": "PRC-PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "Ignacio Diego",
+  "partido": "PP",
+  "inicio": "2011-06-27",
+  "fin": "2015-07-07",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "Miguel Ángel Revilla",
+  "partido": "PRC",
+  "inicio": "2015-07-07",
+  "fin": "2023-07-05",
+  "coalicion": "PRC-PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cantabria",
+  "presidente": "María José Sáenz de Buruaga",
+  "partido": "PP",
+  "inicio": "2023-07-05",
+  "fin": null,
+  "coalicion": "PP en minoría",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "presidente": "José Bono",
+  "partido": "PSOE",
+  "inicio": "1983-06-07",
+  "fin": "2004-04-17",
+  "coalicion": "PSOE mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "presidente": "José María Barreda",
+  "partido": "PSOE",
+  "inicio": "2004-04-17",
+  "fin": "2011-06-22",
+  "coalicion": "PSOE mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "presidente": "María Dolores de Cospedal",
+  "partido": "PP",
+  "inicio": "2011-06-22",
+  "fin": "2015-07-04",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla-La Mancha",
+  "presidente": "Emiliano García-Page",
+  "partido": "PSOE",
+  "inicio": "2015-07-04",
+  "fin": null,
+  "coalicion": "PSOE con Podemos 2017-2019; luego mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla y León",
+  "presidente": "Juan José Lucas",
+  "partido": "PP",
+  "inicio": "1991-07-10",
+  "fin": "2001-03-19",
+  "coalicion": "PP; incluye a J. M. Fernández Santiago en funciones 27/02-19/03/2001",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla y León",
+  "presidente": "Juan Vicente Herrera",
+  "partido": "PP",
+  "inicio": "2001-03-19",
+  "fin": "2019-07-12",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Castilla y León",
+  "presidente": "Alfonso Fernández Mañueco",
+  "partido": "PP",
+  "inicio": "2019-07-12",
+  "fin": null,
+  "coalicion": "PP-Cs 2019-2022; PP-Vox 2022-2024; acuerdo PP-Vox 2026 (investido 09/06/2026)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Jordi Pujol",
+  "partido": "CiU",
+  "inicio": "1980-05-08",
+  "fin": "2003-12-20",
+  "coalicion": "CiU (apoyo PP 1996-2003)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Pasqual Maragall",
+  "partido": "PSOE",
+  "inicio": "2003-12-20",
+  "fin": "2006-11-28",
+  "coalicion": "PSC (federado al PSOE); tripartito PSC-ERC-ICV",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "José Montilla",
+  "partido": "PSOE",
+  "inicio": "2006-11-28",
+  "fin": "2010-12-27",
+  "coalicion": "PSC; tripartito PSC-ERC-ICV",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Artur Mas",
+  "partido": "CiU",
+  "inicio": "2010-12-27",
+  "fin": "2016-01-12",
+  "coalicion": "CiU; desde 2015 Junts pel Sí (CDC-ERC)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Carles Puigdemont",
+  "partido": "CDC",
+  "inicio": "2016-01-12",
+  "fin": "2017-10-28",
+  "coalicion": "Junts pel Sí (CDC/PDeCAT-ERC); cesado por art. 155",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Gobierno de España (art. 155; Soraya Sáenz de Santamaría)",
+  "partido": "Art.155",
+  "inicio": "2017-10-28",
+  "fin": "2018-05-17",
+  "coalicion": "Sin presidente: funciones asumidas por el Gobierno de España (PP)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Quim Torra",
+  "partido": "Junts",
+  "inicio": "2018-05-17",
+  "fin": "2020-09-30",
+  "coalicion": "JxCat-ERC",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Pere Aragonès",
+  "partido": "ERC",
+  "inicio": "2020-09-30",
+  "fin": "2024-08-10",
+  "coalicion": "En sustitución hasta 2021; ERC-Junts 2021-2022, luego ERC en solitario",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Cataluña",
+  "presidente": "Salvador Illa",
+  "partido": "PSOE",
+  "inicio": "2024-08-10",
+  "fin": null,
+  "coalicion": "PSC (federado al PSOE) en minoría",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Eduardo Zaplana",
+  "partido": "PP",
+  "inicio": "1995-07-04",
+  "fin": "2002-07-24",
+  "coalicion": "PP-UV 1995-1999; luego mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "José Luis Olivas",
+  "partido": "PP",
+  "inicio": "2002-07-24",
+  "fin": "2003-06-20",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Francisco Camps",
+  "partido": "PP",
+  "inicio": "2003-06-20",
+  "fin": "2011-07-28",
+  "coalicion": "PP mayoría absoluta; incluye interinidad de Paula Sánchez de León 21-28/07/2011",
+  "fuente_url": "https://www.eldebate.com/espana/comunidad-valenciana/20251128/todos-presidentes-generalitat-valenciana-desde-26-noviembre-1982-breve-mandato-extenso_359702_amp.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Alberto Fabra",
+  "partido": "PP",
+  "inicio": "2011-07-28",
+  "fin": "2015-06-28",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://www.eldebate.com/espana/comunidad-valenciana/20251128/todos-presidentes-generalitat-valenciana-desde-26-noviembre-1982-breve-mandato-extenso_359702_amp.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Ximo Puig",
+  "partido": "PSOE",
+  "inicio": "2015-06-28",
+  "fin": "2023-07-17",
+  "coalicion": "Botànic: PSPV-Compromís (+Podemos desde 2019)",
+  "fuente_url": "https://www.eldebate.com/espana/comunidad-valenciana/20251128/todos-presidentes-generalitat-valenciana-desde-26-noviembre-1982-breve-mandato-extenso_359702_amp.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Carlos Mazón",
+  "partido": "PP",
+  "inicio": "2023-07-17",
+  "fin": "2025-12-02",
+  "coalicion": "PP-Vox hasta julio 2024; dimite 03/11/2025 y sigue en funciones",
+  "fuente_url": "https://www.eldebate.com/espana/comunidad-valenciana/20251128/todos-presidentes-generalitat-valenciana-desde-26-noviembre-1982-breve-mandato-extenso_359702_amp.html"
+ },
+ {
+  "ccaa": "Comunitat Valenciana",
+  "presidente": "Juanfran Pérez Llorca",
+  "partido": "PP",
+  "inicio": "2025-12-02",
+  "fin": null,
+  "coalicion": "PP en minoría investido con votos de Vox",
+  "fuente_url": "https://www.ultimahora.es/noticias/comunidades/2025/12/01/2523117/juanfran-perez-llorca-tomara-posesion-este-martes-como-president-generalitat-jura-cargo.html"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "Juan Carlos Rodríguez Ibarra",
+  "partido": "PSOE",
+  "inicio": "1983-06-13",
+  "fin": "2007-06-29",
+  "coalicion": "PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "Guillermo Fernández Vara",
+  "partido": "PSOE",
+  "inicio": "2007-06-29",
+  "fin": "2011-07-08",
+  "coalicion": "PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "José Antonio Monago",
+  "partido": "PP",
+  "inicio": "2011-07-08",
+  "fin": "2015-07-04",
+  "coalicion": "PP con abstención de IU",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "Guillermo Fernández Vara",
+  "partido": "PSOE",
+  "inicio": "2015-07-04",
+  "fin": "2023-07-17",
+  "coalicion": "PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Extremadura",
+  "presidente": "María Guardiola",
+  "partido": "PP",
+  "inicio": "2023-07-17",
+  "fin": null,
+  "coalicion": "PP-Vox 2023-2024; reinvestida en 2026 con acuerdo con Vox",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Galicia",
+  "presidente": "Manuel Fraga",
+  "partido": "PP",
+  "inicio": "1990-02-05",
+  "fin": "2005-08-02",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Galicia",
+  "presidente": "Emilio Pérez Touriño",
+  "partido": "PSOE",
+  "inicio": "2005-08-02",
+  "fin": "2009-04-18",
+  "coalicion": "PSdeG-BNG",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Galicia",
+  "presidente": "Alberto Núñez Feijóo",
+  "partido": "PP",
+  "inicio": "2009-04-18",
+  "fin": "2022-05-14",
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Galicia",
+  "presidente": "Alfonso Rueda",
+  "partido": "PP",
+  "inicio": "2022-05-14",
+  "fin": null,
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "La Rioja",
+  "presidente": "Pedro Sanz",
+  "partido": "PP",
+  "inicio": "1995-07-03",
+  "fin": "2015-07-08",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "La Rioja",
+  "presidente": "José Ignacio Ceniceros",
+  "partido": "PP",
+  "inicio": "2015-07-08",
+  "fin": "2019-08-29",
+  "coalicion": "PP con apoyo de Cs",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "La Rioja",
+  "presidente": "Concha Andreu",
+  "partido": "PSOE",
+  "inicio": "2019-08-29",
+  "fin": "2023-06-30",
+  "coalicion": "PSOE-IU (Podemos)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "La Rioja",
+  "presidente": "Gonzalo Capellán",
+  "partido": "PP",
+  "inicio": "2023-06-30",
+  "fin": null,
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Alberto Ruiz-Gallardón",
+  "partido": "PP",
+  "inicio": "1995-06-29",
+  "fin": "2003-11-20",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Esperanza Aguirre",
+  "partido": "PP",
+  "inicio": "2003-11-20",
+  "fin": "2012-09-17",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Ignacio González",
+  "partido": "PP",
+  "inicio": "2012-09-17",
+  "fin": "2015-06-25",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Cristina Cifuentes",
+  "partido": "PP",
+  "inicio": "2015-06-25",
+  "fin": "2018-04-25",
+  "coalicion": "PP con apoyo de Cs",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Ángel Garrido",
+  "partido": "PP",
+  "inicio": "2018-04-25",
+  "fin": "2019-04-11",
+  "coalicion": "PP; en abril de 2019 deja el cargo y pasa a Cs",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Pedro Rollán",
+  "partido": "PP",
+  "inicio": "2019-04-11",
+  "fin": "2019-08-19",
+  "coalicion": "Presidente en funciones",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad de Madrid",
+  "presidente": "Isabel Díaz Ayuso",
+  "partido": "PP",
+  "inicio": "2019-08-19",
+  "fin": null,
+  "coalicion": "PP-Cs 2019-2021; luego PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "presidente": "Ramón Luis Valcárcel",
+  "partido": "PP",
+  "inicio": "1995-07-06",
+  "fin": "2014-04-10",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "presidente": "Alberto Garre",
+  "partido": "PP",
+  "inicio": "2014-04-10",
+  "fin": "2015-07-03",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "presidente": "Pedro Antonio Sánchez",
+  "partido": "PP",
+  "inicio": "2015-07-03",
+  "fin": "2017-05-04",
+  "coalicion": "PP con apoyo de Cs; incluye la sustitución de M. D. Pagán (20/04-04/05/2017)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Región de Murcia",
+  "presidente": "Fernando López Miras",
+  "partido": "PP",
+  "inicio": "2017-05-04",
+  "fin": null,
+  "coalicion": "PP-Cs 2019-2021; PP-Vox 2023-2024",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "Javier Otano",
+  "partido": "PSOE",
+  "inicio": "1995-07-24",
+  "fin": "1996-06-19",
+  "coalicion": "PSN-CDN-EA",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "Juan Cruz Alli",
+  "partido": "CDN",
+  "inicio": "1996-06-19",
+  "fin": "1996-09-17",
+  "coalicion": "Presidente tras la dimisión de Otano",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "Miguel Sanz",
+  "partido": "UPN",
+  "inicio": "1996-09-17",
+  "fin": "2011-06-27",
+  "coalicion": "UPN (vinculado al PP); UPN-CDN 2003-2007",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "Yolanda Barcina",
+  "partido": "UPN",
+  "inicio": "2011-06-27",
+  "fin": "2015-07-22",
+  "coalicion": "UPN-PSN 2011-2012; luego UPN",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "Uxue Barkos",
+  "partido": "Geroa Bai",
+  "inicio": "2015-07-22",
+  "fin": "2019-08-06",
+  "coalicion": "Geroa Bai-EH Bildu-Podemos-IE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Comunidad Foral de Navarra",
+  "presidente": "María Chivite",
+  "partido": "PSOE",
+  "inicio": "2019-08-06",
+  "fin": null,
+  "coalicion": "PSN-Geroa Bai-Podemos/Contigo",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "José Antonio Ardanza",
+  "partido": "PNV",
+  "inicio": "1985-01-26",
+  "fin": "1999-01-02",
+  "coalicion": "PNV-PSE-EA (1995-1998)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "Juan José Ibarretxe",
+  "partido": "PNV",
+  "inicio": "1999-01-02",
+  "fin": "2009-05-07",
+  "coalicion": "PNV-EA (-EB)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "Patxi López",
+  "partido": "PSOE",
+  "inicio": "2009-05-07",
+  "fin": "2012-12-15",
+  "coalicion": "PSE-EE con apoyo del PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "Iñigo Urkullu",
+  "partido": "PNV",
+  "inicio": "2012-12-15",
+  "fin": "2024-06-22",
+  "coalicion": "PNV; PNV-PSE desde 2016",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "País Vasco",
+  "presidente": "Imanol Pradales",
+  "partido": "PNV",
+  "inicio": "2024-06-22",
+  "fin": null,
+  "coalicion": "PNV-PSE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Ceuta",
+  "presidente": "Basilio Fernández López",
+  "partido": "PFC",
+  "inicio": "1995-06-19",
+  "fin": "1996-07-24",
+  "coalicion": "Progreso y Futuro de Ceuta",
+  "fuente_url": "https://en.wikipedia.org/wiki/Mayor-President_of_Ceuta"
+ },
+ {
+  "ccaa": "Ceuta",
+  "presidente": "Jesús Fortes",
+  "partido": "PP",
+  "inicio": "1996-07-24",
+  "fin": "1999-08-26",
+  "coalicion": "PP",
+  "fuente_url": "https://en.wikipedia.org/wiki/Mayor-President_of_Ceuta"
+ },
+ {
+  "ccaa": "Ceuta",
+  "presidente": "Antonio Sampietro",
+  "partido": "GIL",
+  "inicio": "1999-08-26",
+  "fin": "2001-02-07",
+  "coalicion": "GIL (Grupo Independiente Liberal)",
+  "fuente_url": "https://en.wikipedia.org/wiki/Mayor-President_of_Ceuta"
+ },
+ {
+  "ccaa": "Ceuta",
+  "presidente": "Juan Jesús Vivas",
+  "partido": "PP",
+  "inicio": "2001-02-07",
+  "fin": null,
+  "coalicion": "PP",
+  "fuente_url": "https://en.wikipedia.org/wiki/Mayor-President_of_Ceuta"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Ignacio Velázquez",
+  "partido": "PP",
+  "inicio": "1995-06-19",
+  "fin": "1998-03-03",
+  "coalicion": "PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Enrique Palacios",
+  "partido": "Indep.",
+  "inicio": "1998-03-03",
+  "fin": "1999-07-05",
+  "coalicion": "Independiente (luego PIM)",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Mustafa Aberchán",
+  "partido": "CpM",
+  "inicio": "1999-07-05",
+  "fin": "2000-07-19",
+  "coalicion": "CpM con GIL",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Juan José Imbroda",
+  "partido": "PP",
+  "inicio": "2000-07-19",
+  "fin": "2019-06-15",
+  "coalicion": "UPM-PP",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Eduardo de Castro",
+  "partido": "Cs",
+  "inicio": "2019-06-15",
+  "fin": "2023-07-11",
+  "coalicion": "Cs (Indep. desde 2021) con CpM y PSOE",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ },
+ {
+  "ccaa": "Melilla",
+  "presidente": "Juan José Imbroda",
+  "partido": "PP",
+  "inicio": "2023-07-11",
+  "fin": null,
+  "coalicion": "PP mayoría absoluta",
+  "fuente_url": "https://worldstatesmen.org/Spanish_autonomous_communities.html"
+ }
+]

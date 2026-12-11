@@ -1,0 +1,2548 @@
+[
+ {
+  "persona": "Santiago Abascal",
+  "cargo_mas_alto": "Presidente de Vox; diputado en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": 1994,
+    "hasta": 2013,
+    "evento": "baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2013,
+    "hasta": null,
+    "evento": "cofundador; presidente desde 2014"
+   }
+  ],
+  "anio_cambio": 2013,
+  "motivo_declarado": "Discrepancia con la dirección del PP de Rajoy (política antiterrorista y territorial)",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera",
+   "https://es.wikipedia.org/wiki/Santiago_Abascal"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Alejo Vidal-Quadras",
+  "cargo_mas_alto": "Vicepresidente del Parlamento Europeo",
+  "trayectoria": [
+   {
+    "partido": "AP/PP",
+    "desde": 1983,
+    "hasta": 2014,
+    "evento": "baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2014,
+    "hasta": 2014,
+    "evento": "cofundador y primer presidente; baja en otoño de 2014"
+   }
+  ],
+  "anio_cambio": 2014,
+  "motivo_declarado": "Dejó el PP 'por falta de democracia' (según Público); dejó Vox tras las europeas de 2014",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "José Antonio Ortega Lara",
+  "cargo_mas_alto": "Miembro del comité ejecutivo provisional de Vox",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": 1987,
+    "hasta": 2008,
+    "evento": "baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2013,
+    "hasta": null,
+    "evento": "cofundador; fecha de baja no verificada"
+   }
+  ],
+  "anio_cambio": 2013,
+  "motivo_declarado": "Dejó el PP en mayo de 2008 alegando diferencias ideológicas",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Ortega_Lara",
+   "https://web.archive.org/web/20090207114454/http://actualidad.terra.es/especiales/renovacion-pp/articulo/ortega_lara_pp_2493189.htm"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Ignacio Camuñas",
+  "cargo_mas_alto": "Ministro de Relaciones con las Cortes (UCD)",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "militancia"
+   },
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": null,
+    "evento": "militancia (fechas no verificadas)"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2013,
+    "hasta": 2014,
+    "evento": "cofundador; salida tras la llegada de Abascal a la presidencia"
+   }
+  ],
+  "anio_cambio": 2013,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera",
+   "http://www.diariocritico.com/nacional/ortega-lara/ignacio-camunas/vox-/jose-luis-gonzalez-quiros/449117"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "José Luis González Quirós",
+  "cargo_mas_alto": "Presidente provisional de Vox (2013-2014)",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": 2013,
+    "evento": "baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2013,
+    "hasta": 2014,
+    "evento": "cofundador; salida"
+   }
+  ],
+  "anio_cambio": 2013,
+  "motivo_declarado": "No consta motivo declarado; Cristina Seguí le acusó de lucro irregular",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Ignacio Gil Lázaro",
+  "cargo_mas_alto": "Vicepresidente del Congreso",
+  "trayectoria": [
+   {
+    "partido": "AP/PP",
+    "desde": 1982,
+    "hasta": null,
+    "evento": "diputado durante 33 años; baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "diputado por Valencia"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://valenciaplaza.com/valenciaplaza/ignacio-gil-lazaro-diputado-del-congreso-de-los-diputados-durante-33-anos-abandona-el-pp",
+   "https://www.elindependiente.com/politica/2019/03/18/vox-ficha-vgenerales-ex-diputado-pp-caso-faisan/amp/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Iván Espinosa de los Monteros",
+  "cargo_mas_alto": "Portavoz de Vox en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2014,
+    "hasta": 2023,
+    "evento": "cofundador; secretario general 2014; baja en agosto de 2023"
+   },
+   {
+    "partido": "Atenea (think tank, no partido)",
+    "desde": 2024,
+    "hasta": null,
+    "evento": "presidente"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "No consta motivo formal; regreso a la actividad privada",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera",
+   "https://www.publico.es/politica/ivan-espinosa-monteros-abandona-vox.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Macarena Olona",
+  "cargo_mas_alto": "Candidata a la Presidencia de la Junta de Andalucía; secretaria general del grupo de Vox en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2018,
+    "hasta": 2022,
+    "evento": "salida"
+   },
+   {
+    "partido": "Caminando Juntos",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "fundadora"
+   }
+  ],
+  "anio_cambio": 2022,
+  "motivo_declarado": "Alegó 'motivos de salud'; después criticó a la dirección de Vox",
+  "fuentes": [
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Juan García-Gallardo",
+  "cargo_mas_alto": "Vicepresidente de la Junta de Castilla y León",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2019,
+    "hasta": 2025,
+    "evento": "baja y renuncia al acta (febrero 2025)"
+   }
+  ],
+  "anio_cambio": 2025,
+  "motivo_declarado": "Acusó a Vox de falta de democracia interna",
+  "fuentes": [
+   "https://theobjective.com/espana/politica/2025-02-03/juan-garcia-gallardo-dimite-vox/",
+   "https://www.mallorcadiario.com/juan-garcia-gallardo-acusa-a-vox-de-falta-de-democracia-interna-y-abandona-el-partido"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Javier Ortega Smith",
+  "cargo_mas_alto": "Secretario general de Vox; diputado en el Congreso; portavoz en el Ayuntamiento de Madrid",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2014,
+    "hasta": 2026,
+    "evento": "expulsado (marzo 2026)"
+   },
+   {
+    "partido": "Grupo Mixto (Congreso)",
+    "desde": 2026,
+    "hasta": null,
+    "evento": "paso al Mixto conservando el acta (julio 2026)"
+   }
+  ],
+  "anio_cambio": 2026,
+  "motivo_declarado": "Denunció el 'secuestro' del partido por Abascal y que 'no se ve representado'",
+  "fuentes": [
+   "https://www.elespanol.com/espana/politica/20260306/vox-expulsa-definitivamente-ortega-smith-formacion-aparta-jose-angel-antelo-direccion-nacional/1003744158136_0.html",
+   "https://www.elespanol.com/espana/politica/20260717/ortega-smith-anuncia-deja-vox-congreso-pasa-grupo-mixto-no-veo-representado/1003744325225_0.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Rocío Monasterio",
+  "cargo_mas_alto": "Presidenta de Vox Madrid; portavoz en la Asamblea de Madrid",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2014,
+    "hasta": 2024,
+    "evento": "deja la dirección de Vox Madrid y el acta (octubre 2024); permanencia como afiliada no verificada"
+   }
+  ],
+  "anio_cambio": 2024,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://www.elindependiente.com/espana/2025/11/09/ortega-smith-el-ultimo-caido-del-viejo-vox/amp/"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Mabel Campuzano",
+  "cargo_mas_alto": "Consejera de Educación de la Región de Murcia",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2018,
+    "hasta": 2020,
+    "evento": "expulsada"
+   },
+   {
+    "partido": "Independiente en Gobierno del PP",
+    "desde": 2021,
+    "hasta": 2023,
+    "evento": "consejera"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Expulsada por Vox tras enfrentamiento con la dirección regional; apoyó a López Miras en la moción de censura de 2021",
+  "fuentes": [
+   "https://alicanteplaza.es/alicanteplaza/MirasremodelasuGobiernoCeldrnEconomaCampuzanoEducacinyOrtuoPresidencia",
+   "https://www.elindependiente.com/espana/2023/01/16/lopez-miras-remodela-el-gobierno-en-murcia-y-prescinde-de-la-consejera-ex-de-vox/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Juan José Liarte",
+  "cargo_mas_alto": "Diputado regional de Murcia (portavoz de Vox)",
+  "trayectoria": [
+   {
+    "partido": "Vox",
+    "desde": 2018,
+    "hasta": 2020,
+    "evento": "expulsado"
+   },
+   {
+    "partido": "No adscrito",
+    "desde": 2020,
+    "hasta": 2023,
+    "evento": "diputado"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/liarte-vox-murcia.html",
+   "https://www.que.es/2021/03/17/diputados-expulsados-vox-contra-mocion-murcia/"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Toni Cantó",
+  "cargo_mas_alto": "Diputado en el Congreso y en Les Corts; director de la Oficina del Español (C. Madrid)",
+  "trayectoria": [
+   {
+    "partido": "UPyD",
+    "desde": 2011,
+    "hasta": 2015,
+    "evento": "baja"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "baja (marzo 2021)"
+   },
+   {
+    "partido": "PP (listas/ Gobierno de Madrid)",
+    "desde": 2021,
+    "hasta": null,
+    "evento": "fichaje"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "Su propuesta de alianza PP-Cs fue rechazada por la ejecutiva de Cs",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Fran Hervías",
+  "cargo_mas_alto": "Secretario de organización de Cs; senador",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2012,
+    "hasta": 2021,
+    "evento": "baja (marzo 2021)"
+   },
+   {
+    "partido": "PP",
+    "desde": 2021,
+    "hasta": null,
+    "evento": "fichaje (Génova)"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo en sus palabras en la fuente",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html",
+   "https://www.vozpopuli.com/espana/hervias-pp-ciudadanos-2.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Lorena Roldán",
+  "cargo_mas_alto": "Portavoz de Cs en el Senado; diputada en el Parlament",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2010,
+    "hasta": 2020,
+    "evento": "baja (dic. 2020)"
+   },
+   {
+    "partido": "PP",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "diputada en el Parlament"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Desplazada como candidata por Carlos Carrizosa (interpretación de Cs; motivo propio no citado)",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Nacho Martín Blanco",
+  "cargo_mas_alto": "Portavoz de Cs en el Parlament; diputado en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2015,
+    "hasta": 2021,
+    "evento": "baja"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "cabeza de lista por Barcelona al Congreso (23-J)"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html",
+   "https://beteve.cat/politica/nacho-martin-blanco-candidat-pp-barcelona-eleccions-generals-2023/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Marta Rivera de la Cruz",
+  "cargo_mas_alto": "Consejera de Cultura de la Comunidad de Madrid; diputada en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2015,
+    "hasta": 2021,
+    "evento": "baja (mayo 2021)"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "nº 2 de la lista del PP por Madrid al Congreso"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html",
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Isabel Franco",
+  "cargo_mas_alto": "Vicepresidenta de la Región de Murcia",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "expulsada tras votar contra la moción de censura de su partido"
+   },
+   {
+    "partido": "Independiente en Gobierno del PP",
+    "desde": 2021,
+    "hasta": 2023,
+    "evento": "consejera"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "Dijo haber firmado la moción 'por disciplina de partido' sin compartirla",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Valle Miguélez",
+  "cargo_mas_alto": "Consejera de Empresa de la Región de Murcia",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "expulsada"
+   },
+   {
+    "partido": "Gobierno del PP de Murcia",
+    "desde": 2021,
+    "hasta": null,
+    "evento": "consejera"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Francisco Álvarez",
+  "cargo_mas_alto": "Consejero de la Región de Murcia",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "expulsado"
+   },
+   {
+    "partido": "Gobierno del PP de Murcia",
+    "desde": 2021,
+    "hasta": null,
+    "evento": "consejero"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Aurora Nacarino-Brabo",
+  "cargo_mas_alto": "Diputada en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2019,
+    "evento": "diputada por Burgos"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "nº 14 de la lista del PP por Madrid"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Ruth Goñi",
+  "cargo_mas_alto": "Senadora",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "baja manteniendo escaño"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "nº 2 al Senado por Navarra"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html",
+   "https://www.publico.es/politica/toni-canto-lorena-roldan-todas-fugas-cs-pp-era-post-rivera.amp.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Juan Carlos Girauta",
+  "cargo_mas_alto": "Portavoz de Cs en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "PSC",
+    "desde": null,
+    "hasta": null,
+    "evento": "militancia juvenil"
+   },
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": null,
+    "evento": "militancia"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2014,
+    "hasta": 2020,
+    "evento": "diputado y portavoz; baja"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2024,
+    "hasta": null,
+    "evento": "nº 3 de la lista europea"
+   }
+  ],
+  "anio_cambio": 2024,
+  "motivo_declarado": "No consta motivo declarado en las fuentes revisadas",
+  "fuentes": [
+   "https://es.ara.cat/politica/juan-carlos-girauta-ficha-vox-despues-pasar-psc-pp-cs_1_4975741.html",
+   "https://www.3cat.cat/3catinfo/girauta-fitxa-per-vox-el-quart-partit-on-milita-despres-de-ciutadans-pp-i-psc/noticia/3283517/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Carina Mejías",
+  "cargo_mas_alto": "Portavoz de Cs en el Parlament; miembro de la ejecutiva nacional de Cs",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": 2012,
+    "evento": "concejala en Barcelona (fechas no verificadas)"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2012,
+    "hasta": 2021,
+    "evento": "salida"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "nº 2 de Vox por Barcelona (23-J)"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "María Ponce",
+  "cargo_mas_alto": "Senadora",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2022,
+    "evento": "baja (junio 2022)"
+   },
+   {
+    "partido": "Vox",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "nº 2 por Huelva al Congreso"
+   }
+  ],
+  "anio_cambio": 2022,
+  "motivo_declarado": "No consta motivo declarado",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/elecciones-generales-2023/batacazo-cs-28-m-transfuguismo-tres-partidos-exmiembros-para-23-j.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Ángel Garrido",
+  "cargo_mas_alto": "Presidente de la Comunidad de Madrid",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": 1995,
+    "hasta": 2019,
+    "evento": "baja (abril 2019)"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2021,
+    "evento": "consejero de Transportes en el Gobierno de Ayuso por cuota de Cs"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Anunció su fichaje por Cs a días de las elecciones de mayo de 2019; motivo concreto no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ángel_Garrido"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Silvia Clemente",
+  "cargo_mas_alto": "Presidenta de las Cortes de Castilla y León",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": 1995,
+    "hasta": 2019,
+    "evento": "baja"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "ganó primarias impugnadas; procuradora de Cs"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Silvia_Clemente"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Rosa Díez",
+  "cargo_mas_alto": "Consejera del Gobierno vasco; eurodiputada; diputada",
+  "trayectoria": [
+   {
+    "partido": "PSOE",
+    "desde": 1977,
+    "hasta": 2007,
+    "evento": "baja"
+   },
+   {
+    "partido": "UPyD",
+    "desde": 2007,
+    "hasta": 2015,
+    "evento": "fundadora y portavoz"
+   }
+  ],
+  "anio_cambio": 2007,
+  "motivo_declarado": "Discrepancia con la política territorial y antiterrorista del PSOE de Zapatero",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rosa_Díez"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Joan Mesquida",
+  "cargo_mas_alto": "Secretario de Estado de Turismo; director general de Policía y Guardia Civil",
+  "trayectoria": [
+   {
+    "partido": "PSOE (PSIB)",
+    "desde": null,
+    "hasta": null,
+    "evento": "baja"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": 2019,
+    "evento": "candidato al Congreso por Baleares"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Joan_Mesquida"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Soraya Rodríguez",
+  "cargo_mas_alto": "Portavoz del PSOE en el Congreso; secretaria de Estado de Cooperación",
+  "trayectoria": [
+   {
+    "partido": "PSOE",
+    "desde": null,
+    "hasta": 2019,
+    "evento": "baja"
+   },
+   {
+    "partido": "Cs (lista europea, independiente)",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "eurodiputada en Renew"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Desacuerdo con la política del Gobierno de Sánchez hacia el independentismo",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Soraya_Rodríguez"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Celestino Corbacho",
+  "cargo_mas_alto": "Ministro de Trabajo e Inmigración",
+  "trayectoria": [
+   {
+    "partido": "PSC-PSOE",
+    "desde": 1977,
+    "hasta": null,
+    "evento": "baja"
+   },
+   {
+    "partido": "Barcelona pel Canvi-Cs (independiente)",
+    "desde": 2019,
+    "hasta": 2019,
+    "evento": "nº 3 de la lista de Valls"
+   },
+   {
+    "partido": "Grupo municipal de Cs en Barcelona (independiente)",
+    "desde": 2019,
+    "hasta": 2023,
+    "evento": "concejal"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Rompió con Valls por su apoyo a la investidura de Colau",
+  "fuentes": [
+   "https://theobjective.com/socialista-celestino-corbacho-numero-tres-lista-valls-barcelona/",
+   "https://www.noticiasdenavarra.com/politica/2019/06/19/portazo-corbacho-valls-dificulta-todavia-2386115.amp.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Casimiro Curbelo",
+  "cargo_mas_alto": "Presidente del Cabildo de La Gomera; senador",
+  "trayectoria": [
+   {
+    "partido": "PSOE",
+    "desde": null,
+    "hasta": 2015,
+    "evento": "salida"
+   },
+   {
+    "partido": "ASG",
+    "desde": 2015,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2015,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Casimiro_Curbelo"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Ernest Maragall",
+  "cargo_mas_alto": "Conseller de Educación y de Acción Exterior; candidato a la alcaldía de Barcelona",
+  "trayectoria": [
+   {
+    "partido": "PSC",
+    "desde": 1978,
+    "hasta": 2012,
+    "evento": "baja"
+   },
+   {
+    "partido": "Nova Esquerra Catalana",
+    "desde": 2012,
+    "hasta": 2015,
+    "evento": "fundador"
+   },
+   {
+    "partido": "ERC (independiente/listas)",
+    "desde": 2015,
+    "hasta": null,
+    "evento": "eurodiputado, conseller y concejal"
+   }
+  ],
+  "anio_cambio": 2012,
+  "motivo_declarado": "Discrepancia con el PSC sobre el derecho a decidir",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ernest_Maragall"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Marina Geli",
+  "cargo_mas_alto": "Consellera de Salud",
+  "trayectoria": [
+   {
+    "partido": "PSC",
+    "desde": null,
+    "hasta": 2014,
+    "evento": "baja"
+   },
+   {
+    "partido": "Junts pel Sí (independiente)",
+    "desde": 2015,
+    "hasta": 2017,
+    "evento": "diputada"
+   }
+  ],
+  "anio_cambio": 2014,
+  "motivo_declarado": "Apoyo a la consulta sobre la independencia",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Marina_Geli"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Toni Comín",
+  "cargo_mas_alto": "Conseller de Salud; eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "Ciutadans pel Canvi/PSC",
+    "desde": 2010,
+    "hasta": 2014,
+    "evento": "diputado"
+   },
+   {
+    "partido": "ERC (independiente)",
+    "desde": 2015,
+    "hasta": 2017,
+    "evento": "conseller"
+   },
+   {
+    "partido": "Junts per Catalunya",
+    "desde": 2017,
+    "hasta": null,
+    "evento": "diputado y eurodiputado"
+   }
+  ],
+  "anio_cambio": 2014,
+  "motivo_declarado": "Apoyo al proceso independentista",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Antoni_Comín"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Irene Lozano",
+  "cargo_mas_alto": "Secretaria de Estado España Global; presidenta del CSD",
+  "trayectoria": [
+   {
+    "partido": "UPyD",
+    "desde": 2011,
+    "hasta": 2015,
+    "evento": "baja"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 2015,
+    "hasta": null,
+    "evento": "diputada"
+   }
+  ],
+  "anio_cambio": 2015,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Irene_Lozano"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "José Luis Ábalos",
+  "cargo_mas_alto": "Ministro de Transportes; secretario de organización del PSOE",
+  "trayectoria": [
+   {
+    "partido": "PSOE",
+    "desde": null,
+    "hasta": 2024,
+    "evento": "suspensión de militancia"
+   },
+   {
+    "partido": "Grupo Mixto (Congreso)",
+    "desde": 2024,
+    "hasta": null,
+    "evento": "diputado"
+   }
+  ],
+  "anio_cambio": 2024,
+  "motivo_declarado": "Se negó a entregar el acta tras el caso Koldo; defiende su inocencia",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/José_Luis_Ábalos"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Adolfo Suárez",
+  "cargo_mas_alto": "Presidente del Gobierno",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "baja"
+   },
+   {
+    "partido": "CDS",
+    "desde": 1982,
+    "hasta": 1991,
+    "evento": "fundador y presidente"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "No logró recuperar la dirección de UCD (julio 1982)",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Agustín Rodríguez Sahagún",
+  "cargo_mas_alto": "Ministro de Defensa; alcalde de Madrid",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "baja"
+   },
+   {
+    "partido": "CDS",
+    "desde": 1982,
+    "hasta": 1991,
+    "evento": "cofundador; alcalde de Madrid 1989-1991"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "Siguió a Suárez",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Agustín_Rodríguez_Sahagún"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Francisco Fernández Ordóñez",
+  "cargo_mas_alto": "Ministro de Asuntos Exteriores",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "baja"
+   },
+   {
+    "partido": "PAD",
+    "desde": 1982,
+    "hasta": 1982,
+    "evento": "fundador"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 1982,
+    "hasta": 1992,
+    "evento": "ministro con González"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "Discrepancia con el giro conservador de UCD (divorcio)",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Francisco_Fernández_Ordóñez"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Miguel Herrero de Miñón",
+  "cargo_mas_alto": "Portavoz de UCD; padre de la Constitución",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "baja"
+   },
+   {
+    "partido": "AP",
+    "desde": 1982,
+    "hasta": 1987,
+    "evento": "diputado y portavoz"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Miguel_Herrero_y_Rodríguez_de_Miñón"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Óscar Alzaga",
+  "cargo_mas_alto": "Diputado",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "baja"
+   },
+   {
+    "partido": "PDP",
+    "desde": 1982,
+    "hasta": 1988,
+    "evento": "fundador y presidente"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Óscar_Alzaga"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Jaime Mayor Oreja",
+  "cargo_mas_alto": "Ministro del Interior; eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1983,
+    "evento": "militancia"
+   },
+   {
+    "partido": "AP/PP",
+    "desde": 1987,
+    "hasta": null,
+    "evento": "militancia"
+   }
+  ],
+  "anio_cambio": 1983,
+  "motivo_declarado": "Desaparición de UCD",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Jaime_Mayor_Oreja"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Marcelino Oreja",
+  "cargo_mas_alto": "Ministro de Asuntos Exteriores; comisario europeo",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1983,
+    "evento": "militancia"
+   },
+   {
+    "partido": "PP",
+    "desde": 1989,
+    "hasta": null,
+    "evento": "cabeza de lista europea 1989"
+   }
+  ],
+  "anio_cambio": 1989,
+  "motivo_declarado": "Desaparición de UCD",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Marcelino_Oreja_Aguirre"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Rodolfo Martín Villa",
+  "cargo_mas_alto": "Vicepresidente del Gobierno",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1983,
+    "evento": "militancia"
+   },
+   {
+    "partido": "AP/PP",
+    "desde": 1989,
+    "hasta": null,
+    "evento": "militancia; diputado"
+   }
+  ],
+  "anio_cambio": 1989,
+  "motivo_declarado": "Desaparición de UCD",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rodolfo_Martín_Villa"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Eduardo Punset",
+  "cargo_mas_alto": "Ministro para las Relaciones con las CCEE; eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1978,
+    "hasta": 1982,
+    "evento": "militancia"
+   },
+   {
+    "partido": "CDS",
+    "desde": 1986,
+    "hasta": 1994,
+    "evento": "eurodiputado"
+   }
+  ],
+  "anio_cambio": 1986,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Eduard_Punset"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Lorenzo Olarte",
+  "cargo_mas_alto": "Presidente del Gobierno de Canarias",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1982,
+    "evento": "militancia"
+   },
+   {
+    "partido": "CCN",
+    "desde": 1982,
+    "hasta": 1993,
+    "evento": "fundador"
+   },
+   {
+    "partido": "CC",
+    "desde": 1993,
+    "hasta": null,
+    "evento": "integración"
+   }
+  ],
+  "anio_cambio": 1982,
+  "motivo_declarado": "Desaparición de UCD",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Lorenzo_Olarte"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Rafael Arias-Salgado",
+  "cargo_mas_alto": "Ministro de Fomento",
+  "trayectoria": [
+   {
+    "partido": "UCD",
+    "desde": 1977,
+    "hasta": 1983,
+    "evento": "secretario general"
+   },
+   {
+    "partido": "AP/PP",
+    "desde": 1986,
+    "hasta": null,
+    "evento": "ministro con Aznar (1996-2000)"
+   }
+  ],
+  "anio_cambio": 1986,
+  "motivo_declarado": "Desaparición de UCD",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rafael_Arias-Salgado"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Francisco Álvarez-Cascos",
+  "cargo_mas_alto": "Vicepresidente del Gobierno; presidente del Principado de Asturias",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": 1976,
+    "hasta": 2011,
+    "evento": "baja voluntaria"
+   },
+   {
+    "partido": "Foro Asturias",
+    "desde": 2011,
+    "hasta": 2020,
+    "evento": "fundador; expulsado en 2020"
+   }
+  ],
+  "anio_cambio": 2011,
+  "motivo_declarado": "Desacuerdo con el PP de Asturias sobre su candidatura autonómica",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Francisco_Álvarez-Cascos"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Isidro Martínez Oblanca",
+  "cargo_mas_alto": "Senador y diputado",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": 2011,
+    "evento": "baja"
+   },
+   {
+    "partido": "Foro Asturias",
+    "desde": 2011,
+    "hasta": null,
+    "evento": "senador y diputado (coaliciones PP-Foro)"
+   }
+  ],
+  "anio_cambio": 2011,
+  "motivo_declarado": "Siguió a Cascos",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Isidro_Martínez_Oblanca"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Jorge Verstrynge",
+  "cargo_mas_alto": "Secretario general de AP",
+  "trayectoria": [
+   {
+    "partido": "AP",
+    "desde": 1976,
+    "hasta": 1986,
+    "evento": "baja"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 1993,
+    "hasta": null,
+    "evento": "militancia (fechas no verificadas)"
+   }
+  ],
+  "anio_cambio": 1986,
+  "motivo_declarado": "Ruptura con Fraga",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Jorge_Verstrynge"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Juan Hormaechea",
+  "cargo_mas_alto": "Presidente de Cantabria",
+  "trayectoria": [
+   {
+    "partido": "AP/PP (independiente)",
+    "desde": 1987,
+    "hasta": 1990,
+    "evento": "presidente con apoyo de AP"
+   },
+   {
+    "partido": "UPCA",
+    "desde": 1990,
+    "hasta": 1995,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 1990,
+  "motivo_declarado": "Ruptura con el PP regional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Juan_Hormaechea"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Josep Piqué",
+  "cargo_mas_alto": "Ministro de Asuntos Exteriores; presidente del PP catalán",
+  "trayectoria": [
+   {
+    "partido": "PSUC",
+    "desde": null,
+    "hasta": null,
+    "evento": "militancia juvenil"
+   },
+   {
+    "partido": "PP",
+    "desde": 1997,
+    "hasta": 2007,
+    "evento": "militancia; ministro desde 1996 como independiente"
+   }
+  ],
+  "anio_cambio": 1997,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Josep_Piqué"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Rafael Blasco",
+  "cargo_mas_alto": "Conseller de la Generalitat Valenciana",
+  "trayectoria": [
+   {
+    "partido": "PSPV-PSOE",
+    "desde": null,
+    "hasta": 1989,
+    "evento": "conseller con Lerma; salida"
+   },
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": 2012,
+    "evento": "conseller con Zaplana y Camps"
+   }
+  ],
+  "anio_cambio": null,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rafael_Blasco"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Sergio Sayas",
+  "cargo_mas_alto": "Diputado en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "UPN",
+    "desde": null,
+    "hasta": 2022,
+    "evento": "expulsado por votar contra la reforma laboral"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "afiliación"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "Votó contra la reforma laboral desobedeciendo a UPN; acusó a Esparza de acercamiento al PSOE",
+  "fuentes": [
+   "https://www.noticiasdenavarra.com/actualidad/2022/03/17/sayas-esparza-emprendido-imparable-acercamiento-2089111.html",
+   "https://www.esdiario.com/nacional/230117/106729/diputados-sergio-sayas-carlos-garcia-adanero-unen-pp-navarra.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Carlos García Adanero",
+  "cargo_mas_alto": "Diputado en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "UPN",
+    "desde": null,
+    "hasta": 2022,
+    "evento": "expulsado por votar contra la reforma laboral"
+   },
+   {
+    "partido": "PP",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "afiliación"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "Votó contra la reforma laboral desobedeciendo a UPN",
+  "fuentes": [
+   "https://www.esdiario.com/nacional/230117/106729/diputados-sergio-sayas-carlos-garcia-adanero-unen-pp-navarra.html",
+   "https://www.noticiasdenavarra.com/politica/2023/01/16/upn-llama-traidor-mentiroso-pp-6348652.amp.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Juan Cruz Alli",
+  "cargo_mas_alto": "Presidente del Gobierno de Navarra",
+  "trayectoria": [
+   {
+    "partido": "UPN",
+    "desde": 1991,
+    "hasta": 1995,
+    "evento": "baja"
+   },
+   {
+    "partido": "CDN",
+    "desde": 1995,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 1995,
+  "motivo_declarado": "Rechazo al pacto UPN-PP",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Juan_Cruz_Alli"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Íñigo Errejón",
+  "cargo_mas_alto": "Portavoz de Sumar en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2019,
+    "evento": "cofundador; baja"
+   },
+   {
+    "partido": "Más Madrid / Más País",
+    "desde": 2019,
+    "hasta": 2023,
+    "evento": "fundador"
+   },
+   {
+    "partido": "Sumar",
+    "desde": 2023,
+    "hasta": 2024,
+    "evento": "portavoz; dimisión y abandono de la política (oct. 2024)"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Discrepancias estratégicas con Iglesias; salida en 2024 tras acusaciones de acoso sexual",
+  "fuentes": [
+   "https://es.ara.cat/politica/errejon-dimite-deja-politica_1_5180900.html",
+   "https://es.ara.cat/politica/desbandada-sumar-catorce-nombres-han-plegado-anos-medio_1_5787658.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Rita Maestre",
+  "cargo_mas_alto": "Portavoz de Más Madrid en el Ayuntamiento de Madrid",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2019,
+    "evento": "baja"
+   },
+   {
+    "partido": "Más Madrid",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "portavoz municipal"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Siguió a Carmena y Errejón",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rita_Maestre"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Mónica García",
+  "cargo_mas_alto": "Ministra de Sanidad",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2015,
+    "hasta": 2019,
+    "evento": "diputada en la Asamblea; baja"
+   },
+   {
+    "partido": "Más Madrid",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "portavoz y candidata"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Se integró en el proyecto de Carmena y Errejón",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Mónica_García_Gómez"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Tania Sánchez",
+  "cargo_mas_alto": "Diputada en el Congreso y en la Asamblea de Madrid",
+  "trayectoria": [
+   {
+    "partido": "IU",
+    "desde": 2003,
+    "hasta": 2015,
+    "evento": "baja"
+   },
+   {
+    "partido": "Podemos",
+    "desde": 2015,
+    "hasta": 2019,
+    "evento": "diputada"
+   },
+   {
+    "partido": "Más Madrid / Más País",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "militancia"
+   }
+  ],
+  "anio_cambio": 2015,
+  "motivo_declarado": "Ruptura con IU-Madrid",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Tania_Sánchez"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Teresa Rodríguez",
+  "cargo_mas_alto": "Eurodiputada; portavoz de Adelante Andalucía",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2020,
+    "evento": "salida (con Anticapitalistas)"
+   },
+   {
+    "partido": "Adelante Andalucía",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "portavoz y fundadora del partido"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Desacuerdo con la entrada de Podemos en el Gobierno con el PSOE",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Teresa_Rodríguez_(política)"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "José María González 'Kichi'",
+  "cargo_mas_alto": "Alcalde de Cádiz",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2020,
+    "evento": "salida"
+   },
+   {
+    "partido": "Adelante Andalucía",
+    "desde": 2021,
+    "hasta": null,
+    "evento": "militancia"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Siguió a Anticapitalistas",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/José_María_González_Santos"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Alberto Rodríguez",
+  "cargo_mas_alto": "Secretario de Organización de Podemos; diputado",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2021,
+    "evento": "baja (tras perder el escaño por condena)"
+   },
+   {
+    "partido": "Drago Canarias",
+    "desde": 2022,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2021,
+  "motivo_declarado": "Discrepancia con la dirección de Podemos por la retirada del acta",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Alberto_Rodríguez_Rodríguez"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Pablo Echenique",
+  "cargo_mas_alto": "Secretario de Organización de Podemos; portavoz en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "Cs",
+    "desde": 2013,
+    "hasta": 2013,
+    "evento": "militancia breve"
+   },
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": null,
+    "evento": "eurodiputado y dirigente"
+   }
+  ],
+  "anio_cambio": 2014,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Pablo_Echenique"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Pablo Bustinduy",
+  "cargo_mas_alto": "Ministro de Derechos Sociales",
+  "trayectoria": [
+   {
+    "partido": "Podemos",
+    "desde": 2014,
+    "hasta": 2019,
+    "evento": "secretario de Internacional; salida"
+   },
+   {
+    "partido": "Sumar",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "ministro"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Pablo_Bustinduy"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Yolanda Díaz",
+  "cargo_mas_alto": "Vicepresidenta segunda del Gobierno; ministra de Trabajo",
+  "trayectoria": [
+   {
+    "partido": "PCE/EU-IU",
+    "desde": null,
+    "hasta": null,
+    "evento": "militancia"
+   },
+   {
+    "partido": "AGE / En Marea / Unidas Podemos",
+    "desde": 2012,
+    "hasta": 2023,
+    "evento": "coaliciones"
+   },
+   {
+    "partido": "Movimiento Sumar",
+    "desde": 2023,
+    "hasta": null,
+    "evento": "fundadora; deja la dirección orgánica en 2024"
+   }
+  ],
+  "anio_cambio": 2023,
+  "motivo_declarado": "Lanza Sumar como proyecto propio",
+  "fuentes": [
+   "https://www.articulo14.es/politica/veronica-martinez-barbero-y-rosa-martinez-nuevas-lideres-de-sumar-20260711.html"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Gaspar Llamazares",
+  "cargo_mas_alto": "Coordinador general de IU",
+  "trayectoria": [
+   {
+    "partido": "PCE/IU",
+    "desde": 1981,
+    "hasta": 2017,
+    "evento": "baja"
+   },
+   {
+    "partido": "Actúa",
+    "desde": 2017,
+    "hasta": null,
+    "evento": "cofundador"
+   }
+  ],
+  "anio_cambio": 2017,
+  "motivo_declarado": "Discrepancia con la línea de Garzón y la alianza con Podemos",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Gaspar_Llamazares"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Rosa Aguilar",
+  "cargo_mas_alto": "Ministra de Medio Ambiente; alcaldesa de Córdoba",
+  "trayectoria": [
+   {
+    "partido": "PCE/IU",
+    "desde": null,
+    "hasta": 2009,
+    "evento": "baja"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 2009,
+    "hasta": null,
+    "evento": "consejera, ministra"
+   }
+  ],
+  "anio_cambio": 2009,
+  "motivo_declarado": "Aceptó entrar en el Gobierno andaluz de Griñán",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Rosa_Aguilar"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Diego López Garrido",
+  "cargo_mas_alto": "Secretario de Estado para la UE",
+  "trayectoria": [
+   {
+    "partido": "PCE/IU",
+    "desde": null,
+    "hasta": 1997,
+    "evento": "salida"
+   },
+   {
+    "partido": "Nueva Izquierda",
+    "desde": 1997,
+    "hasta": 2001,
+    "evento": "fundador"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 2001,
+    "hasta": null,
+    "evento": "diputado"
+   }
+  ],
+  "anio_cambio": 1997,
+  "motivo_declarado": "Discrepancia con la línea de Anguita",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Diego_López_Garrido"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Cristina Almeida",
+  "cargo_mas_alto": "Diputada",
+  "trayectoria": [
+   {
+    "partido": "PCE/IU",
+    "desde": null,
+    "hasta": 1997,
+    "evento": "salida"
+   },
+   {
+    "partido": "Nueva Izquierda",
+    "desde": 1997,
+    "hasta": 2001,
+    "evento": "fundadora"
+   },
+   {
+    "partido": "PSOE (listas)",
+    "desde": 1999,
+    "hasta": null,
+    "evento": "candidata en la Comunidad de Madrid"
+   }
+  ],
+  "anio_cambio": 1997,
+  "motivo_declarado": "Discrepancia con la línea de Anguita",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Cristina_Almeida"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Ramón Tamames",
+  "cargo_mas_alto": "Teniente de alcalde de Madrid; candidato de la moción de censura de Vox (2023)",
+  "trayectoria": [
+   {
+    "partido": "PCE",
+    "desde": null,
+    "hasta": 1981,
+    "evento": "baja"
+   },
+   {
+    "partido": "Federación Progresista / IU",
+    "desde": 1984,
+    "hasta": null,
+    "evento": "cofundador (fechas no verificadas)"
+   },
+   {
+    "partido": "Independiente propuesto por Vox",
+    "desde": 2023,
+    "hasta": 2023,
+    "evento": "candidato en la moción de censura"
+   }
+  ],
+  "anio_cambio": 1981,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ramón_Tamames"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Enrique Curiel",
+  "cargo_mas_alto": "Vicesecretario general del PCE; delegado del Gobierno",
+  "trayectoria": [
+   {
+    "partido": "PCE",
+    "desde": null,
+    "hasta": 1988,
+    "evento": "baja"
+   },
+   {
+    "partido": "PSOE",
+    "desde": 1990,
+    "hasta": null,
+    "evento": "militancia"
+   }
+  ],
+  "anio_cambio": 1988,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Enrique_Curiel"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Carles Puigdemont",
+  "cargo_mas_alto": "Presidente de la Generalitat",
+  "trayectoria": [
+   {
+    "partido": "CDC",
+    "desde": 1980,
+    "hasta": 2016,
+    "evento": "militancia"
+   },
+   {
+    "partido": "PDeCAT",
+    "desde": 2016,
+    "hasta": 2020,
+    "evento": "salida"
+   },
+   {
+    "partido": "Junts per Catalunya",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "fundador y presidente"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Ruptura con el PDeCAT por el control de la marca JxCat",
+  "fuentes": [
+   "https://www.catalannews.com/politics/item/pdecat-announces-end-to-political-activity"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Jordi Turull",
+  "cargo_mas_alto": "Conseller de la Presidencia; secretario general de Junts",
+  "trayectoria": [
+   {
+    "partido": "CDC",
+    "desde": null,
+    "hasta": 2016,
+    "evento": "militancia"
+   },
+   {
+    "partido": "PDeCAT",
+    "desde": 2016,
+    "hasta": 2020,
+    "evento": "salida"
+   },
+   {
+    "partido": "Junts",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "secretario general"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Siguió a Puigdemont",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Jordi_Turull"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Míriam Nogueras",
+  "cargo_mas_alto": "Portavoz de Junts en el Congreso",
+  "trayectoria": [
+   {
+    "partido": "PDeCAT",
+    "desde": 2016,
+    "hasta": 2020,
+    "evento": "salida"
+   },
+   {
+    "partido": "Junts",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "portavoz"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Siguió a Puigdemont",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Míriam_Nogueras"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Marta Pascal",
+  "cargo_mas_alto": "Coordinadora general del PDeCAT; senadora",
+  "trayectoria": [
+   {
+    "partido": "CDC/PDeCAT",
+    "desde": null,
+    "hasta": 2020,
+    "evento": "baja"
+   },
+   {
+    "partido": "PNC",
+    "desde": 2020,
+    "hasta": null,
+    "evento": "fundadora"
+   }
+  ],
+  "anio_cambio": 2020,
+  "motivo_declarado": "Rechazo a la vía unilateral",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Marta_Pascal"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Clara Ponsatí",
+  "cargo_mas_alto": "Consellera de Educación; eurodiputada",
+  "trayectoria": [
+   {
+    "partido": "Junts per Catalunya (independiente)",
+    "desde": 2017,
+    "hasta": 2023,
+    "evento": "eurodiputada"
+   },
+   {
+    "partido": "Alhora",
+    "desde": 2024,
+    "hasta": null,
+    "evento": "cofundadora; candidata 12-M"
+   }
+  ],
+  "anio_cambio": 2024,
+  "motivo_declarado": "Crear un espacio independentista nuevo; se apartó tras el 12-M",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Alhora",
+   "https://naciodigital.cat/politica/ponsati-aparta-primera-linia-politica-cal-replantejar-projecte.html"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Ramon Espadaler",
+  "cargo_mas_alto": "Conseller de Interior y de Justicia",
+  "trayectoria": [
+   {
+    "partido": "UDC",
+    "desde": null,
+    "hasta": 2017,
+    "evento": "disolución"
+   },
+   {
+    "partido": "Units per Avançar",
+    "desde": 2017,
+    "hasta": null,
+    "evento": "fundador; en listas del PSC; conseller de Justicia (2024)"
+   }
+  ],
+  "anio_cambio": 2017,
+  "motivo_declarado": "Rechazo a la independencia; alianza con el PSC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ramon_Espadaler"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Antoni Castellà",
+  "cargo_mas_alto": "Secretario de Universidades; diputado",
+  "trayectoria": [
+   {
+    "partido": "UDC",
+    "desde": null,
+    "hasta": 2015,
+    "evento": "salida"
+   },
+   {
+    "partido": "Demòcrates de Catalunya",
+    "desde": 2015,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2015,
+  "motivo_declarado": "Apoyo a la independencia frente a la línea de Duran",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Antoni_Castellà"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Àngel Colom",
+  "cargo_mas_alto": "Secretario general de ERC",
+  "trayectoria": [
+   {
+    "partido": "ERC",
+    "desde": 1987,
+    "hasta": 1996,
+    "evento": "baja"
+   },
+   {
+    "partido": "PI",
+    "desde": 1996,
+    "hasta": 1999,
+    "evento": "fundador"
+   },
+   {
+    "partido": "CDC",
+    "desde": 1999,
+    "hasta": null,
+    "evento": "militancia"
+   }
+  ],
+  "anio_cambio": 1996,
+  "motivo_declarado": "Conflicto interno en ERC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Àngel_Colom"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Pilar Rahola",
+  "cargo_mas_alto": "Diputada en el Congreso; teniente de alcalde de Barcelona",
+  "trayectoria": [
+   {
+    "partido": "ERC",
+    "desde": 1990,
+    "hasta": 1996,
+    "evento": "baja"
+   },
+   {
+    "partido": "PI",
+    "desde": 1996,
+    "hasta": 1999,
+    "evento": "cofundadora"
+   }
+  ],
+  "anio_cambio": 1996,
+  "motivo_declarado": "Conflicto interno en ERC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Pilar_Rahola"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Joan Carretero",
+  "cargo_mas_alto": "Conseller de Gobernación",
+  "trayectoria": [
+   {
+    "partido": "ERC",
+    "desde": null,
+    "hasta": 2009,
+    "evento": "expulsado/salida"
+   },
+   {
+    "partido": "Reagrupament",
+    "desde": 2009,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2009,
+  "motivo_declarado": "Rechazo al tripartito y a la línea de ERC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Joan_Carretero"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Alfons López Tena",
+  "cargo_mas_alto": "Diputado en el Parlament",
+  "trayectoria": [
+   {
+    "partido": "CDC",
+    "desde": null,
+    "hasta": 2010,
+    "evento": "baja"
+   },
+   {
+    "partido": "Solidaritat Catalana per la Independència",
+    "desde": 2010,
+    "hasta": 2012,
+    "evento": "cofundador"
+   }
+  ],
+  "anio_cambio": 2010,
+  "motivo_declarado": "Independentismo inmediato",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Alfons_López_Tena"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Jordi Cañas",
+  "cargo_mas_alto": "Portavoz de Cs en el Parlament; eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "PSC",
+    "desde": null,
+    "hasta": 2010,
+    "evento": "baja"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2010,
+    "hasta": null,
+    "evento": "diputado y eurodiputado"
+   }
+  ],
+  "anio_cambio": 2010,
+  "motivo_declarado": "Discrepancia con el catalanismo del PSC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Jordi_Cañas"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Carlos Garaikoetxea",
+  "cargo_mas_alto": "Lehendakari",
+  "trayectoria": [
+   {
+    "partido": "PNV",
+    "desde": null,
+    "hasta": 1986,
+    "evento": "salida"
+   },
+   {
+    "partido": "EA",
+    "desde": 1986,
+    "hasta": null,
+    "evento": "fundador y presidente"
+   }
+  ],
+  "anio_cambio": 1986,
+  "motivo_declarado": "Enfrentamiento con la dirección del PNV (Arzalluz) sobre el modelo territorial",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Carlos_Garaikoetxea"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Mario Onaindia",
+  "cargo_mas_alto": "Secretario general de EE; senador",
+  "trayectoria": [
+   {
+    "partido": "EE",
+    "desde": 1977,
+    "hasta": 1993,
+    "evento": "fusión"
+   },
+   {
+    "partido": "PSE-EE (PSOE)",
+    "desde": 1993,
+    "hasta": 2003,
+    "evento": "senador"
+   }
+  ],
+  "anio_cambio": 1993,
+  "motivo_declarado": "Apoyó la fusión de EE con el PSE",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Mario_Onaindia"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Patxi Zabaleta",
+  "cargo_mas_alto": "Parlamentario de Navarra",
+  "trayectoria": [
+   {
+    "partido": "HB/Batasuna",
+    "desde": null,
+    "hasta": 2001,
+    "evento": "salida"
+   },
+   {
+    "partido": "Aralar",
+    "desde": 2001,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2001,
+  "motivo_declarado": "Rechazo a la violencia de ETA",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Patxi_Zabaleta"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Joseba Azkarraga",
+  "cargo_mas_alto": "Consejero de Justicia del Gobierno vasco",
+  "trayectoria": [
+   {
+    "partido": "PNV",
+    "desde": null,
+    "hasta": 1986,
+    "evento": "salida"
+   },
+   {
+    "partido": "EA",
+    "desde": 1986,
+    "hasta": null,
+    "evento": "consejero 1998-2009"
+   }
+  ],
+  "anio_cambio": 1986,
+  "motivo_declarado": "Siguió a Garaikoetxea",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Joseba_Azkarraga"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Xosé Manuel Beiras",
+  "cargo_mas_alto": "Portavoz nacional del BNG; diputado",
+  "trayectoria": [
+   {
+    "partido": "BNG",
+    "desde": 1982,
+    "hasta": 2012,
+    "evento": "baja"
+   },
+   {
+    "partido": "Anova",
+    "desde": 2012,
+    "hasta": null,
+    "evento": "fundador; AGE"
+   }
+  ],
+  "anio_cambio": 2012,
+  "motivo_declarado": "Discrepancias con la dirección de la UPG",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Xosé_Manuel_Beiras"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Camilo Nogueira",
+  "cargo_mas_alto": "Eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "PSG-EG",
+    "desde": null,
+    "hasta": 1994,
+    "evento": "fusión"
+   },
+   {
+    "partido": "BNG",
+    "desde": 1994,
+    "hasta": null,
+    "evento": "eurodiputado 1999-2004"
+   }
+  ],
+  "anio_cambio": 1994,
+  "motivo_declarado": "Integración de Esquerda Galega en el BNG",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Camilo_Nogueira"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Román Rodríguez",
+  "cargo_mas_alto": "Presidente de Canarias; vicepresidente de Canarias",
+  "trayectoria": [
+   {
+    "partido": "ICAN/CC",
+    "desde": null,
+    "hasta": 2005,
+    "evento": "salida"
+   },
+   {
+    "partido": "Nueva Canarias",
+    "desde": 2005,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2005,
+  "motivo_declarado": "Discrepancia con la dirección de CC",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Román_Rodríguez"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Mónica Oltra",
+  "cargo_mas_alto": "Vicepresidenta de la Generalitat Valenciana",
+  "trayectoria": [
+   {
+    "partido": "EUPV",
+    "desde": null,
+    "hasta": 2007,
+    "evento": "salida"
+   },
+   {
+    "partido": "Iniciativa del Poble Valencià / Compromís",
+    "desde": 2007,
+    "hasta": 2022,
+    "evento": "fundadora; dimisión"
+   }
+  ],
+  "anio_cambio": 2007,
+  "motivo_declarado": "Ruptura con EUPV",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Mónica_Oltra"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Àgueda Micó",
+  "cargo_mas_alto": "Diputada en el Congreso; portavoz de Compromís",
+  "trayectoria": [
+   {
+    "partido": "Grupo Sumar",
+    "desde": 2023,
+    "hasta": 2025,
+    "evento": "salida"
+   },
+   {
+    "partido": "Grupo Mixto (Més-Compromís)",
+    "desde": 2025,
+    "hasta": null,
+    "evento": "diputada"
+   }
+  ],
+  "anio_cambio": 2025,
+  "motivo_declarado": "Discrepancias con Yolanda Díaz y reclamación de libertad de voto",
+  "fuentes": [
+   "https://www.vozpopuli.com/espana/comunidad-valenciana/la-portavoz-de-compromis-abandona-sumar-por-las-discrepancias-con-diaz-y-se-pasa-al-mixto.html",
+   "https://www.vilaweb.cat/noticies/mes-compromis-trenca-sumar-agueda-mico-grup-mixt/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Maite Pagazaurtundúa",
+  "cargo_mas_alto": "Eurodiputada",
+  "trayectoria": [
+   {
+    "partido": "PSOE",
+    "desde": null,
+    "hasta": 2007,
+    "evento": "salida"
+   },
+   {
+    "partido": "UPyD",
+    "desde": null,
+    "hasta": 2019,
+    "evento": "eurodiputada"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2019,
+    "hasta": null,
+    "evento": "eurodiputada"
+   }
+  ],
+  "anio_cambio": 2019,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Maite_Pagazaurtundúa"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Fernando Maura",
+  "cargo_mas_alto": "Eurodiputado; diputado",
+  "trayectoria": [
+   {
+    "partido": "PP",
+    "desde": null,
+    "hasta": 2009,
+    "evento": "baja"
+   },
+   {
+    "partido": "UPyD",
+    "desde": 2009,
+    "hasta": 2015,
+    "evento": "eurodiputado; salida"
+   },
+   {
+    "partido": "Cs",
+    "desde": 2015,
+    "hasta": null,
+    "evento": "diputado"
+   }
+  ],
+  "anio_cambio": 2015,
+  "motivo_declarado": "Motivo declarado no verificado",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Fernando_Maura"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Alvise Pérez",
+  "cargo_mas_alto": "Eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "UPyD",
+    "desde": null,
+    "hasta": null,
+    "evento": "colaboración"
+   },
+   {
+    "partido": "Cs",
+    "desde": null,
+    "hasta": 2019,
+    "evento": "asesor/afiliación"
+   },
+   {
+    "partido": "SALF",
+    "desde": 2024,
+    "hasta": null,
+    "evento": "fundador"
+   }
+  ],
+  "anio_cambio": 2024,
+  "motivo_declarado": "Lanzar un proyecto propio 'anticorrupción'",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Se_Acab%C3%B3_La_Fiesta"
+  ],
+  "confianza": "media"
+ },
+ {
+  "persona": "Diego Solier",
+  "cargo_mas_alto": "Eurodiputado",
+  "trayectoria": [
+   {
+    "partido": "SALF",
+    "desde": 2024,
+    "hasta": 2025,
+    "evento": "salida (mayo 2025)"
+   },
+   {
+    "partido": "Independiente (ECR)",
+    "desde": 2025,
+    "hasta": null,
+    "evento": "eurodiputado"
+   }
+  ],
+  "anio_cambio": 2025,
+  "motivo_declarado": "Acusó a Alvise de 'matonismo y chantaje'",
+  "fuentes": [
+   "https://www.elconfidencial.com/mundo/2025-05-06/eurodiputados-lista-alvise-independientes-rompen-salf_4122895/"
+  ],
+  "confianza": "alta"
+ },
+ {
+  "persona": "Nora Junco",
+  "cargo_mas_alto": "Eurodiputada",
+  "trayectoria": [
+   {
+    "partido": "SALF",
+    "desde": 2024,
+    "hasta": 2025,
+    "evento": "salida (mayo 2025)"
+   },
+   {
+    "partido": "Independiente (ECR)",
+    "desde": 2025,
+    "hasta": null,
+    "evento": "eurodiputada"
+   }
+  ],
+  "anio_cambio": 2025,
+  "motivo_declarado": "Acusó a Alvise de 'matonismo y chantaje'",
+  "fuentes": [
+   "https://www.elconfidencial.com/mundo/2025-05-06/eurodiputados-lista-alvise-independientes-rompen-salf_4122895/"
+  ],
+  "confianza": "alta"
+ }
+]

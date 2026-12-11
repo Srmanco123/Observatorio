@@ -1,0 +1,74 @@
+[
+ {
+  "gobierno": "aznar1",
+  "total_altos_cargos": null,
+  "fecha_referencia": null,
+  "fuente": null,
+  "nota": "Sin serie oficial comparable localizada (los informes semestrales de la Oficina de Conflictos de Intereses empiezan en 2014)."
+ },
+ {
+  "gobierno": "aznar2",
+  "total_altos_cargos": null,
+  "fecha_referencia": null,
+  "fuente": null,
+  "nota": "Sin serie oficial comparable localizada (los informes semestrales de la Oficina de Conflictos de Intereses empiezan en 2014)."
+ },
+ {
+  "gobierno": "zapatero1",
+  "total_altos_cargos": null,
+  "fecha_referencia": null,
+  "fuente": null,
+  "nota": "Sin serie oficial comparable localizada (los informes semestrales de la Oficina de Conflictos de Intereses empiezan en 2014)."
+ },
+ {
+  "gobierno": "zapatero2",
+  "total_altos_cargos": null,
+  "fecha_referencia": null,
+  "fuente": null,
+  "nota": "Sin serie oficial comparable localizada (los informes semestrales de la Oficina de Conflictos de Intereses empiezan en 2014)."
+ },
+ {
+  "gobierno": "rajoy1",
+  "total_altos_cargos": 653,
+  "fecha_referencia": "2015-12-31",
+  "fuente": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/incompatibilidad-conflicto-intereses/informe-cumplimiento-altos-cargos/2015_Segundo_semestre.pdf",
+  "nota": "Altos cargos de la AGE obligados a declarar (Ley 3/2015): incluye ministros, organismos públicos, embajadores, sociedades y entidades del sector público estatal; no solo SE/SG/Subsec/DG."
+ },
+ {
+  "gobierno": "rajoy2",
+  "total_altos_cargos": 671,
+  "fecha_referencia": "2017-12-31",
+  "fuente": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/incompatibilidad-conflicto-intereses/informe-cumplimiento-altos-cargos/2017_Segundo_semestre.pdf",
+  "nota": "Altos cargos de la AGE obligados a declarar (Ley 3/2015): incluye ministros, organismos públicos, embajadores, sociedades y entidades del sector público estatal; no solo SE/SG/Subsec/DG.",
+  "serie_adicional": {
+   "2018-05-31": 671
+  }
+ },
+ {
+  "gobierno": "sanchez1",
+  "total_altos_cargos": 666,
+  "fecha_referencia": "2019-12-31",
+  "fuente": "https://transparencia.gob.es/transparencia/dam/jcr:06c9ee9b-5c29-454c-a1b8-31097f40277e/IC_2SEMESTRE_2019.pdf",
+  "nota": "Altos cargos de la AGE obligados a declarar (Ley 3/2015): incluye ministros, organismos públicos, embajadores, sociedades y entidades del sector público estatal; no solo SE/SG/Subsec/DG."
+ },
+ {
+  "gobierno": "sanchez2",
+  "total_altos_cargos": 746,
+  "fecha_referencia": "2021-12-31",
+  "fuente": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/incompatibilidad-conflicto-intereses/informe-cumplimiento-altos-cargos/INFORME_EXTENSO_SEGUNDO_SEMESTRE_2021.pdf",
+  "nota": "Altos cargos de la AGE obligados a declarar (Ley 3/2015): incluye ministros, organismos públicos, embajadores, sociedades y entidades del sector público estatal; no solo SE/SG/Subsec/DG."
+ },
+ {
+  "gobierno": "sanchez3",
+  "total_altos_cargos": 823,
+  "fecha_referencia": "2026-06-30",
+  "fuente": "https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/incompatibilidad-conflicto-intereses/informe-cumplimiento-altos-cargos/2026_Primer_semestre.pdf",
+  "nota": "Altos cargos de la AGE obligados a declarar (Ley 3/2015): incluye ministros, organismos públicos, embajadores, sociedades y entidades del sector público estatal; no solo SE/SG/Subsec/DG.",
+  "serie_adicional": {
+   "2023-12-31": 757,
+   "2024-12-31": 799,
+   "2025-12-31": 819,
+   "2026-06-30": 823
+  }
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "gobierno": "rajoy1",
+  "partido_presidente": "PP",
+  "desde_datos": "2012-01-01",
+  "hasta_datos": "2016-11-03",
+  "meses": 58.1,
+  "adjudicaciones": 29047,
+  "importe_total": 13155871064.99,
+  "importe_privado": 8642809813.5,
+  "pct_privado": 65.7,
+  "importe_privado_mes": 148757483.88,
+  "importe_negociado_sin_publicidad_privado": 1680284031.6,
+  "pct_nsp_privado": 19.44,
+  "importe_emergencia_privado": 9977548.98,
+  "pct_menor_privado": 0.05,
+  "cuota_top10": 22.41,
+  "top5": [
+   {
+    "nombre": "INDRA SISTEMAS SA",
+    "nif": "A28599033",
+    "importe": 287986728.37
+   },
+   {
+    "nombre": "IBERDROLA CLIENTES, S.A.U.",
+    "nif": "A95758389",
+    "importe": 238142298.33
+   },
+   {
+    "nombre": "ENDESA ENERGIA, S.A.U.",
+    "nif": "A81948077",
+    "importe": 225355619.65
+   },
+   {
+    "nombre": "SOCIEDAD ESTATAL CORREOS Y TELEGRAFOS",
+    "nif": "A83052407",
+    "importe": 216123220.32
+   },
+   {
+    "nombre": "GAS NATURAL COMERCIALIZADORA, S.A.",
+    "nif": "A61797536",
+    "importe": 196223577.11
+   }
+  ]
+ },
+ {
+  "gobierno": "rajoy2",
+  "partido_presidente": "PP",
+  "desde_datos": "2016-11-04",
+  "hasta_datos": "2018-06-06",
+  "meses": 19.1,
+  "adjudicaciones": 60162,
+  "importe_total": 12564110159.57,
+  "importe_privado": 9288122656.87,
+  "pct_privado": 73.93,
+  "importe_privado_mes": 486289144.34,
+  "importe_negociado_sin_publicidad_privado": 1430642797.14,
+  "pct_nsp_privado": 15.4,
+  "importe_emergencia_privado": 9352924.89,
+  "pct_menor_privado": 2.01,
+  "cuota_top10": 24.08,
+  "top5": [
+   {
+    "nombre": "PATENTES TALGO S.L.",
+    "nif": "B84528553",
+    "importe": 906062145.47
+   },
+   {
+    "nombre": "INDRA SISTEMAS SA",
+    "nif": "A28599033",
+    "importe": 211785727.3
+   },
+   {
+    "nombre": "RETEVISION I, SAU",
+    "nif": "A62275680",
+    "importe": 202872938.48
+   },
+   {
+    "nombre": "ENDESA ENERGIA, S.A.U.",
+    "nif": "A81948077",
+    "importe": 189714862.88
+   },
+   {
+    "nombre": "International Business Machines, S.A.",
+    "nif": "A28010791",
+    "importe": 166301615.55
+   }
+  ]
+ },
+ {
+  "gobierno": "sanchez1",
+  "partido_presidente": "PSOE",
+  "desde_datos": "2018-06-07",
+  "hasta_datos": "2020-01-12",
+  "meses": 19.2,
+  "adjudicaciones": 138531,
+  "importe_total": 25024540805.79,
+  "importe_privado": 19415104169.28,
+  "pct_privado": 77.58,
+  "importe_privado_mes": 1011203342.15,
+  "importe_negociado_sin_publicidad_privado": 7782369278.39,
+  "pct_nsp_privado": 40.08,
+  "importe_emergencia_privado": 108377155.76,
+  "pct_menor_privado": 2.77,
+  "cuota_top10": 43.78,
+  "top5": [
+   {
+    "nombre": "NAVANTIA SA",
+    "nif": "A84076397",
+    "importe": 4414638999.03
+   },
+   {
+    "nombre": "AIRBUS HELICOPTERS ESPAÑA S.A.",
+    "nif": "A78648110",
+    "importe": 1200147361.44
+   },
+   {
+    "nombre": "HISDESAT SERVICIOS ESTRATEGICOS S A",
+    "nif": "A83948363",
+    "importe": 1155000000.0
+   },
+   {
+    "nombre": "IBERDROLA CLIENTES, S.A.U.",
+    "nif": "A95758389",
+    "importe": 392178266.23
+   },
+   {
+    "nombre": "TELEFÓNICA DE ESPAÑA, S.A.U.",
+    "nif": "A82018474",
+    "importe": 272735065.23
+   }
+  ]
+ },
+ {
+  "gobierno": "sanchez2",
+  "partido_presidente": "PSOE",
+  "desde_datos": "2020-01-13",
+  "hasta_datos": "2023-11-20",
+  "meses": 46.3,
+  "adjudicaciones": 354207,
+  "importe_total": 71504690938.74,
+  "importe_privado": 51468032682.22,
+  "pct_privado": 71.98,
+  "importe_privado_mes": 1111620576.29,
+  "importe_negociado_sin_publicidad_privado": 7514216236.68,
+  "pct_nsp_privado": 14.6,
+  "importe_emergencia_privado": 1283411035.77,
+  "pct_menor_privado": 2.73,
+  "cuota_top10": 26.44,
+  "top5": [
+   {
+    "nombre": "ENDESA ENERGIA, S.A.U.",
+    "nif": "A81948077",
+    "importe": 2586342380.61
+   },
+   {
+    "nombre": "TESS DEFENCE S.A.",
+    "nif": "A01670058",
+    "importe": 1738475228.53
+   },
+   {
+    "nombre": "SEGURCAIXA ADESLAS SA SEGUROS Y REASEGUROS",
+    "nif": "A28011864",
+    "importe": 1728931821.05
+   },
+   {
+    "nombre": "ALSTOM TRANSPORTE S.A.",
+    "nif": "A46598363",
+    "importe": 1710425091.28
+   },
+   {
+    "nombre": "ASISA, ASISTENCIA SANITARIA INTERPROVINCIAL DE SEGUROS, S.A.U.",
+    "nif": "A08169294",
+    "importe": 1353216838.52
+   }
+  ]
+ },
+ {
+  "gobierno": "sanchez3",
+  "partido_presidente": "PSOE",
+  "desde_datos": "2023-11-21",
+  "hasta_datos": "2026-10-02",
+  "meses": 34.4,
+  "adjudicaciones": 292216,
+  "importe_total": 88512740441.96,
+  "importe_privado": 62523844720.99,
+  "pct_privado": 70.64,
+  "importe_privado_mes": 1817553625.61,
+  "importe_negociado_sin_publicidad_privado": 20456138938.08,
+  "pct_nsp_privado": 32.72,
+  "importe_emergencia_privado": 1230705126.48,
+  "pct_menor_privado": 1.67,
+  "cuota_top10": 40.37,
+  "top5": [
+   {
+    "nombre": "AIRBUS DEFENCE AND SPACE SA",
+    "nif": "A28006104",
+    "importe": 5983717225.78
+   },
+   {
+    "nombre": "INDRA SISTEMAS SA",
+    "nif": "A28599033",
+    "importe": 4831744482.27
+   },
+   {
+    "nombre": "AIRBUS HELICOPTERS ESPAÑA S.A.",
+    "nif": "A78648110",
+    "importe": 4306300460.34
+   },
+   {
+    "nombre": "SEGURCAIXA ADESLAS SA SEGUROS Y REASEGUROS",
+    "nif": "A28011864",
+    "importe": 2388163483.19
+   },
+   {
+    "nombre": "IBERDROLA CLIENTES, S.A.U.",
+    "nif": "A95758389",
+    "importe": 2070144245.66
+   }
+  ]
+ }
+]

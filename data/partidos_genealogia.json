@@ -1,0 +1,1824 @@
+[
+ {
+  "partido": "UCD",
+  "nombre_completo": "Unión de Centro Democrático",
+  "fundacion": "1977-05-03",
+  "fin": "1983-02-18",
+  "fundadores": [
+   "Adolfo Suárez",
+   "Leopoldo Calvo-Sotelo",
+   "Joaquín Garrigues Walker",
+   "Francisco Fernández Ordóñez",
+   "Pío Cabanillas"
+  ],
+  "origen": [
+   {
+    "partido": "Partido Popular (1976)",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Partido Demócrata Cristiano",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Partido Social Demócrata",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Partido Demócrata Liberal",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "CDS",
+    "tipo": "escisión",
+    "anio": 1982
+   },
+   {
+    "partido": "PDP",
+    "tipo": "escisión",
+    "anio": 1982
+   },
+   {
+    "partido": "PAD",
+    "tipo": "escisión",
+    "anio": 1982
+   },
+   {
+    "partido": "AP/PP",
+    "tipo": "sucesor",
+    "anio": 1983
+   }
+  ],
+  "ideologia_declarada": "centro; reformista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Unión_de_Centro_Democrático",
+   "http://www.historiaelectoral.com/ucd.html"
+  ],
+  "nota": "Nació como coalición electoral (1977) y se constituyó en partido único en 1977-1978. Se disolvió en 1983 tras la derrota de 1982; sus cuadros se repartieron entre AP/PP, CDS, PDP y PSOE."
+ },
+ {
+  "partido": "AP",
+  "nombre_completo": "Alianza Popular",
+  "fundacion": "1976-10-09",
+  "fin": "1989-01-20",
+  "fundadores": [
+   "Manuel Fraga",
+   "Federico Silva Muñoz",
+   "Laureano López Rodó",
+   "Licinio de la Fuente",
+   "Gonzalo Fernández de la Mora",
+   "Cruz Martínez Esteruelas",
+   "Enrique Thomas de Carranza"
+  ],
+  "origen": [
+   {
+    "partido": "Reforma Democrática",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Unión Democrática Española",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Acción Regional",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Unión Social Popular",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Democracia Social",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Unión Nacional Española",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Acción Democrática Española",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PP",
+    "tipo": "refundación",
+    "anio": 1989
+   }
+  ],
+  "ideologia_declarada": "conservador; liberal-conservador",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Alianza_Popular_(España)",
+   "https://www.pp.es"
+  ],
+  "nota": "Federación de partidos fundada por los llamados 'siete magníficos'; refundada como Partido Popular en el IX Congreso (enero de 1989)."
+ },
+ {
+  "partido": "PP",
+  "nombre_completo": "Partido Popular",
+  "fundacion": "1989-01-20",
+  "fin": null,
+  "fundadores": [
+   "Manuel Fraga (refundación)",
+   "José María Aznar (presidente desde 1990)"
+  ],
+  "origen": [
+   {
+    "partido": "AP",
+    "tipo": "refundación"
+   },
+   {
+    "partido": "PDP",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "PL",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "CDS (parte mayoritaria)",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "centro-derecha; liberal, conservador y humanista cristiano (según su web)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.pp.es",
+   "https://es.wikipedia.org/wiki/Partido_Popular"
+  ],
+  "nota": "Absorbió al Partido Liberal (1989), a la Democracia Cristiana (PDP/DC, 1989) y al CDS (congreso de 2005, efectiva el 18-02-2006). En Navarra fue socio de UPN (1991-2008 y desde 2014 en coaliciones puntuales)."
+ },
+ {
+  "partido": "CDS",
+  "nombre_completo": "Centro Democrático y Social",
+  "fundacion": "1982-07-29",
+  "fin": "2006-02-18",
+  "fundadores": [
+   "Adolfo Suárez",
+   "Agustín Rodríguez Sahagún",
+   "Rafael Calvo Ortega"
+  ],
+  "origen": [
+   {
+    "partido": "UCD",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "UC-CDS",
+    "tipo": "refundación",
+    "anio": 1995
+   },
+   {
+    "partido": "PP",
+    "tipo": "fusión",
+    "anio": 2006
+   },
+   {
+    "partido": "CDS (refundado por minoría disidente)",
+    "tipo": "sucesor",
+    "anio": 2007
+   }
+  ],
+  "ideologia_declarada": "centro; liberal progresista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Democratic_and_Social_Centre_(Spain)",
+   "https://es.wikipedia.org/wiki/Centro_Democrático_y_Social"
+  ],
+  "nota": "En 1995 formó la federación Unión Centrista (UC-CDS); volvió al nombre CDS en 2002. Un congreso de 2005 acordó la fusión con el PP (efectiva 18-02-2006); una minoría mantuvo las siglas tras resolución judicial de 2007 y quedó como partido residual."
+ },
+ {
+  "partido": "PDP",
+  "nombre_completo": "Partido Demócrata Popular",
+  "fundacion": "1982-07",
+  "fin": "1989",
+  "fundadores": [
+   "Óscar Alzaga"
+  ],
+  "origen": [
+   {
+    "partido": "UCD",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Democracia Cristiana",
+    "tipo": "refundación",
+    "anio": 1988
+   },
+   {
+    "partido": "PP",
+    "tipo": "fusión",
+    "anio": 1989
+   }
+  ],
+  "ideologia_declarada": "democristiano",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partido_Demócrata_Popular"
+  ],
+  "nota": "Concurrió con AP en la Coalición Popular (1982-1986)."
+ },
+ {
+  "partido": "PSOE",
+  "nombre_completo": "Partido Socialista Obrero Español",
+  "fundacion": "1879-05-02",
+  "fin": null,
+  "fundadores": [
+   "Pablo Iglesias Posse"
+  ],
+  "origen": [
+   {
+    "partido": "PSP (Partido Socialista Popular)",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "PSC-Congrés y federaciones socialistas regionales",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "socialdemócrata; de izquierdas (según sus estatutos)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.psoe.es",
+   "https://es.wikipedia.org/wiki/Partido_Socialista_Obrero_Español"
+  ],
+  "nota": "Fundado en 1879 (antes del periodo). En 1978 se integró el PSP de Tierno Galván. Federaciones con personalidad propia: PSC (Partit dels Socialistes de Catalunya, partido federado fundado el 16-07-1978 por fusión de PSC-Congrés, PSC-Reagrupament y la federación catalana del PSOE), PSdeG-PSOE (Galicia), PSPV-PSOE (C. Valenciana), PSE-EE (fusión con Euskadiko Ezkerra en 1993)."
+ },
+ {
+  "partido": "PSC",
+  "nombre_completo": "Partit dels Socialistes de Catalunya (PSC-PSOE)",
+  "fundacion": "1978-07-16",
+  "fin": null,
+  "fundadores": [
+   "Joan Reventós",
+   "Josep Maria Triginer",
+   "Raimon Obiols"
+  ],
+  "origen": [
+   {
+    "partido": "PSC-Congrés",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "PSC-Reagrupament",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Federación Catalana del PSOE",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "socialista, catalanista y federalista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partit_dels_Socialistes_de_Catalunya"
+  ],
+  "nota": "Partido federado con el PSOE; grupo propio en el Parlament."
+ },
+ {
+  "partido": "PSP",
+  "nombre_completo": "Partido Socialista Popular",
+  "fundacion": "1968",
+  "fin": "1978",
+  "fundadores": [
+   "Enrique Tierno Galván",
+   "Raúl Morodo"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "PSOE",
+    "tipo": "fusión",
+    "anio": 1978
+   }
+  ],
+  "ideologia_declarada": "socialista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partido_Socialista_Popular"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "PCE",
+  "nombre_completo": "Partido Comunista de España",
+  "fundacion": "1921-11-14",
+  "fin": null,
+  "fundadores": [
+   "fusión del Partido Comunista Español y el Partido Comunista Obrero Español"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "IU",
+    "tipo": "coalición",
+    "anio": 1986
+   },
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "comunista; marxista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.pce.es",
+   "https://es.wikipedia.org/wiki/Partido_Comunista_de_España"
+  ],
+  "nota": "Legalizado el 9-04-1977. Desde 1986 concurre dentro de IU. El PSUC (Cataluña) fue su referente catalán hasta 1987-1997."
+ },
+ {
+  "partido": "IU",
+  "nombre_completo": "Izquierda Unida",
+  "fundacion": "1986-04-27",
+  "fin": null,
+  "fundadores": [
+   "Gerardo Iglesias",
+   "PCE",
+   "PASOC",
+   "Federación Progresista",
+   "Partido Humanista",
+   "Izquierda Republicana",
+   "PCPE (inicialmente)"
+  ],
+  "origen": [
+   {
+    "partido": "PCE",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "PASOC",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Federación Progresista",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Izquierda Republicana",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Unidos Podemos/Unidas Podemos",
+    "tipo": "coalición",
+    "anio": 2016
+   },
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "izquierda transformadora; republicana y federal",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://izquierdaunida.org",
+   "https://es.wikipedia.org/wiki/Izquierda_Unida"
+  ],
+  "nota": "Nació como coalición en 1986 (campaña anti-OTAN) y se registró como partido/movimiento político en 1992. Escisiones: Nueva Izquierda (1997), Izquierda Abierta (2012, Llamazares), Actúa (2017). Concurrió con Podemos (2016-2019) y desde 2023 dentro de Sumar."
+ },
+ {
+  "partido": "Podemos",
+  "nombre_completo": "Podemos",
+  "fundacion": "2014-01-17",
+  "fin": null,
+  "fundadores": [
+   "Pablo Iglesias",
+   "Íñigo Errejón",
+   "Juan Carlos Monedero",
+   "Carolina Bescansa",
+   "Luis Alegre",
+   "Teresa Rodríguez (Izquierda Anticapitalista)",
+   "Miguel Urbán"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "Unidos Podemos/Unidas Podemos",
+    "tipo": "coalición",
+    "anio": 2016
+   },
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "izquierda; feminista, republicana (según su web)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://podemos.info",
+   "https://es.wikipedia.org/wiki/Podemos_(partido_político)"
+  ],
+  "nota": "Presentado el 17-01-2014 e inscrito en marzo de 2014. Escisiones: Más Madrid/Más País (Errejón, 2019), salida de Anticapitalistas (2020). Concurrió en 2023 dentro de Sumar; sus 5 diputados pasaron al Grupo Mixto en diciembre de 2023."
+ },
+ {
+  "partido": "Más Madrid",
+  "nombre_completo": "Más Madrid",
+  "fundacion": "2019-01-17",
+  "fin": null,
+  "fundadores": [
+   "Íñigo Errejón",
+   "Manuela Carmena",
+   "Rita Maestre"
+  ],
+  "origen": [
+   {
+    "partido": "Podemos",
+    "tipo": "escisión"
+   },
+   {
+    "partido": "Ahora Madrid",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "ecologista, feminista y progresista",
+  "ambito": "Comunidad de Madrid",
+  "fuentes": [
+   "https://masmadrid.org",
+   "https://es.wikipedia.org/wiki/Más_Madrid"
+  ],
+  "nota": "Plataforma lanzada por Carmena y Errejón en enero de 2019; Errejón abandonó Podemos al anunciarla."
+ },
+ {
+  "partido": "Más País",
+  "nombre_completo": "Más País",
+  "fundacion": "2019-09-25",
+  "fin": null,
+  "fundadores": [
+   "Íñigo Errejón"
+  ],
+  "origen": [
+   {
+    "partido": "Más Madrid",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "verde y progresista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Más_País",
+   "https://www.elindependiente.com/espana/2024/11/03/doce-meses-sin-cerrar-construccion-sumar-errejon-yolanda-diaz/"
+  ],
+  "nota": "Marca nacional de Errejón para las generales de noviembre de 2019 (con Compromís, Equo, Chunta). En 2023 se integró en Sumar; tras la dimisión de Errejón (24-10-2024) quedó sin actividad propia relevante. No consta en las fuentes revisadas su disolución formal."
+ },
+ {
+  "partido": "Sumar",
+  "nombre_completo": "Movimiento Sumar / coalición Sumar",
+  "fundacion": "2023-04-02",
+  "fin": null,
+  "fundadores": [
+   "Yolanda Díaz"
+  ],
+  "origen": [
+   {
+    "partido": "IU",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Más Madrid",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Comuns",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Compromís",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Podemos",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Más País",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "izquierda; feminista y ecologista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.eldiario.es/politica/sumar-elige-nuevos-lideres-defiende-pactar-asamblea-yolanda-diaz_1_12175990.html",
+   "https://www.articulo14.es/politica/veronica-martinez-barbero-y-rosa-martinez-nuevas-lideres-de-sumar-20260711.html",
+   "https://es.ara.cat/politica/desbandada-sumar-catorce-nombres-han-plegado-anos-medio_1_5787658.html"
+  ],
+  "nota": "Plataforma presentada el 2-04-2023; partido Movimiento Sumar registrado en 2023 y coalición electoral para el 23-J. Podemos salió del grupo en diciembre de 2023; Més-Compromís (Àgueda Micó) pasó al Mixto en junio de 2025. Yolanda Díaz dejó la dirección orgánica tras las europeas de 2024; coordinadores: Lara Hernández y Carlos Martín (2025), Verónica Martínez Barbero y Rosa Martínez (julio 2026). La coalición (Movimiento Sumar, IU, Más Madrid, Comuns) debía decidir nombre y candidato para las generales de 2027."
+ },
+ {
+  "partido": "Cs",
+  "nombre_completo": "Ciudadanos-Partido de la Ciudadanía",
+  "fundacion": "2006-07-09",
+  "fin": null,
+  "fundadores": [
+   "Albert Rivera",
+   "Plataforma Ciutadans de Catalunya (Félix de Azúa, Albert Boadella, Francesc de Carreras, Arcadi Espada y otros)"
+  ],
+  "origen": [
+   {
+    "partido": "Ciutadans de Catalunya (plataforma cívica, 2005)",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "liberal; centro (según su web)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.ciudadanos-cs.org",
+   "https://es.wikipedia.org/wiki/Ciudadanos_(España)",
+   "https://valenciaplaza.com/valenciaplaza/ciudadanos-mantiene-nombre-refundacion-cambia-logo",
+   "https://www.elindependiente.com/espana/2026/07/17/ciudadanos-mantiene-patrimonio-de-2-millones-de-euros-sin-representacion-marcha-albert-rivera/"
+  ],
+  "nota": "Constituido en 2006 a partir del manifiesto de la plataforma Ciutadans de Catalunya (2005). Absorbió en 2015-2019 a cargos de UPyD. Proceso de 'refundación' en enero de 2023 (mantuvo el nombre). Sin representación en Congreso tras 2023 ni en el Parlamento Europeo tras 2024."
+ },
+ {
+  "partido": "UPyD",
+  "nombre_completo": "Unión Progreso y Democracia",
+  "fundacion": "2007-09-29",
+  "fin": "2020-12-07",
+  "fundadores": [
+   "Rosa Díez",
+   "Fernando Savater",
+   "Carlos Martínez Gorriarán",
+   "Basta Ya (plataforma)"
+  ],
+  "origen": [
+   {
+    "partido": "PSOE",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Cs",
+    "tipo": "sucesor",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "progresista, laico y centralista-federal",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Unión_Progreso_y_Democracia"
+  ],
+  "nota": "Fundado por Rosa Díez tras dejar el PSOE (2007). Extinguido en diciembre de 2020 por declaración judicial de concurso/insolvencia (auto del Juzgado de lo Mercantil). Muchos cargos pasaron a Cs."
+ },
+ {
+  "partido": "Vox",
+  "nombre_completo": "Vox",
+  "fundacion": "2013-12-17",
+  "fin": null,
+  "fundadores": [
+   "Santiago Abascal",
+   "Alejo Vidal-Quadras",
+   "José Antonio Ortega Lara",
+   "José Luis González Quirós",
+   "Ignacio Camuñas",
+   "Iván Espinosa de los Monteros",
+   "Cristina Seguí"
+  ],
+  "origen": [
+   {
+    "partido": "PP",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "defensa de España, la familia y la vida; conservador (según su web)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://www.voxespana.es",
+   "https://www.publico.es/politica/decada-vox-escision-ala-dura-pp-discipulo-orban.html",
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera"
+  ],
+  "nota": "Inscrito en el Registro de Partidos el 17-12-2013 y presentado el 16-01-2014. Varios fundadores eran exmilitantes del PP (Abascal, Vidal-Quadras, Ortega Lara, Camuñas). Primer presidente: Vidal-Quadras; Abascal presidente desde septiembre de 2014."
+ },
+ {
+  "partido": "SALF",
+  "nombre_completo": "Se Acabó La Fiesta",
+  "fundacion": "2024-04-30",
+  "fin": null,
+  "fundadores": [
+   "Alvise Pérez"
+  ],
+  "origen": [],
+  "destino": [],
+  "ideologia_declarada": "anticorrupción, antiestablishment y liberal en lo económico (autodefinición)",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Se_Acab%C3%B3_La_Fiesta",
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-9318",
+   "https://www.elconfidencial.com/mundo/2025-05-06/eurodiputados-lista-alvise-independientes-rompen-salf_4122895/"
+  ],
+  "nota": "Concurrió a las europeas de 2024 como agrupación de electores (3 escaños, 4,6 %); registrado como partido el 31-01-2025. En mayo de 2025 los eurodiputados Nora Junco y Diego Solier pasaron a independientes. Sin escaños en Aragón, Castilla y León ni Andalucía (2026)."
+ },
+ {
+  "partido": "CiU",
+  "nombre_completo": "Convergència i Unió",
+  "fundacion": "1978-09-19",
+  "fin": "2015-06-17",
+  "fundadores": [
+   "Jordi Pujol",
+   "Miquel Roca",
+   "Josep Antoni Duran i Lleida (UDC)"
+  ],
+  "origen": [
+   {
+    "partido": "CDC",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "UDC",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Junts pel Sí",
+    "tipo": "coalición",
+    "anio": 2015
+   },
+   {
+    "partido": "Democràcia i Llibertat",
+    "tipo": "coalición",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "nacionalismo catalán; centro",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Convergència_i_Unió"
+  ],
+  "nota": "Coalición 1978, federación desde 2001; rota en junio de 2015 por diferencias sobre la independencia."
+ },
+ {
+  "partido": "CDC",
+  "nombre_completo": "Convergència Democràtica de Catalunya",
+  "fundacion": "1974-11-17",
+  "fin": "2016-07-08",
+  "fundadores": [
+   "Jordi Pujol",
+   "Miquel Roca",
+   "Ramon Trias Fargas (Esquerra Democràtica, 1978)"
+  ],
+  "origen": [
+   {
+    "partido": "Esquerra Democràtica de Catalunya",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PDeCAT",
+    "tipo": "refundación",
+    "anio": 2016
+   }
+  ],
+  "ideologia_declarada": "nacionalismo catalán; centro",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Convergència_Democràtica_de_Catalunya",
+   "https://www.catalannews.com/politics/item/pdecat-announces-end-to-political-activity"
+  ],
+  "nota": "Se refundó como PDeCAT en julio de 2016; quedó como entidad residual por causas judiciales (caso 3 %)."
+ },
+ {
+  "partido": "PDeCAT",
+  "nombre_completo": "Partit Demòcrata Europeu Català",
+  "fundacion": "2016-07-10",
+  "fin": "2023-10",
+  "fundadores": [
+   "Carles Puigdemont",
+   "Artur Mas",
+   "Marta Pascal",
+   "David Bonvehí"
+  ],
+  "origen": [
+   {
+    "partido": "CDC",
+    "tipo": "refundación"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Junts per Catalunya (partido)",
+    "tipo": "escisión",
+    "anio": 2020
+   },
+   {
+    "partido": "PNC",
+    "tipo": "escisión",
+    "anio": 2020
+   }
+  ],
+  "ideologia_declarada": "centro, independentista, europeísta",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://www.catalannews.com/politics/item/pdecat-announces-end-to-political-activity",
+   "https://es.ara.cat/politica/pdecat-pone-punto-final-historia_1_4841606.html",
+   "https://www.3cat.cat/3catinfo/el-pdecat-es-dissol-set-anys-despres-de-la-seva-creacio/noticia/3257983/"
+  ],
+  "nota": "En 2020 la mayoría de sus dirigentes se fue con Puigdemont a Junts. Anunció el fin de su actividad y su disolución en octubre de 2023 (carta del presidente David Bonvehí)."
+ },
+ {
+  "partido": "Junts",
+  "nombre_completo": "Junts per Catalunya (partido)",
+  "fundacion": "2020-07-25",
+  "fin": null,
+  "fundadores": [
+   "Carles Puigdemont",
+   "Jordi Sànchez",
+   "Jordi Turull",
+   "Laura Borràs"
+  ],
+  "origen": [
+   {
+    "partido": "PDeCAT",
+    "tipo": "escisión"
+   },
+   {
+    "partido": "Junts per Catalunya (candidatura 2017)",
+    "tipo": "sucesor"
+   },
+   {
+    "partido": "Crida Nacional per la República",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "Acció per la República",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "independentista; transversal",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://junts.cat",
+   "https://es.wikipedia.org/wiki/Junts_per_Catalunya"
+  ],
+  "nota": "La marca nació como candidatura electoral de Puigdemont en 2017 (JxCat) y se constituyó como partido en julio de 2020."
+ },
+ {
+  "partido": "UDC",
+  "nombre_completo": "Unió Democràtica de Catalunya",
+  "fundacion": "1931-11-07",
+  "fin": "2017-03",
+  "fundadores": [
+   "Manuel Carrasco i Formiguera y otros (1931)"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "Units per Avançar",
+    "tipo": "sucesor",
+    "anio": 2017
+   },
+   {
+    "partido": "Demòcrates de Catalunya",
+    "tipo": "escisión",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "democristiano; catalanista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Unió_Democràtica_de_Catalunya"
+  ],
+  "nota": "Fundada antes del periodo; se disolvió de facto en 2017 por deudas (concurso). Sucesora: Units per Avançar (aliada luego con el PSC)."
+ },
+ {
+  "partido": "ERC",
+  "nombre_completo": "Esquerra Republicana de Catalunya",
+  "fundacion": "1931-03-19",
+  "fin": null,
+  "fundadores": [
+   "Francesc Macià",
+   "Lluís Companys"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "Junts pel Sí",
+    "tipo": "coalición",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "izquierda independentista y republicana",
+  "ambito": "Cataluña (y Països Catalans)",
+  "fuentes": [
+   "https://www.esquerra.cat",
+   "https://es.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+  ],
+  "nota": "Legalizada en 1977. Escisiones: PI (1996, Àngel Colom y Pilar Rahola), Reagrupament (2009, Joan Carretero), Solidaritat (2010, con Uriel Bertran)."
+ },
+ {
+  "partido": "Alhora",
+  "nombre_completo": "Alhora",
+  "fundacion": "2024-04-23",
+  "fin": null,
+  "fundadores": [
+   "Clara Ponsatí",
+   "Jordi Graupera"
+  ],
+  "origen": [
+   {
+    "partido": "Primàries Catalunya (entorno)",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "independentista; 'big tent' (del independentismo de izquierdas al catalanismo liberal)",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Alhora",
+   "https://www.vilaweb.cat/noticies/alhora-congres-fundacional-graupera/",
+   "https://www.publico.es/public/ponsati-i-graupera-presenten-partit-politic-alhora-preten-omplir-quart-espai-independentista.html"
+  ],
+  "nota": "Fundado en Barcelona el 23-04-2024. 0,44 % y sin escaños en las catalanas del 12-05-2024. Ponsatí se apartó de la primera línea tras ese resultado. El vínculo con Primàries (candidatura de Graupera a Barcelona en 2019) no está documentado como origen formal: confianza media."
+ },
+ {
+  "partido": "CUP",
+  "nombre_completo": "Candidatura d'Unitat Popular",
+  "fundacion": "1986-10-26",
+  "fin": null,
+  "fundadores": [
+   "asambleas municipalistas de la izquierda independentista"
+  ],
+  "origen": [],
+  "destino": [],
+  "ideologia_declarada": "independentista, socialista, feminista y anticapitalista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://cup.cat",
+   "https://es.wikipedia.org/wiki/Candidatura_d'Unitat_Popular"
+  ],
+  "nota": "Organización asamblearia municipal desde 1986; en el Parlament desde 2012."
+ },
+ {
+  "partido": "PNV",
+  "nombre_completo": "Partido Nacionalista Vasco / Eusko Alderdi Jeltzalea (EAJ-PNV)",
+  "fundacion": "1895-07-31",
+  "fin": null,
+  "fundadores": [
+   "Sabino Arana"
+  ],
+  "origen": [],
+  "destino": [],
+  "ideologia_declarada": "nacionalista vasco; humanista y democristiano",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://www.eajpnv.eus",
+   "https://es.wikipedia.org/wiki/Partido_Nacionalista_Vasco"
+  ],
+  "nota": "Escisión de EA en 1986."
+ },
+ {
+  "partido": "EA",
+  "nombre_completo": "Eusko Alkartasuna",
+  "fundacion": "1986-09-04",
+  "fin": null,
+  "fundadores": [
+   "Carlos Garaikoetxea"
+  ],
+  "origen": [
+   {
+    "partido": "PNV",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "EH Bildu",
+    "tipo": "coalición",
+    "anio": 2011
+   }
+  ],
+  "ideologia_declarada": "socialdemócrata e independentista vasco",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Eusko_Alkartasuna"
+  ],
+  "nota": "Escisión del PNV liderada por el exlehendakari Garaikoetxea. Escisión propia: Hamaikabat (2009). Integra EH Bildu."
+ },
+ {
+  "partido": "HB",
+  "nombre_completo": "Herri Batasuna",
+  "fundacion": "1978-04-27",
+  "fin": "2001-06",
+  "fundadores": [
+   "Mesa de Alsasua: ANV, ESB, HASI, LAIA y otros"
+  ],
+  "origen": [
+   {
+    "partido": "ANV",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "HASI",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "ESB",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "LAIA",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Euskal Herritarrok",
+    "tipo": "sucesor",
+    "anio": 1998
+   },
+   {
+    "partido": "Batasuna",
+    "tipo": "sucesor",
+    "anio": 2001
+   }
+  ],
+  "ideologia_declarada": "izquierda abertzale",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Herri_Batasuna"
+  ],
+  "nota": "Coalición de 1978; desde 1998 concurrió como Euskal Herritarrok."
+ },
+ {
+  "partido": "Batasuna",
+  "nombre_completo": "Batasuna",
+  "fundacion": "2001-06-23",
+  "fin": "2013-01-03",
+  "fundadores": [
+   "Arnaldo Otegi y dirección de EH"
+  ],
+  "origen": [
+   {
+    "partido": "HB/Euskal Herritarrok",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Sortu",
+    "tipo": "sucesor",
+    "anio": 2011
+   }
+  ],
+  "ideologia_declarada": "izquierda abertzale",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Batasuna"
+  ],
+  "nota": "Ilegalizada por sentencia del Tribunal Supremo de 27-03-2003 (Ley de Partidos de 2002) por su vinculación con ETA; anunció su autodisolución en enero de 2013. Escisión previa: Aralar (2001)."
+ },
+ {
+  "partido": "Sortu",
+  "nombre_completo": "Sortu",
+  "fundacion": "2011-02-07",
+  "fin": null,
+  "fundadores": [
+   "Rufino Etxeberria",
+   "Iñigo Iruin (presentación)",
+   "Arnaldo Otegi (secretario general desde 2016)"
+  ],
+  "origen": [
+   {
+    "partido": "Batasuna",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "EH Bildu",
+    "tipo": "coalición",
+    "anio": 2012
+   }
+  ],
+  "ideologia_declarada": "izquierda abertzale; independentista y socialista",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Sortu"
+  ],
+  "nota": "El Supremo denegó su inscripción en 2011; el Tribunal Constitucional la legalizó el 20-06-2012."
+ },
+ {
+  "partido": "EH Bildu",
+  "nombre_completo": "Euskal Herria Bildu",
+  "fundacion": "2012-06-11",
+  "fin": null,
+  "fundadores": [
+   "Sortu",
+   "EA",
+   "Alternatiba",
+   "Aralar"
+  ],
+  "origen": [
+   {
+    "partido": "Sortu",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "EA",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Aralar",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Alternatiba",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Bildu (2011)",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "izquierda soberanista vasca",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://ehbildu.eus",
+   "https://es.wikipedia.org/wiki/Euskal_Herria_Bildu"
+  ],
+  "nota": "Precedentes: Bildu (2011) y Amaiur (2011, generales). Coalición en 2012; se constituyó como partido en 2017."
+ },
+ {
+  "partido": "Aralar",
+  "nombre_completo": "Aralar",
+  "fundacion": "2001",
+  "fin": "2017",
+  "fundadores": [
+   "Patxi Zabaleta"
+  ],
+  "origen": [
+   {
+    "partido": "HB/Batasuna",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "EH Bildu",
+    "tipo": "coalición",
+    "anio": 2012
+   }
+  ],
+  "ideologia_declarada": "izquierda abertzale contraria a la violencia",
+  "ambito": "País Vasco y Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Aralar"
+  ],
+  "nota": "Corriente crítica con ETA escindida de Batasuna; se disolvió como partido al integrarse en EH Bildu."
+ },
+ {
+  "partido": "EE",
+  "nombre_completo": "Euskadiko Ezkerra",
+  "fundacion": "1977",
+  "fin": "1993-03",
+  "fundadores": [
+   "Mario Onaindia",
+   "Juan María Bandrés"
+  ],
+  "origen": [],
+  "destino": [
+   {
+    "partido": "PSE-EE (PSOE)",
+    "tipo": "fusión",
+    "anio": 1993
+   },
+   {
+    "partido": "EuE (minoría contraria)",
+    "tipo": "escisión",
+    "anio": 1993
+   }
+  ],
+  "ideologia_declarada": "izquierda vasca",
+  "ambito": "País Vasco",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Euskadiko_Ezkerra"
+  ],
+  "nota": "Se fusionó con el PSE-PSOE en 1993 formando el PSE-EE."
+ },
+ {
+  "partido": "BNG",
+  "nombre_completo": "Bloque Nacionalista Galego",
+  "fundacion": "1982-09-25",
+  "fin": null,
+  "fundadores": [
+   "UPG",
+   "Xosé Manuel Beiras",
+   "Asamblea Nacional-Popular Galega"
+  ],
+  "origen": [
+   {
+    "partido": "UPG",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "ANPG",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Esquerda Nacionalista",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "nacionalista galego, de esquerdas e soberanista",
+  "ambito": "Galicia",
+  "fuentes": [
+   "https://www.bng.gal",
+   "https://es.wikipedia.org/wiki/Bloque_Nacionalista_Galego"
+  ],
+  "nota": "Frente de organizaciones. Escisión en 2012: Anova (Beiras) y Compromiso por Galicia."
+ },
+ {
+  "partido": "CC",
+  "nombre_completo": "Coalición Canaria",
+  "fundacion": "1993-03",
+  "fin": null,
+  "fundadores": [
+   "Manuel Hermoso",
+   "AIC (ATI, AHI, AM, ICAN, AIGRAN...)"
+  ],
+  "origen": [
+   {
+    "partido": "AIC",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "ATI",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "ICAN",
+    "tipo": "fusión"
+   },
+   {
+    "partido": "CCN",
+    "tipo": "fusión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Nueva Canarias",
+    "tipo": "escisión",
+    "anio": 2005
+   }
+  ],
+  "ideologia_declarada": "nacionalista canario; centro",
+  "ambito": "Canarias",
+  "fuentes": [
+   "https://www.coalicioncanaria.org",
+   "https://es.wikipedia.org/wiki/Coalición_Canaria"
+  ],
+  "nota": "Nace en 1993 como coalición de Agrupaciones Independientes de Canarias (AIC, con ATI de Tenerife), ICAN, CCN y otros; partido unificado desde 2005."
+ },
+ {
+  "partido": "NC",
+  "nombre_completo": "Nueva Canarias",
+  "fundacion": "2005-02",
+  "fin": null,
+  "fundadores": [
+   "Román Rodríguez"
+  ],
+  "origen": [
+   {
+    "partido": "CC",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "nacionalista canario progresista",
+  "ambito": "Canarias",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Nueva_Canarias"
+  ],
+  "nota": "Escisión de CC encabezada por el expresidente Román Rodríguez."
+ },
+ {
+  "partido": "PA",
+  "nombre_completo": "Partido Andalucista (antes PSA)",
+  "fundacion": "1976",
+  "fin": "2015-09-12",
+  "fundadores": [
+   "Alejandro Rojas-Marcos",
+   "Luis Uruñuela"
+  ],
+  "origen": [
+   {
+    "partido": "Alianza Socialista de Andalucía",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PSA (2001, escisión de Pacheco)",
+    "tipo": "escisión",
+    "anio": 2001
+   }
+  ],
+  "ideologia_declarada": "andalucista; nacionalista andaluz",
+  "ambito": "Andalucía",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partido_Andalucista"
+  ],
+  "nota": "Fundado como Partido Socialista de Andalucía (PSA) en 1976 (sucesor de ASA, 1971); PA desde 1984. Se disolvió en septiembre de 2015 tras quedar sin representación."
+ },
+ {
+  "partido": "Adelante Andalucía",
+  "nombre_completo": "Adelante Andalucía",
+  "fundacion": "2021-06",
+  "fin": null,
+  "fundadores": [
+   "Teresa Rodríguez",
+   "José María González 'Kichi'"
+  ],
+  "origen": [
+   {
+    "partido": "Adelante Andalucía (confluencia 2018 Podemos-IU)",
+    "tipo": "sucesor"
+   },
+   {
+    "partido": "Anticapitalistas Andalucía",
+    "tipo": "sucesor"
+   },
+   {
+    "partido": "Podemos",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "andalucista y de izquierdas",
+  "ambito": "Andalucía",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Adelante_Andalucía"
+  ],
+  "nota": "La marca nació como coalición Podemos-IU para las autonómicas de 2018; tras la salida de Teresa Rodríguez de Podemos (2020) se registró como partido propio (2021)."
+ },
+ {
+  "partido": "PAR",
+  "nombre_completo": "Partido Aragonés (Partido Aragonés Regionalista)",
+  "fundacion": "1977-12",
+  "fin": null,
+  "fundadores": [
+   "Hipólito Gómez de las Roces"
+  ],
+  "origen": [],
+  "destino": [],
+  "ideologia_declarada": "aragonesista; centro",
+  "ambito": "Aragón",
+  "fuentes": [
+   "https://www.eldebate.com/espana/20260208/par-desaparece-final-partido-clave-historia-autonomica-aragon_383112.html",
+   "https://www.lacomarca.net/crisis-en-el-par-tras-el-fichaje-de-izquierdo-el-partido-decidira-en-septiembre-si-desaparece-o-no/"
+  ],
+  "nota": "Gobernó Aragón 1987-1993 (Gómez de las Roces, Eiroa). Escisión en 2023 (críticos fundaron 'Aragoneses'). Sin escaños en las autonómicas del 8-02-2026 (1,24 %). En 2026 su presidente Alberto Izquierdo fue fichado como asesor por el Gobierno de Azcón (PP) y el partido debatía su desaparición o integración en listas del PP; no consta disolución formal a la fecha."
+ },
+ {
+  "partido": "PRC",
+  "nombre_completo": "Partido Regionalista de Cantabria",
+  "fundacion": "1978-06",
+  "fin": null,
+  "fundadores": [
+   "Miguel Ángel Revilla",
+   "Asociación para la Defensa de los Intereses de Cantabria (ADIC)"
+  ],
+  "origen": [
+   {
+    "partido": "ADIC",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "regionalista cántabro; centro",
+  "ambito": "Cantabria",
+  "fuentes": [
+   "https://www.prc.es",
+   "https://es.wikipedia.org/wiki/Partido_Regionalista_de_Cantabria"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "UPN",
+  "nombre_completo": "Unión del Pueblo Navarro",
+  "fundacion": "1979-02",
+  "fin": null,
+  "fundadores": [
+   "Jesús Aizpún"
+  ],
+  "origen": [
+   {
+    "partido": "UCD (sector navarro)",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PP (acuerdo de integración territorial)",
+    "tipo": "coalición",
+    "anio": 1991
+   }
+  ],
+  "ideologia_declarada": "regionalista navarro; centro-derecha",
+  "ambito": "Navarra",
+  "fuentes": [
+   "https://www.upn.org",
+   "https://es.wikipedia.org/wiki/Unión_del_Pueblo_Navarro"
+  ],
+  "nota": "Escisión de la UCD navarra por el rechazo a la integración de Navarra en Euskadi. Pacto con el PP (1991-2008: el PP no se presentaba en Navarra); escisión CDN (1995, Juan Cruz Alli). Coalición Navarra Suma (UPN-PP-Cs) en 2019. En 2022-2023 sus diputados Sayas y García Adanero fueron expulsados y pasaron al PP."
+ },
+ {
+  "partido": "CDN",
+  "nombre_completo": "Convergencia de Demócratas de Navarra",
+  "fundacion": "1995",
+  "fin": "2011",
+  "fundadores": [
+   "Juan Cruz Alli"
+  ],
+  "origen": [
+   {
+    "partido": "UPN",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "centrista navarrista",
+  "ambito": "Navarra",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Convergencia_de_Demócratas_de_Navarra"
+  ],
+  "nota": "Fecha de fin aproximada (se integró/diluyó tras 2011)."
+ },
+ {
+  "partido": "Foro",
+  "nombre_completo": "Foro Asturias (Foro de Ciudadanos)",
+  "fundacion": "2011-01-19",
+  "fin": null,
+  "fundadores": [
+   "Francisco Álvarez-Cascos"
+  ],
+  "origen": [
+   {
+    "partido": "PP",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PP (coaliciones PP-Foro)",
+    "tipo": "coalición",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "centro-derecha asturianista",
+  "ambito": "Asturias",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Foro_Asturias"
+  ],
+  "nota": "Cascos gobernó Asturias 2011-2012. Coaliciones con PP en generales (2015-2019). Cascos fue expulsado del partido en 2020."
+ },
+ {
+  "partido": "Compromís",
+  "nombre_completo": "Coalició Compromís",
+  "fundacion": "2010-01",
+  "fin": null,
+  "fundadores": [
+   "Bloc Nacionalista Valencià (luego Més)",
+   "Iniciativa del Poble Valencià",
+   "Els Verds del País Valencià"
+  ],
+  "origen": [
+   {
+    "partido": "Bloc Nacionalista Valencià",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Iniciativa del Poble Valencià",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Els Verds",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Més País (alianza)",
+    "tipo": "coalición",
+    "anio": 2019
+   },
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "valencianista, ecologista y progresista",
+  "ambito": "Comunitat Valenciana",
+  "fuentes": [
+   "https://compromis.net",
+   "https://es.wikipedia.org/wiki/Coalició_Compromís",
+   "https://www.vilaweb.cat/noticies/mes-compromis-trenca-sumar-agueda-mico-grup-mixt/"
+  ],
+  "nota": "Precedente: Compromís pel País Valencià (2007). En junio de 2025 Més-Compromís rompió con Sumar y Àgueda Micó pasó al Grupo Mixto del Congreso; el otro diputado (Alberto Ibáñez, Iniciativa) siguió en Sumar."
+ },
+ {
+  "partido": "Teruel Existe",
+  "nombre_completo": "Agrupación de Electores Teruel Existe",
+  "fundacion": "2019",
+  "fin": null,
+  "fundadores": [
+   "Tomás Guitarte",
+   "Coordinadora Ciudadana Teruel Existe (movimiento desde 1999)"
+  ],
+  "origen": [
+   {
+    "partido": "Coordinadora Teruel Existe",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "España Vaciada (red)",
+    "tipo": "coalición",
+    "anio": 2021
+   }
+  ],
+  "ideologia_declarada": "movimiento ciudadano por la provincia de Teruel / España vaciada",
+  "ambito": "Provincia de Teruel",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Teruel_Existe"
+  ],
+  "nota": "Movimiento social desde 1999; concurrió por primera vez en las generales de noviembre de 2019 (1 diputado)."
+ },
+ {
+  "partido": "Drago Canarias",
+  "nombre_completo": "Drago Canarias",
+  "fundacion": "2022-12",
+  "fin": null,
+  "fundadores": [
+   "Alberto Rodríguez"
+  ],
+  "origen": [
+   {
+    "partido": "Podemos",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Sumar",
+    "tipo": "coalición",
+    "anio": 2023
+   }
+  ],
+  "ideologia_declarada": "izquierda canaria ecosocialista",
+  "ambito": "Canarias",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Drago_Canarias"
+  ],
+  "nota": "Fundado por el exdiputado de Podemos Alberto Rodríguez tras su salida de Podemos (2021-2022). Fecha aproximada: confianza media."
+ },
+ {
+  "partido": "Anova",
+  "nombre_completo": "Anova-Irmandade Nacionalista",
+  "fundacion": "2012-07-14",
+  "fin": null,
+  "fundadores": [
+   "Xosé Manuel Beiras"
+  ],
+  "origen": [
+   {
+    "partido": "BNG",
+    "tipo": "escisión"
+   },
+   {
+    "partido": "Encontro Irmandiño",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "AGE",
+    "tipo": "coalición",
+    "anio": 2012
+   },
+   {
+    "partido": "En Marea",
+    "tipo": "coalición",
+    "anio": 2015
+   }
+  ],
+  "ideologia_declarada": "nacionalista galego de esquerdas",
+  "ambito": "Galicia",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Anova-Irmandade_Nacionalista"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "Caminando Juntos",
+  "nombre_completo": "Caminando Juntos (asociación de Macarena Olona)",
+  "fundacion": "2023",
+  "fin": null,
+  "fundadores": [
+   "Macarena Olona"
+  ],
+  "origen": [
+   {
+    "partido": "Vox",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "no consta ideología declarada en las fuentes revisadas",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://valenciaplaza.com/valenciaplaza/vox-diez-anos-abascal-punto-iniciar-nuevo-mandato-dirigentes-historicos-fuera"
+  ],
+  "nota": "Iniciativa de Olona tras dejar Vox; no ha obtenido representación. Su naturaleza jurídica (partido o asociación) no se ha verificado."
+ },
+ {
+  "partido": "ASG",
+  "nombre_completo": "Agrupación Socialista Gomera",
+  "fundacion": "2015-01",
+  "fin": null,
+  "fundadores": [
+   "Casimiro Curbelo"
+  ],
+  "origen": [
+   {
+    "partido": "PSOE (federación de La Gomera)",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "insularista gomero, socialdemócrata",
+  "ambito": "La Gomera (Canarias)",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Agrupación_Socialista_Gomera"
+  ],
+  "nota": "Escisión del PSOE gomero encabezada por Curbelo; clave en gobiernos de Canarias desde 2019."
+ },
+ {
+  "partido": "PI",
+  "nombre_completo": "Partit per la Independència",
+  "fundacion": "1996",
+  "fin": "1999",
+  "fundadores": [
+   "Àngel Colom",
+   "Pilar Rahola"
+  ],
+  "origen": [
+   {
+    "partido": "ERC",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "CDC",
+    "tipo": "fusión",
+    "anio": 1999
+   }
+  ],
+  "ideologia_declarada": "independentista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partit_per_la_Independència"
+  ],
+  "nota": "Disuelto en 1999; Colom se incorporó a CDC."
+ },
+ {
+  "partido": "PNC",
+  "nombre_completo": "Partit Nacionalista de Catalunya",
+  "fundacion": "2020-10",
+  "fin": null,
+  "fundadores": [
+   "Marta Pascal",
+   "Lluís Recoder"
+  ],
+  "origen": [
+   {
+    "partido": "PDeCAT",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "catalanista moderado",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partit_Nacionalista_de_Catalunya"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "Demòcrates",
+  "nombre_completo": "Demòcrates de Catalunya",
+  "fundacion": "2015-07",
+  "fin": null,
+  "fundadores": [
+   "Antoni Castellà",
+   "Núria de Gispert"
+  ],
+  "origen": [
+   {
+    "partido": "UDC",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Junts pel Sí",
+    "tipo": "coalición",
+    "anio": 2015
+   },
+   {
+    "partido": "ERC (listas)",
+    "tipo": "coalición",
+    "anio": 2017
+   }
+  ],
+  "ideologia_declarada": "democristiano independentista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Demòcrates_de_Catalunya"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "Units per Avançar",
+  "nombre_completo": "Units per Avançar",
+  "fundacion": "2017-04",
+  "fin": null,
+  "fundadores": [
+   "Ramon Espadaler",
+   "Josep Antoni Duran i Lleida (entorno)"
+  ],
+  "origen": [
+   {
+    "partido": "UDC",
+    "tipo": "sucesor"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PSC (alianza electoral)",
+    "tipo": "coalición",
+    "anio": 2017
+   }
+  ],
+  "ideologia_declarada": "democristiano y catalanista no independentista",
+  "ambito": "Cataluña",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Units_per_Avançar"
+  ],
+  "nota": "Concurre en las listas del PSC desde 2017."
+ },
+ {
+  "partido": "UPCA",
+  "nombre_completo": "Unión para el Progreso de Cantabria",
+  "fundacion": "1990",
+  "fin": "1995",
+  "fundadores": [
+   "Juan Hormaechea"
+  ],
+  "origen": [
+   {
+    "partido": "AP/PP (listas)",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "regionalista",
+  "ambito": "Cantabria",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Unión_para_el_Progreso_de_Cantabria"
+  ],
+  "nota": "Fechas aproximadas."
+ },
+ {
+  "partido": "Nueva Izquierda",
+  "nombre_completo": "Partido Democrático de la Nueva Izquierda",
+  "fundacion": "1997",
+  "fin": "2001",
+  "fundadores": [
+   "Diego López Garrido",
+   "Cristina Almeida",
+   "Nicolás Sartorius"
+  ],
+  "origen": [
+   {
+    "partido": "IU",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "PSOE",
+    "tipo": "fusión",
+    "anio": 2001
+   }
+  ],
+  "ideologia_declarada": "izquierda reformista",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Partido_Democrático_de_la_Nueva_Izquierda"
+  ],
+  "nota": "Concurrió con el PSOE en 2000 y se integró después en él."
+ },
+ {
+  "partido": "Actúa",
+  "nombre_completo": "Actúa",
+  "fundacion": "2017-02",
+  "fin": null,
+  "fundadores": [
+   "Gaspar Llamazares",
+   "Baltasar Garzón"
+  ],
+  "origen": [
+   {
+    "partido": "IU (Izquierda Abierta)",
+    "tipo": "escisión"
+   }
+  ],
+  "destino": [],
+  "ideologia_declarada": "izquierda",
+  "ambito": "nacional",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Actúa"
+  ],
+  "nota": ""
+ },
+ {
+  "partido": "Ahora Madrid",
+  "nombre_completo": "Ahora Madrid",
+  "fundacion": "2015",
+  "fin": "2019",
+  "fundadores": [
+   "Manuela Carmena",
+   "Podemos",
+   "Ganemos Madrid",
+   "Equo"
+  ],
+  "origen": [
+   {
+    "partido": "Podemos",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Ganemos Madrid",
+    "tipo": "coalición"
+   },
+   {
+    "partido": "Equo",
+    "tipo": "coalición"
+   }
+  ],
+  "destino": [
+   {
+    "partido": "Más Madrid",
+    "tipo": "sucesor",
+    "anio": 2019
+   }
+  ],
+  "ideologia_declarada": "municipalista de izquierdas",
+  "ambito": "Madrid (municipal)",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ahora_Madrid"
+  ],
+  "nota": "Instrumento electoral de Carmena (alcaldesa 2015-2019)."
+ }
+]

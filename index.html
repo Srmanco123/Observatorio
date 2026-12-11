@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatorio del Gobierno</title>
+<meta name="description" content="Poder, dinero público, corrupción, patrimonio, medios y el país en cifras: datos de España con su fuente.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--font-anthropic-sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:"Source Serif 4",Georgia,serif;
+--color-bg:#faf9f5;--color-panel:#ffffff;--color-fg:#1f1e1d;--color-fg-muted:#6b6a65;--color-border-line:#e5e3db;--color-warn:#b45309;--color-ok:#2f855a;--color-bad:#c53030;--color-accent:#c96442;
+--cds-chart-muted:#b9b6ac;--cds-chart-grid:#ecebe5;--cds-surface-popover:#ffffff;--cds-shadow-popover:0 8px 30px rgba(0,0,0,.18);--cds-fill-ghost-selected:rgba(0,0,0,.06);--cds-border:1px solid var(--color-border-line);
+--cds-font-size-caption:12.5px;--cds-font-size-body:14.5px;--cds-font-size-heading:16px;--cds-font-size-title:26px;--cds-font-weight-medium:600;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:22px;--cds-pad-xs:4px;--cds-pad-sm:6px;--cds-pad-md:10px;--cds-pad-lg:16px;--cds-radius:10px;--cds-dur-slow:.35s}
+@media (prefers-color-scheme:dark){:root{--color-bg:#141413;--color-panel:#1f1e1d;--color-fg:#f5f4ef;--color-fg-muted:#a3a19a;--color-border-line:#34332f;--cds-chart-muted:#5f5d57;--cds-chart-grid:#2b2a27;--cds-surface-popover:#262624;--cds-fill-ghost-selected:rgba(255,255,255,.08)}}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+body{padding:18px clamp(10px,3vw,32px) 60px;font-family:var(--font-anthropic-sans);font-size:var(--cds-font-size-body)}
+a{color:var(--color-accent)}
+svg text{fill:currentColor}
+.ob-pie{margin-top:40px;font-size:12px;color:var(--color-fg-muted);border-top:1px solid var(--color-border-line);padding-top:12px}
+@media (max-width:700px){body{padding:10px 8px 40px}:root{--cds-font-size-title:22px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="dash-shim.js"></script>
+</head>
+<body>
+<style>
+.ob{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.ob h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.ob h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.ob .muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.ob .lead{margin:var(--cds-gap-xs) 0 0;color:var(--color-fg-muted)}
+.ob .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.ob .tl{display:flex;gap:var(--cds-gap-sm);overflow-x:auto;padding-bottom:var(--cds-pad-xs)}
+.ob .tl button{flex:0 0 auto;text-align:left;font:inherit;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:9rem}
+.ob .tl button[aria-pressed=true]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.ob .tl b{font-weight:var(--cds-font-weight-medium)}
+.ob .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:var(--cds-gap-md)}
+.ob .kpi .v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums}
+.ob .kpi .d{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.ob .main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:var(--cds-gap-md);align-items:start}
+.ob .org{grid-column:span 2}
+@media (max-width:760px){.ob .org{grid-column:auto}}
+.ob .tier{display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.ob .tier-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.04em}
+.ob .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5rem),1fr));gap:var(--cds-gap-sm)}
+.ob .pres{display:flex;justify-content:center}
+.ob .pres .p{max-width:18rem;width:100%}
+.ob .stem{width:2px;height:14px;background:var(--color-border-line);margin:0 auto}
+.ob .p{font:inherit;color:inherit;text-align:left;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-sm);cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:var(--cds-gap-xs) var(--cds-gap-sm);align-items:start;border-left-width:4px}
+.ob .p[aria-pressed=true]{outline:2px solid var(--color-fg);outline-offset:1px}
+.ob .av{width:2.2rem;height:2.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:.8rem;grid-row:span 2}
+.ob .nm{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body);line-height:1.2}
+.ob .mn{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.25}
+.ob .nums{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--cds-gap-xs);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-xs)}
+.ob .nums span{display:flex;flex-direction:column}
+.ob .nums i{font-style:normal;color:var(--color-fg-muted)}
+.ob .badge{display:inline-block;font-size:.7rem;font-weight:600;color:#fff;border-radius:999px;padding:1px 8px;vertical-align:middle}
+.ob .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs)}
+.ob .ficha{position:sticky;top:var(--cds-pad-md)}
+.ob .fhead{display:flex;gap:var(--cds-gap-sm);align-items:center}
+.ob .fhead .av{width:3rem;height:3rem;font-size:1rem;grid-row:auto}
+.ob .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--cds-gap-sm)}
+.ob .fgrid .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading);font-variant-numeric:tabular-nums}
+.ob .stack{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--color-border-line)}
+.ob .stack div{height:100%}
+.ob .sleg{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs) var(--cds-gap-md);font-size:var(--cds-font-size-caption)}
+.ob .sw{display:inline-block;width:.6rem;height:.6rem;border-radius:2px;margin-right:4px}
+.ob .chart{position:relative;min-height:190px}
+.ob .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);display:none;white-space:nowrap}
+.ob table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ob th,.ob td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.ob th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.ob td.n,.ob th.n{text-align:right}
+.ob a{color:inherit}
+.ob .bars{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.ob .brow{display:grid;grid-template-columns:6.5rem 1fr;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
+.ob .bar{display:flex;height:22px;border-radius:4px;overflow:hidden}
+.ob .bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:.7rem;font-weight:600;min-width:0;overflow:hidden}
+.ob .chips{display:flex;flex-wrap:wrap;gap:4px}
+.ob .chip{font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);border-radius:999px;padding:1px 8px}
+.ob .chip.in{border-color:var(--color-ok);color:var(--color-ok)}
+.ob .chip.out{border-color:var(--color-bad);color:var(--color-bad)}
+.ob .todo li{margin-bottom:var(--cds-gap-xs)}
+.ob .tabs{display:flex;gap:4px;border-bottom:1px solid var(--color-border-line);overflow-x:auto}
+.ob .tabs button{font:inherit;color:var(--color-fg-muted);background:none;border:0;border-bottom:2px solid transparent;padding:var(--cds-pad-sm) var(--cds-pad-md);cursor:pointer;white-space:nowrap}
+.ob .tabs button[aria-selected=true]{color:var(--color-fg);border-bottom-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.ob .tab{display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
+.ob .tab[hidden]{display:none}
+.ob .seg{display:flex;flex-wrap:wrap;gap:4px}
+.ob .seg button{font:inherit;font-size:var(--cds-font-size-caption);color:inherit;background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:999px;padding:2px 10px;cursor:pointer}
+.ob .seg button[aria-pressed=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ob .scroll{max-height:440px;overflow:auto}
+.ob .scroll th{position:sticky;top:0;background:var(--color-panel);cursor:pointer;user-select:none}
+.ob input.q{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 8px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);width:100%;max-width:20rem}
+.ob .hb{display:flex;flex-direction:column;gap:6px}
+.ob .hrow{display:grid;grid-template-columns:minmax(7rem,38%) 1fr auto;gap:var(--cds-gap-sm);align-items:center;font-size:var(--cds-font-size-caption)}
+.ob .hrow .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ob .hrow .track{height:14px;display:flex;border-radius:3px;overflow:hidden;background:var(--color-border-line)}
+.ob .hrow .val{font-variant-numeric:tabular-nums;text-align:right;min-width:4.5rem}
+.ob .area-h{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);margin-top:var(--cds-gap-sm)}
+.ob .cong{border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-sm)}
+.ob .cong .fgrid .v{font-size:var(--cds-font-size-body)}
+.ob .est{display:inline-block;font-size:var(--cds-font-size-caption);border:1px solid currentColor;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.ob .est.firme{color:var(--color-bad)}
+.ob .est.nofirme{color:var(--color-warn)}
+.ob .est.abierto{color:var(--color-fg-muted)}
+.ob .est.limpio{color:var(--color-ok)}
+.ob .cx-click{cursor:pointer}
+.ob .cx-click:hover{background:var(--color-bg)}
+.ob .cx-dim{opacity:.3}
+.ob .badge.gen{background:transparent!important;color:var(--color-fg-muted);border:1px dashed var(--color-border-line)}
+.ob .cx-list{display:flex;flex-direction:column;gap:2px;font-size:var(--cds-font-size-caption);max-height:320px;overflow:auto}
+.ob .cx-list button{font:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--color-border-line);padding:4px 2px;color:inherit;cursor:pointer;display:flex;gap:6px;align-items:center}
+.ob .flt{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center}
+.ob .flt select{max-width:11rem}
+.ob .stk{display:flex;height:16px;border-radius:3px;overflow:hidden;background:var(--color-border-line)}
+.ob .stk div{height:100%}
+.ob .f-caso{margin-top:4px;display:flex;flex-wrap:wrap;gap:4px}
+.ob .kc td{min-width:5.5rem}
+.ob .kc td.res{min-width:16rem}
+.ob [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
+.ob [data-dash-source-state=empty]{color:transparent}
+.ob .topnav{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.ob .topnav button{font:inherit;font-size:var(--cds-font-size-body);background:none;border:0;border-radius:var(--cds-radius);padding:6px 12px;color:var(--color-fg-muted);cursor:pointer}
+.ob .topnav button[aria-selected=true]{background:var(--cds-fill-ghost-selected,rgba(127,127,127,.15));color:var(--color-fg)}
+.ob .pt-sw{position:relative;flex:1;min-width:14rem;display:flex;justify-content:flex-end}
+.ob .pt-sw input{max-width:24rem}
+.ob .pt-res{position:absolute;top:100%;right:0;z-index:5;width:min(100%,24rem);max-height:340px;overflow:auto;gap:4px;font-size:var(--cds-font-size-caption);box-shadow:var(--cds-shadow-popover)}
+.ob .pt-ficha{border-color:var(--color-fg-muted)}
+.ob .pt-ficha .kpis b{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-heading)}
+.ob .cx-click:hover{text-decoration:underline}
+.ob .pt-ded{font:inherit;font-size:var(--cds-font-size-caption);border:1px dashed var(--color-warn);color:var(--color-warn);background:none;border-radius:999px;padding:3px 10px;cursor:pointer}
+.ob .pt-ded[aria-pressed=true]{background:var(--color-warn);color:#000;border-style:solid}
+.ob .pt-idx{position:sticky;top:0;z-index:4;display:flex;gap:6px;flex-wrap:wrap;padding:8px 0;background:var(--color-bg)}
+.ob .pt-idx .chip{cursor:pointer;background:var(--color-panel);color:inherit;font:inherit;font-size:var(--cds-font-size-caption)}
+.ob .pt-idx .chip:hover{border-color:var(--color-fg-muted)}
+.ob{position:relative}
+.ob .pt-modal{position:absolute;inset:0;z-index:50;background:rgba(0,0,0,.45)}
+.ob .pt-modal[hidden]{display:none}
+.ob .pt-modal .pt-ficha{position:absolute;left:50%;transform:translateX(-50%);width:min(820px,calc(100% - 24px));overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.5);background:var(--color-panel)}
+.ob .ex-wrap{position:relative}
+.ob .ex-svg{position:absolute;left:0;top:0;pointer-events:none}
+.ob .ex-grid{position:relative;display:grid;grid-template-columns:minmax(150px,0.9fr) minmax(220px,1.1fr) minmax(260px,1.6fr);gap:48px;align-items:start}
+.ob .ex-left,.ob .ex-right{display:flex;flex-direction:column;gap:6px}
+.ob .ex-right{padding-right:4px}
+.ob .ex-g{display:flex;flex-direction:column;gap:4px;margin-bottom:8px}
+.ob .ex-h{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.ob .ex-it{font:inherit;text-align:left;background:var(--color-bg);color:inherit;border:1px solid var(--color-border-line);border-left:4px solid #888;border-radius:var(--cds-radius);padding:5px 8px;display:flex;flex-direction:column;gap:1px;cursor:pointer;font-size:var(--cds-font-size-caption)}
+.ob .ex-hb{background:none;border:0;padding:0;text-align:left;cursor:pointer;font:inherit;font-size:var(--cds-font-size-caption)}
+.ob .ex-it:hover{border-color:var(--color-fg-muted)}
+.ob .ex-it.ex-leaf{cursor:default}
+.ob .ex-c{position:sticky;top:120px;border:2px solid #888;border-radius:12px;padding:14px;background:var(--color-panel);display:flex;flex-direction:column;gap:10px}
+.ob .ex-ct{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);line-height:1.15}
+.ob .ex-st{display:grid;grid-template-columns:1fr;gap:6px}
+.ob .ex-st div{display:flex;flex-direction:column}
+@media (max-width:760px){.ob .ex-grid{grid-template-columns:1fr;gap:12px}.ob .ex-svg{display:none}.ob .ex-c{position:static}}
+.ob th.tb-sort{cursor:pointer;user-select:none;white-space:nowrap}
+.ob th.tb-sort::after{content:attr(data-sort);margin-left:4px;font-size:.8em}
+.ob th.tb-sort:hover{color:var(--color-fg)}
+.ob .ins-h{margin:0 0 6px;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.ob .tb-bar{display:flex;gap:8px;align-items:center;margin:4px 0}
+.ob .secnav{display:flex;flex-wrap:wrap;gap:2px}
+.ob .secnav button{font:inherit;font-size:var(--cds-font-size-body);background:none;border:0;border-bottom:2px solid transparent;padding:6px 10px;color:var(--color-fg-muted);cursor:pointer}
+.ob .secnav button[aria-selected=true]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
+.ob .subnav{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.ob .subnav button{font:inherit;font-size:var(--cds-font-size-caption);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:4px 12px;color:inherit;cursor:pointer}
+.ob .subnav button[aria-selected=true]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ob .info{font:inherit;background:none;border:1px solid var(--color-border-line);border-radius:999px;width:20px;height:20px;line-height:16px;padding:0;cursor:pointer;color:var(--color-fg-muted);font-size:12px}
+.ob .info[aria-expanded=true]{color:var(--color-fg);border-color:var(--color-fg)}
+.ob .pg-grid{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.ob .ps-c{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:10px;background:var(--color-bg)}
+.ob .ps-c:hover{border-color:var(--color-fg-muted)}
+.ob #congreso-tabla tbody tr{cursor:pointer}
+.ob #congreso-tabla tbody tr:hover{background:var(--color-panel)}
+.ob select{color-scheme:light dark;background:var(--color-panel);color:var(--color-fg);border:1px solid var(--color-border-line);border-radius:999px;padding:4px 10px;font:inherit;font-size:var(--cds-font-size-caption)}
+.ob select option,.ob select optgroup{background:var(--color-bg);color:var(--color-fg)}
+@media (prefers-color-scheme:dark){.ob select option{background:#1f1e1d;color:#f5f4ef}}
+</style>
+<div class="ob">
+<header id="cabecera">
+<h1>Observatorio del Gobierno</h1>
+<nav class="topnav" role="tablist">
+<button type="button" role="tab" data-top="portada">Portada</button>
+<button type="button" role="tab" data-top="explorar">Explorar datos</button>
+<button type="button" role="tab" data-top="metodo">Metodología y fuentes</button>
+<button type="button" class="pt-ded" aria-pressed="false" title="Atribuir a un partido los casos sin partido acreditado">Deducciones: no</button>
+<div class="pt-sw"><input class="q pt-q" type="search" placeholder="Busca una persona, caso, empresa o medio" aria-label="Buscar"><div class="card pt-res" hidden></div></div>
+</nav>
+<div class="card pt-ded-warn" hidden style="border-color:var(--color-warn);font-size:var(--cds-font-size-caption)"><b>Deducciones activadas: estos datos ya no son solo hechos probados.</b> En la portada, cada caso en el que ningún implicado tiene partido acreditado se cuenta para el partido que gobernaba la institución afectada (un ayuntamiento, una comunidad, una empresa pública…), aunque nadie de ese partido esté acusado. Además, Campeón y Enredadera se asignan al PP por deducción (confianza media y baja). Gobernar una institución donde hubo corrupción no prueba que el partido participara: úsalo para ver responsabilidades políticas, no penales. Las otras pestañas no cambian.</div>
+<nav class="tabs" role="tablist">
+<button type="button" role="tab" data-t="gobierno" id="tab-gobierno">Gobierno</button>
+<button type="button" role="tab" data-t="congreso" id="tab-congreso">Congreso</button>
+<button type="button" role="tab" data-t="dinero" id="tab-dinero">Dinero público</button>
+<button type="button" role="tab" data-t="corrupcion" id="tab-corrupcion">Corrupción</button>
+<button type="button" role="tab" data-t="comparativa" id="tab-comparativa">Comparativa por partidos</button>
+<button type="button" role="tab" data-t="arbol" id="tab-arbol">Mapa del poder</button>
+<button type="button" role="tab" data-t="fuentes" id="tab-fuentes">Fuentes y medios</button>
+</nav>
+</header>
+<div class="pt-modal" hidden><div class="card pt-ficha" role="dialog" aria-modal="true" aria-label="Ficha"></div></div>
+<div class="tab" data-tab="portada" id="portada">
+<p class="lead" style="margin:0">Treinta años de poder en España en una página: los casos judiciales, cuánto dinero y cuántos años de cárcel suponen, cómo cambia el patrimonio declarado de los ministros y qué medios han publicado falsedades. Pulsa cualquier nombre, punto o barra para abrir su ficha.</p>
+<div class="kpis pt-kpis"></div>
+<nav class="pt-idx" aria-label="Ir a"></nav>
+<div class="card">
+<h2>Cronología 1996-2026</h2>
+<span class="muted">Franjas: gobiernos de España. Cada punto es un caso judicial, colocado en el primer año de los hechos y coloreado por el partido afectado; su tamaño es el dinero que fija la sentencia o la instrucción. Los casos sin cifra van como puntos pequeños huecos. Punto con borde grueso de otro color: implicados de varios partidos (relleno, el primero; borde, el segundo). Anillo discontinuo: ningún implicado tiene partido acreditado; su color es el del partido que gobernaba la institución afectada (gris si no consta).</span>
+<div class="pt-tl chart" data-source="casos"></div>
+<div class="sleg pt-tl-leg"></div>
+</div>
+<div class="card" id="pt-red" data-idx="Explorador de conexiones">
+<h2>Explorador de conexiones</h2>
+<span class="muted">Funciona como una red por capas: pulsa un nodo y a su derecha se abre una capa nueva con todo lo que conecta con él, y así sucesivamente. Cada capa tiene su buscador, sus grupos se pliegan y van ordenados por importancia (más dinero o más casos primero). «Ficha» abre todos los datos; la ruta de arriba sirve para volver. Solo se une lo que tiene un dato documentado detrás.</span>
+<div class="ex-crumbs flt"></div>
+<div class="ex-wrap"><svg class="ex-svg"></svg><div class="ex-grid"><div class="ex-left"></div><div class="ex-center"></div><div class="ex-right"></div></div></div>
+</div>
+
+<section class="main">
+<div class="card">
+<h2>Dinero defraudado y cárcel por partido</h2>
+<span class="muted">Suma de lo que fijan sentencias e instrucciones (sin multas ni otros conceptos) y de los años de prisión impuestos; si falta el total de un caso se usa la pena del principal condenado, así que es un mínimo. El último dato es euros por año de cárcel, solo con casos que tienen ambas cifras.</span>
+<div class="pt-din hb" data-source="casos"></div>
+</div>
+<div class="card">
+<h2>Quién más ha aumentado su patrimonio</h2>
+<span class="muted">Diferencia del neto entre la primera y la última declaración completa del BOE de cada ministro, al menos un año entre ambas. Un aumento puede venir de herencias o de un cambio de criterio al declarar.</span>
+<div class="pt-rk hb" data-source="patrimonio"></div>
+</div>
+<div class="card" style="grid-column:1/-1" data-idx="Bulos por año">
+<h2>Falsedades probadas por año: quién las publica y a quién afectan</h2>
+<span class="muted">Cada cuadro es una falsedad acreditada por sentencia, rectificación o verificador, colocada en su año y coloreada por el medio que la publicó. A la derecha, a quién perjudicaban. Pulsa un cuadro para ver la prueba. Recopilación no exhaustiva: los años recientes tienen más casos porque hay más verificación.</span>
+<div class="pt-bul chart" data-source="bulos" style="min-height:260px"></div>
+</div>
+<div class="card" style="grid-column:1/-1" data-idx="Quién paga a los medios">
+<h2>Quién paga publicidad a cada medio</h2>
+<span class="muted">Publicidad institucional documentada de comunidades y ayuntamientos al medio o a su grupo, coloreada por el partido que gobernaba esa administración, más la del Estado en 2025. Depende de lo que publica cada administración: Madrid lo detalla por medio y Andalucía no, así que el reparto por partido refleja también quién publica sus datos.</span>
+<div class="pt-pay hb" data-source="medios"></div>
+</div>
+<div class="card">
+<h2>Medios: falsedades probadas y dinero público</h2>
+<span class="muted">Falsedades con sentencia, rectificación o desmentido de un verificador acreditado, y publicidad institucional del Estado a su grupo en 2025.</span>
+<div class="pt-md hb" data-source="medios"></div>
+</div>
+<div class="card">
+<h2>Casos por gobierno</h2>
+<span class="muted">Casos cuyos hechos empezaron durante cada gobierno, por situación judicial.</span>
+<div class="pt-gb hb" data-source="casos"></div>
+<div class="sleg"><span><i class="sw" style="background:var(--color-bad)"></i>Condena firme</span><span><i class="sw" style="background:var(--color-warn)"></i>Condena no firme</span><span><i class="sw" style="background:var(--color-fg-muted)"></i>Abierto</span><span><i class="sw" style="background:var(--color-ok)"></i>Absuelto o archivado</span></div>
+</div>
+</section>
+<section class="main">
+<div class="card" style="grid-column:1/-1">
+<h2>Qué declaran tener, partida a partida</h2>
+<span class="muted">Última declaración completa publicada en el BOE de cada miembro del Gobierno. Inmuebles a valor catastral (suele ser bastante menor que el de mercado); «acciones y otros bienes» incluye vehículos, joyas, arte y participaciones; las deudas, a la izquierda, se restan: la cifra de la derecha es el patrimonio neto (bienes menos deudas), la misma que en el resto de la página. El BOE no detalla cuántas viviendas o coches hay: eso solo aparece en las declaraciones del Congreso y el Senado, que se están cargando. Pulsa a una persona para ver su ficha.</span>
+<div class="flt"><select class="pt-cg" aria-label="Gobierno"></select><div class="sleg"><span><i class="sw" style="background:#7F77DD"></i>Inmuebles</span><span><i class="sw" style="background:#1D9E75"></i>Depósitos</span><span><i class="sw" style="background:#EF9F27"></i>Seguros y planes</span><span><i class="sw" style="background:#D4537E"></i>Acciones y otros bienes</span><span><i class="sw" style="background:repeating-linear-gradient(45deg,#878787 0 3px,transparent 3px 6px)"></i>Deudas</span></div></div>
+<div class="pt-comp chart" data-source="patrimonio" style="min-height:300px"></div>
+</div>
+<div class="card" style="grid-column:1/-1" data-idx="Instituciones">
+<h2>Quién controla las instituciones</h2>
+<span class="muted">Arriba a la izquierda, quién propuso a los vocales del Consejo General del Poder Judicial en cada renovación, según la prensa; a la derecha, los periodos en que cada órgano siguió con el mandato caducado. Abajo, senadores electos y eurodiputados por partido. Pulsa una barra para ver los nombres. En 1996 y 2001 no hay reparto fiable por partido; en 2024 la cuota del PSOE se deduce de la lista del PP.</span>
+<div class="pt-ins" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px"><div><h3 class="ins-h">CGPJ: quién propuso a cada vocal</h3><div class="pt-ins-cgpj hb" data-source="poder_judicial"></div></div><div><h3 class="ins-h">Mandatos caducados</h3><div class="pt-ins-blq chart" data-source="cgpj_bloqueo" style="min-height:170px"></div></div><div><h3 class="ins-h">Senado: senadores electos</h3><div class="pt-ins-sen hb" data-source="senado"></div></div><div><h3 class="ins-h">Parlamento Europeo: eurodiputados españoles</h3><div class="pt-ins-pe hb" data-source="parlamento_europeo"></div></div></div>
+<div class="cx-list pt-ins-det" style="max-height:none"></div>
+</div>
+<div class="card" style="grid-column:1/-1" data-idx="Puertas giratorias">
+<h2>Puertas giratorias: del Gobierno a la empresa y al revés</h2>
+<span class="muted">253 cargos en empresas de 135 personas que fueron ministros, secretarios de Estado, presidentes de reguladores o de empresas públicas, o presidentes autonómicos. Cada barra es un sector; a la izquierda de la línea, quienes venían de la empresa al cargo público («antes»); a la derecha, quienes fueron a la empresa después. Color: bajo qué gobiernos ejercieron. Pulsa un sector para filtrar la tabla. No es exhaustivo: que alguien no salga no prueba que no tenga cargos.</span>
+<div class="pt-pg chart" data-source="puertas" style="min-height:300px"></div>
+<div class="flt"><span class="muted pt-pg-f"></span></div>
+<div class="scroll"><table class="pt-pgt"><tr><th>Persona</th><th>Partido</th><th>Cargo público</th><th>Empresa</th><th>Sector</th><th>Cargo en la empresa</th><th>Años</th><th>Cuándo</th><th>Relación con su cargo</th><th>Gran adjudicataria</th><th class="n">Retribución</th><th>Oficina de Conflictos</th><th>Fuente</th></tr></table></div>
+</div>
+<div class="card" style="grid-column:1/-1" data-idx="Viviendas y coches">
+<h2>Viviendas, inmuebles y vehículos que declaran</h2>
+<span class="muted">De las declaraciones que presentaron como diputados en el Congreso desde 2011, que sí detallan cada inmueble y cada vehículo (el BOE solo da totales). Última declaración de cada uno; pulsa una fila para su ficha. Las cifras se leyeron de PDF escaneados: un hueco es un dato ilegible, no un cero. Los inmuebles a través de sociedades no se cuentan. Faltan los ministros que no fueron diputados desde 2011 y las declaraciones del Senado.</span>
+<div class="pt-bn-k kpis"></div>
+<div class="scroll"><table class="pt-bn"><tr><th>Persona</th><th>Partido</th><th class="n">Viviendas</th><th class="n">Otros urbanos</th><th class="n">Rústicos</th><th class="n">Vehículos</th><th class="n">Depósitos</th><th class="n">Valores</th><th class="n">Deudas</th><th>Declaración</th></tr></table></div>
+</div>
+<div class="card">
+<h2>Lo que cuesta mantener el Gobierno</h2>
+<span class="muted">Al año, solo en personas: sueldos de los ministros, sueldos legales de los altos cargos de los ministerios y lo pagado en asesores (personal eventual). No incluye coches oficiales, viajes, dietas ni el resto del personal.</span>
+<div class="pt-cost"></div>
+</div>
+<div class="card">
+<h2>Cambios de partido de los implicados</h2>
+<span class="muted">Qué pasó con el partido de 28 implicados en 18 casos: si fundaron uno nuevo, se fueron al Grupo Mixto o fueron expulsados, suspendidos o se dieron de baja. Sirve para que no vuelvan con otras siglas sin que se sepa. No es exhaustivo.</span>
+<div class="pt-mig chart" data-source="migraciones" style="min-height:260px"></div>
+<div class="cx-list pt-mig-l"></div>
+</div>
+</section>
+<section class="main">
+<div class="card">
+<h2>Elecciones generales del 29 de noviembre de 2026</h2>
+<span class="muted">Escaños provisionales en el Congreso (99,9 % escrutado; falta el voto exterior y el escrutinio general). Sánchez III sigue en funciones: las Cortes se constituyen el 23 de diciembre y la investidura aún no tiene fecha.</span>
+<div class="pt-hemi chart" style="min-height:200px"></div>
+<div class="sleg pt-hemi-leg"></div>
+<span class="muted pt-hemi-src"></span>
+</div>
+<div class="card">
+<h2>Casos por comunidad autónoma</h2>
+<span class="muted">Comunidad donde ocurrieron los hechos, coloreado por partido. Los casos sin comunidad (estatales puros) no salen. Pulsa una barra para ver la lista.</span>
+<div class="pt-cc hb" data-source="casos"></div>
+</div>
+<div class="card" style="grid-column:1/-1">
+<h2>Lo que tarda la justicia</h2>
+<span class="muted">Años desde que se abrió cada causa hasta su situación actual, según su estado. Cada punto es un caso; la raya, la mediana. Las causas abiertas siguen sumando años.</span>
+<div class="pt-jt chart" data-source="casos" style="min-height:230px"></div>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="metodo" id="metodo-tab">
+<p class="lead" style="margin:0">De dónde sale cada dato, qué cubre y qué no. Nada de esta página es una acusación: es una recopilación de fuentes públicas con su enlace.</p>
+<section class="main mt-list"></section>
+</div>
+<div class="tab" data-tab="gobierno" id="gobierno">
+<p class="lead" style="margin:0">Gobierno <span data-source="kpis" data-field="nombre" class="k-nombre dash-skeleton">—</span>: <span data-source="kpis" data-field="miembros" class="k-n2 dash-skeleton">—</span> miembros en el Consejo de Ministros, cuyas retribuciones suman <span data-source="kpis" data-field="coste_total" class="k-c2 dash-skeleton">—</span> al año.</p>
+<section id="linea-temporal" class="tier">
+<span class="tier-label">Línea temporal de gobiernos · pulsa uno para ver su ficha y sus datos</span>
+<div class="tl" data-source="gobiernos"></div>
+</section>
+<section id="indicadores" class="kpis">
+<div class="card kpi"><span class="muted">Miembros del Consejo</span><span class="v k-n dash-skeleton" data-source="kpis" data-field="miembros">—</span><span class="d k-nd" data-source="kpis" data-field="miembros_delta"></span></div>
+<div class="card kpi"><span class="muted">Retribuciones anuales del Consejo</span><span class="v k-c dash-skeleton" data-source="kpis" data-field="coste_total">—</span><span class="d k-cd" data-source="kpis" data-field="coste_delta_pct"></span></div>
+<div class="card kpi"><span class="muted">Bienes declarados, media</span><span class="v k-m dash-skeleton" data-source="kpis" data-field="patrimonio_medio">—</span><span class="d">Declaraciones completas: <span class="k-ct" data-source="kpis" data-field="con_total">—</span></span></div>
+<div class="card kpi"><span class="muted">Cobertura de patrimonio</span><span class="v k-cob dash-skeleton" data-source="kpis" data-field="cobertura">—</span><span class="d"><span class="k-cn" data-source="kpis" data-field="con_patrimonio">—</span> de <span class="k-cn2" data-source="kpis" data-field="miembros">—</span> con datos cargados</span></div>
+</section>
+<section class="main">
+<div class="card org" id="organigrama">
+<h2>Organigrama</h2>
+<span class="muted">Color del borde y del círculo = partido; quien no está afiliado lleva el color del partido que lo propuso. Pulsa a una persona para ver su ficha.</span>
+<div class="legend" data-source="partidos"></div>
+<div class="tier"><span class="tier-label">Presidencia</span><div class="pres o-pres" data-source="miembros"></div></div>
+<div class="stem"></div>
+<div class="tier"><span class="tier-label">Vicepresidencias</span><div class="grid o-vp"></div></div>
+<div class="stem"></div>
+<div class="tier"><span class="tier-label">Ministerios</span><div class="grid o-min"></div></div>
+</div>
+<div class="card ficha" id="ficha">
+<div class="fhead"><div class="av f-av"></div><div><div class="nm f-nm">—</div><div class="mn f-cargo"></div><div class="f-badge"></div></div></div>
+<div class="fgrid">
+<div><div class="muted">Retribución anual</div><div class="v f-ret" data-source="miembros" data-field="retribucion_anual">—</div><div class="muted f-retn"></div></div>
+<div><div class="muted f-patl">Bienes en su última declaración</div><div class="v f-pat" data-source="ultimo_decl" data-field="activos">—</div><div class="muted f-patn"></div></div>
+</div>
+<div>
+<div class="muted" style="margin-bottom:4px">Composición de la última declaración</div>
+<div class="stack f-stack" data-source="patrimonio"></div>
+<div class="sleg f-sleg" style="margin-top:6px"></div>
+</div>
+<div>
+<div class="muted">Evolución de bienes declarados · ● declaración oficial · ○ estimación interpolada</div>
+<div class="chart f-chart" data-source="serie_patrimonio"><div class="tip"></div></div>
+</div>
+<div>
+<div class="muted" style="margin-bottom:4px">Declaraciones cargadas</div>
+<table class="f-tab" data-source="patrimonio" data-row-key="decl_id">
+<thead><tr><th data-field="anio">Año</th><th data-field="tipo">Tipo</th><th class="n" data-field="activos">Bienes</th><th class="n" data-field="pasivo">Deudas</th><th data-field="nota">Nota</th></tr></thead>
+<tbody></tbody>
+</table>
+<div class="muted f-src"></div>
+</div>
+<div class="cong f-cong" hidden>
+<div class="muted" style="margin-bottom:4px">Declaración como diputado en el Congreso (<span class="f-cfecha"></span>)</div>
+<div class="fgrid">
+<div><div class="muted">Cuentas, fondos y acciones</div><div class="v f-caf" data-source="congreso" data-field="activos_financieros">—</div></div>
+<div><div class="muted">Deuda pendiente</div><div class="v f-cdeu" data-source="congreso" data-field="deuda_pendiente">—</div></div>
+<div><div class="muted">Rentas del año anterior</div><div class="v f-cren" data-source="congreso" data-field="rentas_anuales">—</div></div>
+<div><div class="muted">Inmuebles declarados</div><div class="v f-cpro" data-source="congreso" data-field="propiedades">—</div></div>
+</div>
+<div class="muted f-clink"></div>
+</div>
+</div>
+</section>
+<section class="main">
+<div class="card" id="reparto-partidos">
+<h2>Reparto por partido</h2>
+<span class="muted">Miembros del Consejo de Ministros por partido de cada persona, gobierno a gobierno.</span>
+<div class="bars b-bars" data-source="por_partido"></div>
+</div>
+<div class="card" id="cambios">
+<h2>Cambios frente al gobierno anterior</h2>
+<span class="muted c-sub"></span>
+<div class="c-body" data-source="cambios"></div>
+</div>
+</section>
+<section class="main">
+<div class="card" id="altos" style="grid-column:1/-1">
+<h2>Altos cargos por ministerio</h2>
+<span class="muted">Secretarías de Estado, secretarías generales, subsecretarías y direcciones generales en activo a 30 de junio de 2026 (Oficina de Conflictos de Intereses). Pulsa un ministerio para ver los nombres y el sueldo legal del puesto (sin trienios ni productividad). Puede faltar algún puesto y los nombres van sin tildes, como en el original.</span>
+<div class="sleg"><span><i class="sw" style="background:#534AB7"></i>Secretaría de Estado</span><span><i class="sw" style="background:#7F77DD"></i>Secretaría General</span><span><i class="sw" style="background:#1D9E75"></i>Subsecretaría</span><span><i class="sw" style="background:#5DCAA5"></i>Dirección General</span></div>
+<div class="ac-m hb" data-source="altos_cargos"></div>
+<h3 style="margin:8px 0 0;font-size:var(--cds-font-size-body)">Todos los altos cargos del Estado, por gobierno</h3>
+<span class="muted">Incluye también organismos, embajadas y empresas públicas, así que no se compara con la lista de arriba. No hay serie oficial antes de 2015.</span>
+<div class="ac-h chart" data-source="altos_cargos_historico" style="min-height:200px"></div>
+</div>
+<div class="card" id="asesores" style="grid-column:1/-1">
+<h2>Asesores: personal eventual del Gobierno</h2>
+<span class="muted">Cargos de confianza nombrados libremente por cada ministro. Columnas: número en los ministerios por año, coloreado por el partido que gobernaba en la fecha del dato. Línea: lo que se pagó por ellos en todo el Estado (IGAE, artículo 11). Faltan 1996-2004 y 2009-2013 porque los boletines antiguos no tienen tablas legibles; 2011 y 2012 son de una respuesta parlamentaria con otro ámbito.</span>
+<div class="as-h chart" data-source="eventuales_historico" style="min-height:280px"></div>
+<h3 style="margin:8px 0 0;font-size:var(--cds-font-size-body)">Por ministerio, 1 de enero de 2026</h3>
+<span class="muted">Presidencia incluye el gabinete de La Moncloa y todo el ministerio. Además hay 47 eventuales en organismos autónomos que no entran en el total. El coste por ministerio no se publica.</span>
+<div class="as-m hb" data-source="eventuales_ministerio"></div>
+<span class="muted as-src"></span>
+</div>
+<div class="card" id="metodo">
+<h2>Cómo leer los datos</h2>
+<p class="muted" style="margin:0">Los altos cargos solo declaran sus bienes al ser nombrados y al cesar (Ley 3/2015); no hay serie anual oficial. Los años entre dos declaraciones se rellenan por interpolación lineal y se marcan como estimación. "Bienes" es el total declarado; cuando la fuente no publica las deudas, el patrimonio neto no se calcula. La retribución es la oficial del cargo para el año de referencia de cada gobierno (2023 para Sánchez II, 2025 para Sánchez III); dietas, indemnizaciones y otros costes aún no están incluidos. El partido y la sigla se muestran con su color, sin logotipos.</p>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="congreso" id="congreso" hidden>
+<p class="lead" style="margin:0">Los 350 diputados de la XV Legislatura: lo que cobran y lo que declaran tener. El Congreso no pide valorar los inmuebles, así que se cuentan, no se suman.</p>
+<section class="kpis">
+<div class="card kpi"><span class="muted">Diputados</span><span class="v ck-n dash-skeleton" data-source="congreso_kpi" data-field="diputados">—</span><span class="d">XV Legislatura</span></div>
+<div class="card kpi"><span class="muted">Retribución mensual media</span><span class="v ck-r dash-skeleton" data-source="congreso_kpi" data-field="retribucion_media">—</span><span class="d">Asignación, complementos e indemnizaciones</span></div>
+<div class="card kpi"><span class="muted">Ahorro e inversiones, mediana</span><span class="v ck-a dash-skeleton" data-source="congreso_kpi" data-field="mediana_activos">—</span><span class="d">Cuentas, fondos, planes y acciones</span></div>
+<div class="card kpi"><span class="muted">Con alguna deuda</span><span class="v ck-d dash-skeleton" data-source="congreso_kpi" data-field="pct_con_deuda">—</span><span class="d">Hipotecas y préstamos pendientes</span></div>
+</section>
+<section class="main">
+<div class="card" id="congreso-grupos">
+<h2>Por grupo parlamentario</h2>
+<span class="muted">Mediana de ahorro e inversiones declarados y media de inmuebles por diputado.</span>
+<div class="seg cg-sel"><button type="button" data-m="mediana_activos" aria-pressed="true">Ahorro e inversiones</button><button type="button" data-m="media_propiedades" aria-pressed="false">Inmuebles</button><button type="button" data-m="mediana_rentas" aria-pressed="false">Rentas</button></div>
+<div class="hb cg-bars" data-source="congreso_grupo"></div>
+</div>
+<div class="card org" id="congreso-tabla">
+<h2>Todos los diputados</h2>
+<input class="q cq" type="search" placeholder="Buscar por nombre, grupo o provincia" aria-label="Buscar diputado">
+<div class="scroll">
+<table class="ct" data-source="congreso" data-row-key="dip_id">
+<thead><tr><th data-field="nombre" data-k="nombre">Nombre</th><th data-field="grupo" data-k="grupo">Grupo</th><th data-field="circunscripcion" data-k="circunscripcion">Provincia</th><th class="n" data-field="retribucion_mensual" data-k="retribucion_mensual" title="Sueldo base + complementos por cargo + indemnización para gastos (dietas)">Total €/mes</th><th class="n" data-field="propiedades" data-k="propiedades">Inmuebles</th><th class="n" data-field="activos_financieros" data-k="activos_financieros">Ahorro e inv.</th><th class="n" data-field="rentas_anuales" data-k="rentas_anuales">Rentas</th><th class="n" data-field="deuda_pendiente" data-k="deuda_pendiente">Deuda</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Fuente: Congreso Abierto (congresoabierto.org), a partir de datos oficiales del Congreso de los Diputados. Licencia CC BY 4.0. «Total €/mes» suma el sueldo base, igual para todos (3.366,99 €), los complementos por cargo (Presidencia, Mesa, portavocía, comisiones) y la indemnización para gastos (dietas), más alta para quien no es de Madrid. Pulsa un diputado para ver su ficha: desglose del sueldo, patrimonio, casos, empresas, fundaciones y cambios de partido.</span>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="dinero" id="dinero" hidden>
+<p class="lead" style="margin:0">Dos vistas del dinero del Estado: en qué se presupuesta y a quién se le compra mediante contratos públicos.</p>
+<section class="kpis">
+<div class="card kpi"><span class="muted">Presupuesto consolidado (cap. 1 a 8)</span><span class="v dk-p dash-skeleton" data-source="pge_total" data-field="millones">—</span><span class="d">PGE 2023, prorrogados en 2024, 2025 y 2026</span></div>
+<div class="card kpi"><span class="muted">Pensiones</span><span class="v dk-pen dash-skeleton" data-source="pge_politicas" data-field="millones" data-where="politica=Pensiones">—</span><span class="d dk-penp" data-source="pge_total" data-field="pct_pensiones"></span></div>
+<div class="card kpi"><span class="muted">Contratos del Estado adjudicados</span><span class="v dk-c dash-skeleton" data-source="contratos_resumen" data-field="total">—</span><span class="d dk-cn"></span></div>
+<div class="card kpi"><span class="muted">De ellos, a empresas privadas</span><span class="v dk-pr dash-skeleton" data-source="contratos_resumen" data-field="pct_privado">—</span><span class="d">Según el NIF del adjudicatario</span></div>
+</section>
+<section class="main">
+<div class="card" id="presupuesto-politicas">
+<h2>En qué se presupuesta</h2>
+<span class="muted">Gasto consolidado por política de gasto, en millones de euros (capítulos 1 a 8).</span>
+<div class="hb pg-bars" data-source="pge_politicas"></div>
+</div>
+<div class="card" id="presupuesto-capitulos">
+<h2>Cómo se gasta</h2>
+<span class="muted">Clasificación económica: quién recibe el dinero de forma directa. Las compras a proveedores son lo que pasa por contratos.</span>
+<div class="hb pc-bars" data-source="pge_capitulos"></div>
+</div>
+</section>
+<section class="main">
+<div class="card org" id="contratos-anual">
+<h2>Contratos adjudicados por año y destinatario</h2>
+<div class="seg ca-sel" data-source="gasto_anual"></div>
+<div class="sleg ca-leg"></div>
+<div class="chart ca-chart" data-source="gasto_anual" style="min-height:240px"><div class="tip"></div></div>
+<span class="muted">Importe adjudicado sin IVA (valor total del contrato, que puede durar varios años). 2020 solo incluye licitaciones anunciadas desde 2020 y 2026 llega hasta el 5 de octubre. Se excluyen los techos de los acuerdos marco y los importes repetidos.</span>
+</div>
+</section>
+<section class="main">
+<div class="card" id="contratos-ministerio">
+<h2>Contratos del Estado por ministerio</h2>
+<div class="seg cm-gob"></div>
+<div class="hb cm-bars" data-source="ministerio_tot"></div>
+<span class="muted">Ministerio según la dependencia del órgano que contrata; incluye sus organismos y empresas públicas. Los nombres de ministerios antiguos aparecen tal como figuran en la plataforma de contratación.</span>
+</div>
+<div class="card" id="contratos-top">
+<h2>Mayores adjudicatarios del Estado</h2>
+<span class="muted cm-sub"></span>
+<div class="scroll">
+<table class="tt" data-source="top_adjudicatarios" data-row-key="clave">
+<thead><tr><th data-field="posicion">#</th><th data-field="adjudicatario">Adjudicatario</th><th data-field="destino">Tipo</th><th class="n" data-field="importe">Importe</th><th class="n" data-field="contratos">Contratos</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="corrupcion" id="corrupcion" hidden>
+<p class="lead" style="margin:0">Qué dice la Justicia: las cifras oficiales del Consejo General del Poder Judicial y una primera lista de casos estatales y autonómicos, cada uno con su estado procesal y su fuente. Solo una condena firme acredita un delito; en el resto rige la presunción de inocencia.</p>
+<section class="kpis">
+<div class="card kpi" id="kpi-procedimientos"><span class="muted">Procedimientos concluidos</span><span class="v xk-p dash-skeleton" data-source="cgpj_kpi" data-field="procedimientos">—</span><span class="d xk-pd" data-source="cgpj_kpi" data-field="procedimientos_delta"></span></div>
+<div class="card kpi" id="kpi-procesados"><span class="muted">Personas llevadas a juicio</span><span class="v xk-n dash-skeleton" data-source="cgpj_kpi" data-field="personas">—</span><span class="d xk-nd" data-source="cgpj_kpi" data-field="personas_delta"></span></div>
+<div class="card kpi" id="kpi-casos"><span class="muted">Casos cargados</span><span class="v xk-c dash-skeleton" data-source="casos_kpi" data-field="casos">—</span><span class="d">Estatales, autonómicos y locales desde 2008</span></div>
+<div class="card kpi" id="kpi-firmes"><span class="muted">Con condena firme</span><span class="v xk-f dash-skeleton" data-source="casos_kpi" data-field="firmes">—</span><span class="d">De los casos cargados</span></div>
+<div class="card kpi" id="kpi-limpios"><span class="muted">Absolución o archivo</span><span class="v xk-l dash-skeleton" data-source="casos_kpi" data-field="limpios">—</span><span class="d">Acusaciones que no acabaron en condena</span></div>
+</section>
+<section class="main">
+<div class="card" id="cgpj-anual" data-embeddable>
+<h2>Procesados por corrupción cada año</h2>
+<span class="muted">Personas contra las que se abrió juicio oral o se dictó procesamiento, y procedimientos cuya instrucción concluyó. Toda España, corrupción pública.</span>
+<div class="hb xg-bars" data-source="cgpj_anual" style="min-height:190px"></div>
+<span class="muted">Fuente: repositorio del CGPJ, notas anuales. Desde 2021 la cifra suma personas físicas y jurídicas; antes, la nota anual da una sola cifra de personas. Son agregados: el CGPJ no publica nombres ni partidos.</span>
+</div>
+<div class="card" id="cgpj-sentencias" data-embeddable>
+<h2>Sentencias y condenas</h2>
+<span class="muted">Sentencias dictadas en procedimientos por corrupción y cuántas fueron total o parcialmente condenatorias.</span>
+<div class="scroll">
+<table class="xs" data-source="cgpj_anual" data-row-key="anio">
+<thead><tr><th data-field="anio">Año</th><th class="n" data-field="sentencias">Sentencias</th><th class="n" data-field="condenatorias">Condenatorias</th><th data-field="fuente_url">Fuente</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Una raya indica que no he podido comprobar el dato anual en la nota del CGPJ.</span>
+</div>
+</section>
+<section class="main">
+<div class="card" id="casos-partido" data-embeddable>
+<h2>Casos por partido y situación</h2>
+<div class="sleg xp-leg"></div>
+<div class="hb xp-bars" data-source="casos_partido" style="min-height:160px"></div>
+<span class="muted">Cuenta casos de esta lista, no personas ni dinero, y la lista no es un censo: un partido con más años de gobierno y más territorio tendrá más filas. Úsalo como orientación, no como clasificación.</span>
+</div>
+<div class="card org" id="casos-lista">
+<h2>Casos</h2>
+<span class="muted">Estado procesal a la fecha indicada en cada fila. Los casos abiertos pueden haber cambiado desde entonces. Verde: absolución, archivo o condena anulada.</span>
+<div class="flt"><input class="q xq" type="search" placeholder="Buscar caso, cargo o texto" aria-label="Buscar caso"><div class="seg xc-niv"><button type="button" data-n="" aria-pressed="true">Todos</button><button type="button" data-n="Estatal" aria-pressed="false">Estatal</button><button type="button" data-n="Autonómico" aria-pressed="false">Autonómico</button><button type="button" data-n="Local" aria-pressed="false">Local</button></div><select class="dash-select xf-cc" aria-label="Comunidad autónoma"></select><select class="dash-select xf-pa" aria-label="Partido"></select><select class="dash-select xf-es" aria-label="Situación"></select></div>
+<span class="muted xc-n"></span>
+<div class="scroll" style="max-height:620px">
+<table class="kc" data-source="casos" data-row-key="caso_id">
+<thead><tr><th data-field="caso">Caso</th><th data-field="partido">Partido</th><th data-field="nivel">Ámbito</th><th data-field="cargo_principal">Cargo más alto</th><th data-field="estado">Estado</th><th data-field="fecha_estado">A fecha</th><th data-field="organo">Órgano</th><th data-field="resumen">Qué se ha resuelto</th><th data-field="fuente_url">Fuente</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Recopilación propia a partir de notas del Poder Judicial y prensa, enlazadas en cada fila; se incluyen también los casos que terminaron en absolución o archivo. No es un censo completo. El partido es aquel al que pertenecían los cargos públicos afectados cuando ocurrieron los hechos.</span>
+</div>
+</section>
+<section class="main" id="senales">
+<div class="card org" id="senales-intro">
+<h2>Señales en los contratos del Estado a empresas privadas</h2>
+<span class="muted">Indicadores estadísticos sobre la Plataforma de Contratación del Sector Público, adjudicaciones de 2020 a octubre de 2026. Señalan dónde mirar, no prueban ninguna irregularidad: una cuota alta o varios contratos menores seguidos pueden tener explicación legítima. "Empresa privada" es aquí toda sociedad anónima o limitada (NIF que empieza por A o B); quedan fuera las UTE y los NIF extranjeros, así que los importes son un mínimo.</span>
+</div>
+<div class="card" id="senales-concentracion" data-embeddable>
+<h2>Concentración por ministerio</h2>
+<div class="seg xs-gob"><button type="button" data-g="sanchez3" aria-pressed="true">Sánchez III</button><button type="button" data-g="sanchez2" aria-pressed="false">Sánchez II</button></div>
+<span class="muted">Parte del importe adjudicado a empresas privadas que se llevan las cinco mayores adjudicatarias de cada ministerio.</span>
+<div class="hb xs-conc" data-source="contratos_concentracion" style="min-height:200px"></div>
+</div>
+<div class="card" id="senales-procedimientos" data-embeddable>
+<h2>Sin concurrencia abierta</h2>
+<span class="muted">Importe adjudicado a empresas privadas por año y tipo de procedimiento.</span>
+<div class="scroll">
+<table class="xpr" data-source="contratos_procedimientos" data-row-key="clave">
+<thead><tr><th data-field="anio">Año</th><th data-field="procedimiento">Procedimiento</th><th class="n" data-field="contratos_privados">Contratos</th><th class="n" data-field="importe_privado">Importe</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">El salto del negociado sin publicidad en 2025 corresponde sobre todo a programas de Defensa adjudicados en diciembre. Los contratos menores de menos de 5.000 € pagados por caja fija no se publican.</span>
+</div>
+<div class="card org" id="senales-fraccionamiento">
+<h2>Posible fraccionamiento</h2>
+<span class="muted">Mismo órgano y misma empresa en un año: tres o más contratos menores, cada uno bajo el umbral legal, que juntos lo superan. Es una señal débil: no comprueba que el objeto sea el mismo, y los órganos centrales que compran para muchas unidades (prisiones, centros de investigación) salen arriba por su tamaño. Los 60 mayores.</span>
+<div class="scroll">
+<table class="xfr" data-source="contratos_fraccionamiento" data-row-key="clave">
+<thead><tr><th data-field="organo">Órgano</th><th data-field="adjudicatario">Empresa</th><th data-field="anio">Año</th><th data-field="tipo">Tipo</th><th class="n" data-field="n_contratos">Contratos</th><th class="n" data-field="suma">Suma</th><th class="n" data-field="mayor_contrato">Mayor</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="comparativa" id="comparativa" hidden>
+<p class="lead" style="margin:0">Los partidos frente a frente con los datos del Observatorio: cuánto poder han tenido, cómo ha variado el patrimonio declarado de sus ministros, cómo han contratado sus gobiernos y qué ha resuelto la Justicia en los casos que les afectan. <span class="cx-lead"></span></p>
+<div class="card" id="cmp-aviso" style="border-left:3px solid var(--color-warn)">
+<span class="muted">Cómo leer esta pestaña. Cada bloque tiene su propia fuente y sus límites, escritos debajo. Los casos son una recopilación, no un censo: un partido con más años y más territorio gobernado tendrá más filas. El patrimonio declarado varía también por herencias, por el criterio de valoración y por si se incluyen bienes compartidos; una subida no prueba enriquecimiento ilícito. Los indicadores de contratación señalan dónde mirar, no irregularidades.</span>
+</div>
+<div class="card" id="cmp-explorar" style="position:sticky;top:0;z-index:2">
+<div style="display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center"><b>Explorar</b><span class="muted cx-hint">Pulsa un partido, un gobierno o un caso en cualquier gráfico para seguir el hilo.</span><span class="cx-chips" style="display:flex;gap:6px;flex-wrap:wrap"></span><button type="button" class="cx-clear" hidden style="font:inherit;font-size:var(--cds-font-size-caption);background:none;border:1px solid var(--color-border-line);border-radius:999px;padding:1px 10px;cursor:pointer;color:inherit">Quitar filtro</button></div>
+<div class="cx-drill" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:var(--cds-gap-md)"></div>
+</div>
+<h2 style="margin:var(--cds-gap-sm) 0 0">1. Poder</h2>
+<section class="main">
+<div class="card org" id="cmp-linea" data-embeddable>
+<h2>Quién ha gobernado España, 1996-2026</h2>
+<span class="muted">Partido del presidente del Gobierno. Pasa el puntero por cada tramo para ver fechas.</span>
+<div class="cx-tl" data-source="gobiernos miembros" style="min-height:64px"></div>
+</div>
+<div class="card" id="cmp-poder" data-embeddable>
+<h2>Años al frente del Gobierno y ministros</h2>
+<span class="muted">Años con la presidencia y número de personas distintas que fueron ministras en la composición inicial de cada gobierno, por partido de afiliación (los independientes cuentan para el partido que los propuso).</span>
+<div class="hb cx-anios" data-source="cmp_poder" style="min-height:90px"></div>
+<div class="area-h">Ministros</div>
+<div class="hb cx-min" data-source="cmp_poder" style="min-height:90px"></div>
+</div>
+<div class="card" id="cmp-presupuesto" data-embeddable>
+<h2>Presupuesto del Estado gestionado</h2>
+<span class="muted">Suma de los presupuestos consolidados del Estado de los años en que cada partido tuvo la presidencia, en euros corrientes (sin ajustar por inflación, lo que da más peso a los años recientes). Los años prorrogados repiten el presupuesto anterior (2024-2026 repiten 2023).</span>
+<div class="hb cx-pre" data-source="cmp_presupuesto" style="min-height:90px"></div>
+<span class="muted cx-pre-n"></span>
+</div>
+<div class="card org" id="cmp-gasto" data-embeddable style="grid-column:1/-1">
+<h2>En qué se gasta el presupuesto, año a año</h2>
+<span class="muted">Cada columna es el Presupuesto General del Estado de un año (consolidado, créditos iniciales, capítulos 1 a 8), repartido por políticas de gasto. Debajo, el gobierno que estaba el 1 de julio de ese año. Pulsa una política para verla sola.</span>
+<div class="flt"><div class="seg cx-gmode"><button type="button" class="chip" data-m="eur">Millones de euros</button><button type="button" class="chip" data-m="pct">% del total</button></div><div class="sleg cx-gleg"></div></div>
+<div class="cx-gasto chart" data-source="presu_politicas" style="min-height:440px"></div>
+<span class="muted">Columnas rayadas: presupuesto prorrogado, sin ley nueva (1996 repite 1995; 2019 y 2020 repiten 2018; 2024, 2025 y 2026 repiten 2023). Con asterisco: año en que la ley se aprobó a mitad de ejercicio y hasta entonces rigió la prórroga (2012, 2017 y 2018). Es lo presupuestado, no lo ejecutado, y en euros corrientes. Hay saltos de serie que no son gasto real: traspasos de sanidad y educación a las comunidades hasta 2002 y cambios contables en 2009, 2013 y 2021. Fuente: Secretaría de Estado de Presupuestos y Gastos y prórroga de 2026 acordada por el Consejo de Ministros el 23/12/2025.</span>
+</div>
+<div class="card org" id="cmp-ccaa" data-embeddable>
+<h2>Quién ha gobernado cada comunidad</h2>
+<span class="muted">Partido de la presidencia autonómica año a año (a 1 de julio). Debajo, años-comunidad acumulados por partido desde 1996.</span>
+<div class="cx-heat" data-source="ccaa_gobiernos" style="min-height:120px;overflow-x:auto"></div>
+<div class="hb cx-ccaa" data-source="cmp_ccaa" style="min-height:90px"></div>
+</div>
+</section>
+<h2 style="margin:var(--cds-gap-sm) 0 0">2. Patrimonio declarado de los ministros</h2>
+<section class="main">
+<div class="card org" id="ccaa-hoy" data-embeddable style="grid-column:1/-1">
+<h2>Gobiernos autonómicos hoy</h2>
+<span class="muted">Las 17 comunidades y Ceuta y Melilla a diciembre de 2026: quién gobierna, presupuesto vigente por habitante, sueldo de la presidencia y lo que declara. Pulsa una comunidad para ver su gobierno completo. Los presupuestos marcados con P están prorrogados (se muestra el último aprobado).</span>
+<div class="cc-t" data-source="ccaa_resumen" style="overflow-x:auto"></div>
+<div class="cc-d"></div>
+<span class="muted">Fuentes: webs oficiales y boletines de cada gobierno; retribuciones del informe ISPA 2025 (datos de 2024) del Ministerio para la Transformación Digital y de la Función Pública y, para Euskadi, BOPV de marzo de 2026; población aproximada a 1 de enero de 2025 (INE, redondeada a decenas de miles). Afiliación sin confirmar en algunos consejeros (Cantabria, Murcia, Castilla-La Mancha, Ceuta, Melilla): se indica el partido del gobierno.</span>
+</div>
+<div class="card" id="cmp-pat-nivel" data-embeddable>
+<h2>Poder adquisitivo declarado al llegar</h2>
+<span class="muted">Mediana del patrimonio neto (bienes menos deudas) en la primera declaración publicada de cada ministro.</span>
+<div class="hb cx-pn" data-source="cmp_patrimonio" style="min-height:90px"></div>
+</div>
+<div class="card" id="cmp-pat-var" data-embeddable>
+<h2>Cuánto varía en el cargo</h2>
+<span class="muted">Mediana de la variación del neto entre la primera y la última declaración de cada ministro, total y por año transcurrido. Solo ministros con dos declaraciones separadas al menos un año.</span>
+<div class="hb cx-pv" data-source="cmp_patrimonio" style="min-height:90px"></div>
+<div class="area-h">Por año</div>
+<div class="hb cx-pa" data-source="cmp_patrimonio" style="min-height:90px"></div>
+</div>
+<div class="card org" id="cmp-ranking">
+<h2>Ministros: mayores subidas y bajadas</h2>
+<span class="muted">Variación del neto declarado entre su primera y su última declaración. Revisa la ficha de cada uno: un salto puede deberse a una herencia o a un cambio en qué bienes se declaran.</span>
+<div class="seg cx-rk"><button type="button" data-o="-1" aria-pressed="true">Más suben</button><button type="button" data-o="1" aria-pressed="false">Más bajan</button></div>
+<div class="scroll">
+<table class="cx-rt" data-source="cmp_ranking" data-row-key="persona_id">
+<thead><tr><th data-field="nombre">Ministro</th><th data-field="partido">Partido</th><th data-field="anio_ini">Desde</th><th data-field="anio_fin">Hasta</th><th class="n" data-field="neto_ini">Neto inicial</th><th class="n" data-field="neto_fin">Neto final</th><th class="n" data-field="variacion">Variación</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+</section>
+<h2 style="margin:var(--cds-gap-sm) 0 0">3. Contratos del Estado a empresas privadas</h2>
+<section class="main">
+<div class="card org" id="cmp-contratos" data-embeddable>
+<h2>Cómo contrata cada gobierno</h2>
+<span class="muted">Importe adjudicado por el Estado a sociedades anónimas y limitadas por mes de gobierno, peso del negociado sin publicidad y cuota de las diez mayores empresas. Desde 2012.</span>
+<div class="scroll">
+<table class="cx-ct" data-source="contratos_gobierno" data-row-key="gobierno">
+<thead><tr><th data-field="gobierno">Gobierno</th><th class="n" data-field="importe_privado_mes">A privadas por mes</th><th class="n" data-field="pct_privado">% a privadas</th><th class="n" data-field="pct_nsp_privado">% sin publicidad</th><th class="n" data-field="cuota_top10">Top 10 empresas</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted cx-ct-n">Atención: los gobiernos de Rajoy no se pueden comparar en importes con los de Sánchez. La plataforma recoge en 2012-2014 solo entre el 3 % y el 9 % de las adjudicaciones de un año reciente, y en 2017-2018 alrededor de la mitad: la diferencia es sobre todo de publicación, no de contratación. "Privadas" incluye algunas empresas públicas con forma de sociedad anónima (Navantia pesa un 24 % en Sánchez I). Fuente: Plataforma de Contratación del Sector Público vía Licitaciones España.</span>
+</div>
+</section>
+<h2 style="margin:var(--cds-gap-sm) 0 0">4. Corrupción: dinero y cárcel</h2>
+<section class="kpis">
+<div class="card kpi"><span class="muted">Dinero en casos condenados</span><span class="v cx-k1" data-source="cmp_corr_total" data-field="dinero">—</span><span class="d">Cifra principal de cada sentencia</span></div>
+<div class="card kpi"><span class="muted">Años de prisión impuestos</span><span class="v cx-k2" data-source="cmp_corr_total" data-field="prision">—</span><span class="d">Suma de todos los condenados</span></div>
+<div class="card kpi"><span class="muted">Euros por año de prisión</span><span class="v cx-k3" data-source="cmp_corr_total" data-field="eur_por_anio">—</span><span class="d">Solo casos con ambas cifras</span></div>
+<div class="card kpi"><span class="muted">Casos con cifras</span><span class="v cx-k4" data-source="cmp_corr_total" data-field="con_cifras">—</span><span class="d cx-k4d"></span></div>
+</section>
+<section class="main">
+<div class="card org" id="cmp-corr-partido" data-embeddable>
+<h2>Por partido</h2>
+<span class="muted">Solo casos con condena (firme o no). Dinero: la cifra principal de cada sentencia (malversado, perjuicio, comisiones, fraude o responsabilidad civil); no se suman los importes de contratos sin perjuicio probado. Prisión: suma de las penas de todos los condenados, políticos y empresarios; en los casos con muchos condenados puede faltar alguna pena, así que es un mínimo. El cociente usa solo casos con dinero y prisión a la vez. Pulsa una fila para ver sus casos.</span>
+<div class="scroll">
+<table class="cx-cp" data-source="cmp_corr_partido" data-row-key="partido">
+<thead><tr><th data-field="partido">Partido</th><th class="n" data-field="casos">Casos</th><th class="n" data-field="condenas">Con condena</th><th class="n" data-field="limpios">Absolución o archivo</th><th class="n" data-field="dinero">Dinero</th><th class="n" data-field="prision">Años de prisión</th><th class="n" data-field="eur_por_anio">€ por año de prisión</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+<div class="card org" id="cmp-corr-gobierno" data-embeddable>
+<h2>Cada gobierno con sus casos</h2>
+<span class="muted">Casos cuyos hechos empezaron durante cada Gobierno de España. "En el Estado" son los ocurridos en la Administración del Estado o sus empresas; el resto son de comunidades, diputaciones y ayuntamientos, coloreados por el partido implicado.</span>
+<div class="cx-cg" data-source="cmp_corr_gobierno" style="min-height:160px"></div>
+</div>
+<div class="card org" id="cmp-corr-casos">
+<h2>Casos resueltos: dinero y prisión</h2>
+<div class="scroll">
+<table class="cx-cc" data-source="casos" data-row-key="caso_id">
+<thead><tr><th data-field="caso">Caso</th><th data-field="partido">Partido</th><th data-field="estado">Estado</th><th data-field="anio_hechos_ini">Hechos</th><th class="n" data-field="dinero_eur">Dinero</th><th data-field="dinero_tipo">Tipo</th><th class="n" data-field="anios_prision_total">Prisión total</th><th class="n" data-field="anios_prision_principal">Al cargo principal</th><th data-field="fuente_cifras">Fuente</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Las cifras de dinero no son comparables al céntimo entre casos: unas son malversación probada, otras perjuicio o comisiones. Penas impuestas, no cumplidas.</span>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="fuentes" id="fuentes" hidden>
+<p class="lead" style="margin:0">Quién cuenta lo que pasa: de quién son los principales medios, qué vínculos documentados tienen con partidos, cuánto dinero público reciben en publicidad y qué informaciones falsas han publicado según una prueba sólida. <span class="fz-lead"></span></p>
+<div class="card" style="border-left:3px solid var(--color-warn)">
+<span class="muted">Criterio, igual para todos los medios y también para los verificadores. Cuenta como falsedad probada solo: (1) una sentencia judicial que declara no veraz una información o condena por ella, (2) una rectificación publicada por el propio medio o impuesta por un juez, o (3) un desmentido de un verificador acreditado (IFCN/EFCSN) que identifica al medio como origen. Un medio sin casos aquí no está libre de ellos: puede que no se hayan encontrado. Una rectificación judicial obliga a publicar la versión del afectado, pero no siempre declara falsa la noticia. Vínculo con un partido es solo un hecho documentado (cargos, propiedad, financiación); la línea editorial no cuenta.</span>
+</div>
+<section class="kpis">
+<div class="card kpi"><span class="muted">Medios auditados</span><span class="v fz-k1" data-source="fz_kpi" data-field="medios">—</span><span class="d">Prensa, digitales, TV, radio y verificadores</span></div>
+<div class="card kpi"><span class="muted">Falsedades documentadas</span><span class="v fz-k2" data-source="fz_kpi" data-field="bulos">—</span><span class="d fz-k2d"></span></div>
+<div class="card kpi"><span class="muted">Medios con vínculos documentados con partidos</span><span class="v fz-k3" data-source="fz_kpi" data-field="con_vinculos">—</span><span class="d">Propiedad, cargos o financiación</span></div>
+<div class="card kpi"><span class="muted">Publicidad institucional del Estado</span><span class="v fz-k4" data-source="fz_kpi" data-field="publicidad_ultimo">—</span><span class="d fz-k4d"></span></div>
+</section>
+<section class="main">
+<div class="card org" id="fz-medios">
+<h2>Los medios, uno a uno</h2>
+<span class="muted">Pulsa un medio para ver sus propietarios, vínculos, dinero público y falsedades con sus fuentes.</span>
+<div class="flt"><input class="q fz-q" type="search" placeholder="Buscar medio o grupo" aria-label="Buscar medio"><div class="seg fz-tipo"><button type="button" data-t="" aria-pressed="true">Todos</button><button type="button" data-t="prensa" aria-pressed="false">Prensa</button><button type="button" data-t="digital" aria-pressed="false">Digitales</button><button type="button" data-t="tv_radio" aria-pressed="false">TV y radio</button><button type="button" data-t="verificador" aria-pressed="false">Verificadores</button></div></div>
+<div class="fz-det"></div>
+<div class="scroll" style="max-height:560px">
+<table class="fz-mt" data-source="medios" data-row-key="medio">
+<thead><tr><th data-field="medio">Medio</th><th data-field="grupo">Grupo</th><th data-field="propietarios">Propietarios principales</th><th data-field="partidos_vinculo">Vínculos con partidos</th><th class="n" data-field="publicidad_grupo_2025">Publicidad del Estado al grupo, 2025</th><th class="n" data-field="n_bulos">Falsedades probadas</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">La publicidad es la del grupo entero en 2025, único año con desglose oficial por medio (Anexo IV del informe de La Moncloa), transcrita por un agente y pendiente de cotejo línea a línea con el PDF.</span>
+</div>
+<div class="card org" id="fz-publicidad" data-embeddable>
+<h2>Publicidad institucional del Gobierno de España por año</h2>
+<span class="muted">Campañas institucionales de la Administración General del Estado, color del partido que gobernaba. No incluye la publicidad comercial de empresas públicas como Loterías.</span>
+<div class="hb fz-pub" data-source="publicidad_total" style="min-height:200px"></div>
+</div>
+<div class="card org" id="fz-bulos">
+<h2>Falsedades probadas</h2>
+<div class="flt"><select class="dash-select fz-bm" aria-label="Medio"></select><div class="seg fz-bp"><button type="button" data-p="" aria-pressed="true">Toda prueba</button><button type="button" data-p="sentencia" aria-pressed="false">Sentencia</button><button type="button" data-p="rectificacion" aria-pressed="false">Rectificación</button><button type="button" data-p="verificador" aria-pressed="false">Verificador</button></div></div>
+<div class="scroll" style="max-height:560px">
+<table class="fz-bt" data-source="bulos" data-row-key="clave">
+<thead><tr><th data-field="fecha">Fecha</th><th data-field="medio">Medio</th><th data-field="titular_resumen">Qué publicó</th><th data-field="afecta_a">Afecta a</th><th data-field="tipo_prueba">Prueba</th><th data-field="fuente_url">Fuente</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Fecha: la del desmentido, la rectificación o la sentencia. Varias sentencias no son firmes; lo dice cada fila al pasar el puntero.</span>
+</div>
+</section>
+</div>
+<div class="tab" data-tab="arbol" id="arbol" hidden>
+<p class="lead" style="margin:0">El mapa del poder, nivel a nivel: cada Gobierno de España, sus ministros, los casos judiciales que les afectan, sus cargos en empresas antes y después y los casos ocurridos mientras gobernaba. Abre cada nivel para bajar.</p>
+<div class="card" style="border-left:3px solid var(--color-warn)"><span class="muted">Un caso enlazado a una persona no implica condena: mira su estado (en verde, absolución o archivo). Un cargo en una empresa es legal salvo que se diga lo contrario; se marca si la empresa era gran adjudicataria del Estado o estaba relacionada con su ministerio. Los cargos privados son una recopilación no exhaustiva (102 registros de 39 personas); la ausencia no prueba que no existan.</span></div>
+<div class="flt"><div class="seg ab-f"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="marcados" aria-pressed="false">Solo con casos o cargos privados</button></div><input class="q ab-q" type="search" placeholder="Buscar persona o empresa" aria-label="Buscar persona o empresa"></div>
+<div class="card org" id="ab-arbol"><div class="ab-tree" data-source="miembros casos puertas" style="min-height:200px"></div></div>
+<div class="card org" id="ab-puertas">
+<h2>Cargos en empresas de los ministros</h2>
+<div class="scroll" style="max-height:480px">
+<table class="ab-pt" data-source="puertas" data-row-key="clave">
+<thead><tr><th data-field="nombre">Ministro</th><th data-field="empresa">Empresa</th><th data-field="cargo">Cargo</th><th data-field="momento">Cuándo</th><th data-field="anio_ini">Años</th><th data-field="relacion_ministerio">Relación con su ministerio</th><th data-field="gran_adjudicataria">Gran adjudicataria</th><th data-field="fuente_url">Fuente</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<span class="muted">Fuentes: webs corporativas, organismos oficiales, Wikipedia y prensa; no se consultaron el BORME ni la CNMV directamente. Las autorizaciones de compatibilidad citadas proceden de prensa.</span>
+</div>
+</div>
+</div>
+<script src="secciones.js"></script>
+<script>
+window.obSinDecl = (g) => ['aznar1', 'aznar2', 'zapatero1'].includes(g) ? 'El BOE no publicaba las declaraciones de bienes antes de 2009' : g === 'zapatero2' ? 'Dejó el cargo antes de la primera publicación en el BOE (octubre de 2009), que solo recogió a quienes seguían en él' : 'No consta en las resoluciones del BOE revisadas';
+window.obPart = (m) => m.partido === 'Indep.' ? m.cuota : m.partido;
+dash.calc('ultimo_decl', {
+title: 'Última declaración por persona',
+description: 'La declaración completa más reciente de cada persona; si no hay ninguna completa, el dato más reciente solo de inmuebles.',
+inputs: ['patrimonio'],
+fn: (patrimonio) => {
+const by = new Map();
+for (const r of patrimonio) {
+const a = Number(r.anio), cur = by.get(r.persona_id);
+const rank = (r.medida === 'total' ? 100000 : 0) + a * 10 + (r.tipo === 'cese' ? 1 : 0);
+if (!cur || rank > cur.rank) by.set(r.persona_id, {rank, row: r});
+}
+return [...by.values()].map(({row}) => ({persona_id: row.persona_id, anio: Number(row.anio), tipo: row.tipo, medida: row.medida,
+activos: row.activos == null ? null : Number(row.activos), neto: row.neto == null ? null : Number(row.neto)}));
+}
+});
+dash.calc('serie_patrimonio', {
+title: 'Bienes por año, con estimación',
+description: 'Bienes totales de cada declaración completa y, entre dos declaraciones, interpolación lineal por año marcada como estimación. Los datos solo de inmuebles no entran.',
+inputs: ['patrimonio'],
+fn: (patrimonio) => {
+const out = [];
+const people = d3.group(patrimonio.filter((r) => r.activos != null && r.medida === 'total'), (r) => r.persona_id);
+for (const [pid, rows] of people) {
+const pts = d3.rollups(rows, (v) => Number(v[v.length - 1].activos), (r) => Number(r.anio)).sort((a, b) => a[0] - b[0]);
+pts.forEach(([anio, val], i) => {
+out.push({serie_id: pid + '-' + anio, persona_id: pid, anio, activos: val, estimado: 0});
+const next = pts[i + 1];
+if (next) for (let y = anio + 1; y < next[0]; y++) {
+const v = val + (next[1] - val) * (y - anio) / (next[0] - anio);
+out.push({serie_id: pid + '-' + y, persona_id: pid, anio: y, activos: Math.round(v * 100) / 100, estimado: 1});
+}
+});
+}
+return out;
+}
+});
+dash.calc('kpis', {
+title: 'Indicadores por gobierno',
+description: 'Miembros, suma de retribuciones, media de bienes declarados y cobertura, con la variación frente al gobierno anterior.',
+inputs: ['gobiernos', 'miembros', 'ultimo_decl'],
+fn: (gobiernos, miembros, ultimo_decl) => {
+const ult = new Map(ultimo_decl.map((r) => [r.persona_id, r]));
+const rows = gobiernos.slice().sort((a, b) => Number(a.orden) - Number(b.orden)).map((g) => {
+const ms = miembros.filter((m) => m.gobierno === g.gobierno);
+const us = ms.map((m) => ult.get(m.persona_id)).filter((u) => u && (u.activos != null || u.neto != null));
+const vals = us.filter((u) => u.medida === 'total' && u.activos != null).map((u) => u.activos);
+return {gobierno: g.gobierno, nombre: g.nombre, miembros: ms.length,
+coste_total: Math.round(d3.sum(ms, (m) => Number(m.retribucion_anual)) * 100) / 100,
+con_patrimonio: us.length, con_total: vals.length, cobertura: ms.length ? us.length / ms.length : 0,
+patrimonio_medio: vals.length ? Math.round(d3.mean(vals)) : null};
+});
+rows.forEach((r, i) => {
+const p = rows[i - 1];
+r.miembros_delta = p ? r.miembros - p.miembros : null;
+r.coste_delta_pct = p ? (r.coste_total - p.coste_total) / p.coste_total : null;
+r.anterior = p ? p.nombre : null;
+});
+return rows;
+}
+});
+dash.calc('por_partido', {
+title: 'Miembros por partido',
+description: 'Número de miembros del Consejo de Ministros de cada partido en cada gobierno. Los independientes se cuentan en el partido que los propuso.',
+inputs: ['miembros'],
+fn: (miembros) => d3.rollups(miembros, (v) => v.length, (m) => m.gobierno, (m) => window.obPart(m))
+.flatMap(([gobierno, ps]) => ps.map(([partido, n]) => ({clave: gobierno + '|' + partido, gobierno, partido, n})))
+});
+dash.calc('cambios', {
+title: 'Continúan, entran y salen',
+description: 'Personas que repiten, entran o salen respecto al gobierno anterior en la línea temporal.',
+inputs: ['gobiernos', 'miembros'],
+fn: (gobiernos, miembros) => {
+const gs = gobiernos.slice().sort((a, b) => Number(a.orden) - Number(b.orden));
+const out = [];
+gs.forEach((g, i) => {
+const prev = gs[i - 1];
+if (!prev) return;
+const now = miembros.filter((m) => m.gobierno === g.gobierno);
+const bef = miembros.filter((m) => m.gobierno === prev.gobierno);
+const ids = new Set(bef.map((m) => m.persona_id)), idsNow = new Set(now.map((m) => m.persona_id));
+for (const m of now) out.push({clave: g.gobierno + '|' + m.persona_id, gobierno: g.gobierno, persona_id: m.persona_id, nombre: m.nombre, estado: ids.has(m.persona_id) ? 'continúa' : 'entra'});
+for (const m of bef) if (!idsNow.has(m.persona_id)) out.push({clave: g.gobierno + '|' + m.persona_id, gobierno: g.gobierno, persona_id: m.persona_id, nombre: m.nombre, estado: 'sale'});
+});
+return out;
+}
+});
+dash.calc('congreso_kpi', {
+title: 'Resumen del Congreso',
+description: 'Número de diputados, retribución mensual media, mediana de ahorro e inversiones y porcentaje con deuda pendiente.',
+inputs: ['congreso'],
+fn: (congreso) => {
+const af = congreso.map((d) => d.activos_financieros).filter((v) => v != null).map(Number);
+return [{ambito: 'XV', diputados: congreso.length,
+retribucion_media: Math.round(d3.mean(congreso, (d) => Number(d.retribucion_mensual)) * 100) / 100,
+mediana_activos: Math.round(d3.median(af) * 100) / 100,
+pct_con_deuda: congreso.filter((d) => Number(d.deuda_pendiente) > 0).length / congreso.length}];
+}
+});
+dash.calc('congreso_grupo', {
+title: 'Diputados por grupo',
+description: 'Por grupo parlamentario: diputados, mediana de ahorro e inversiones, media de inmuebles y mediana de rentas declaradas.',
+inputs: ['congreso'],
+fn: (congreso) => d3.rollups(congreso, (v) => ({
+n: v.length,
+mediana_activos: Math.round((d3.median(v.filter((d) => d.activos_financieros != null), (d) => Number(d.activos_financieros)) || 0) * 100) / 100,
+media_propiedades: Math.round(d3.mean(v, (d) => Number(d.propiedades || 0)) * 10) / 10,
+mediana_rentas: Math.round((d3.median(v.filter((d) => d.rentas_anuales != null), (d) => Number(d.rentas_anuales)) || 0) * 100) / 100
+}), (d) => d.grupo).map(([grupo, o]) => ({grupo, ...o}))
+});
+dash.calc('pge_total', {
+title: 'Total del presupuesto',
+description: 'Suma de las políticas de gasto (capítulos 1 a 8) y peso de las pensiones. Puede diferir en 1-2 millones del total oficial por redondeo.',
+inputs: ['pge_politicas'],
+fn: (pge_politicas) => {
+const t = d3.sum(pge_politicas, (r) => Number(r.millones));
+const p = d3.sum(pge_politicas.filter((r) => r.politica === 'Pensiones'), (r) => Number(r.millones));
+return [{ambito: 'PGE 2023', millones: t, pct_pensiones: p / t}];
+}
+});
+dash.calc('contratos_resumen', {
+title: 'Contratos por nivel',
+description: 'Importe adjudicado 2020-2026 por nivel de administración, número de contratos y parte que va a empresas privadas.',
+inputs: ['gasto_anual'],
+fn: (gasto_anual) => d3.rollups(gasto_anual, (v) => {
+const total = d3.sum(v, (r) => Number(r.importe));
+const privado = d3.sum(v.filter((r) => r.destino === 'Empresas privadas'), (r) => Number(r.importe));
+return {total: Math.round(total), privado: Math.round(privado), pct_privado: privado / total, contratos: d3.sum(v, (r) => Number(r.contratos))};
+}, (r) => r.nivel).map(([nivel, o]) => ({nivel, ...o}))
+});
+dash.calc('ministerio_tot', {
+title: 'Contratos del Estado por ministerio',
+description: 'Importe adjudicado por ministerio y gobierno, separando lo que va a empresas privadas del resto.',
+inputs: ['gasto_ministerio'],
+fn: (gasto_ministerio) => d3.rollups(gasto_ministerio, (v) => {
+const total = d3.sum(v, (r) => Number(r.importe));
+const privado = d3.sum(v.filter((r) => r.destino === 'Empresas privadas'), (r) => Number(r.importe));
+return {total: Math.round(total), privado: Math.round(privado), resto: Math.round(total - privado)};
+}, (r) => r.gobierno, (r) => r.ministerio)
+.flatMap(([gobierno, ms]) => ms.map(([ministerio, o]) => ({clave: gobierno + '|' + ministerio, gobierno, ministerio, ...o})))
+});
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eur = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', minimumFractionDigits: Number.isInteger(Number(v)) ? 0 : 2, maximumFractionDigits: 2}).format(v);
+const eurC = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 2}).format(v);
+const pct = (v, sign) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'percent', maximumFractionDigits: 1, signDisplay: sign ? 'exceptZero' : 'auto'}).format(v);
+const initials = (n) => n.split(' ').filter((w) => /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
+const W = (gob, pid) => 'gobierno=' + encodeURIComponent(gob) + '&persona_id=' + encodeURIComponent(pid);
+const mark = (e, src, field, where) => { e.setAttribute('data-source', src); e.setAttribute('data-field', field); if (where) e.setAttribute('data-where', where); return e; };
+const skel = () => root.querySelectorAll('.dash-skeleton').forEach((e) => e.classList.remove('dash-skeleton'));
+const go = (gob) => dash.setParams({gob});
+const pick = (persona) => { if (window.obOpen) window.obOpen('persona', persona); };
+function card(m, color, ult) {
+const b = el('button', 'p');
+b.type = 'button';
+b.style.borderLeftColor = color;
+b.setAttribute('aria-pressed', 'false');
+const av = el('div', 'av', initials(m.nombre)); av.style.background = color;
+b.append(av, el('div', 'nm', m.nombre), el('div', 'mn', (m.nivel === 'ministro' ? '' : m.cargo + ' · ') + m.ministerio));
+const nums = el('div', 'nums');
+const s1 = el('span'); s1.append(el('i', null, 'Retribución'), mark(el('b', null, eur(Number(m.retribucion_anual))), 'miembros', 'retribucion_anual', W(m.gobierno, m.persona_id)));
+const s2 = el('span'); s2.style.textAlign = 'right';
+if (ult && ult.activos != null) s2.append(el('i', null, (ult.medida === 'total' ? 'Bienes (' : 'Inmuebles (') + ult.anio + ')'), mark(el('b', null, eurC(ult.activos)), 'ultimo_decl', 'activos', 'persona_id=' + encodeURIComponent(m.persona_id)));
+else if (ult && ult.neto != null) s2.append(el('i', null, 'Neto (' + ult.anio + ')'), mark(el('b', null, eur(ult.neto)), 'ultimo_decl', 'neto', 'persona_id=' + encodeURIComponent(m.persona_id)));
+else s2.append(el('i', null, 'Bienes'), el('b', null, 'No publicados'));
+nums.append(s1, s2); b.append(nums);
+b.addEventListener('click', () => pick(m.persona_id));
+return b;
+}
+function drawChart(box, rows) {
+box.querySelectorAll('svg,.empty').forEach((e) => e.remove());
+const tip = box.querySelector('.tip');
+if (!rows.length) { box.append(el('div', 'muted empty', 'Sin declaraciones con importe de bienes cargadas para esta persona.')); return; }
+const w = Math.max(260, box.clientWidth), h = 190, m = {t: 14, r: 16, b: 26, l: 0};
+const yMax = d3.max(rows, (r) => r.activos) * 1.15 || 1;
+const y = d3.scaleLinear([0, yMax], [h - m.b, m.t]).nice(4);
+const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${w} ${h}`);
+const ticks = y.ticks(4);
+const tg = svg.append('g');
+const labels = tg.selectAll('text').data(ticks).join('text').text((t) => eurC(t)).attr('fill', 'var(--color-fg-muted)').attr('font-size', 11);
+let lw = 0; labels.each(function () { lw = Math.max(lw, this.getComputedTextLength()); });
+m.l = lw + 8;
+const ext = d3.extent(rows, (r) => r.anio);
+const x = d3.scaleLinear([ext[0] - 0.5, ext[1] + 0.5], [m.l, w - m.r]);
+labels.attr('x', 0).attr('y', (t) => y(t) + 4);
+tg.selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', (t) => y(t)).attr('y2', (t) => y(t)).attr('stroke', 'var(--cds-chart-grid)');
+const years = d3.range(ext[0], ext[1] + 1);
+const step = Math.ceil(years.length / Math.max(1, Math.floor((w - m.l) / 46)));
+svg.append('g').selectAll('text').data(years.filter((_, i) => i % step === 0)).join('text').text((d) => d).attr('x', (d) => x(d)).attr('y', h - 6).attr('text-anchor', 'middle').attr('fill', 'var(--color-fg-muted)').attr('font-size', 11);
+const c = dash.colors[0];
+svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.anio)).y((r) => y(r.activos))).attr('fill', 'none').attr('stroke', c).attr('stroke-width', 2).attr('stroke-dasharray', rows.some((r) => r.estimado) ? '5 4' : null).attr('stroke-linecap', 'round');
+svg.append('g').selectAll('circle').data(rows).join('circle').attr('cx', (r) => x(r.anio)).attr('cy', (r) => y(r.activos)).attr('r', 5)
+.attr('fill', (r) => r.estimado ? 'var(--color-panel)' : c).attr('stroke', c).attr('stroke-width', 2).style('cursor', 'default')
+.on('mouseenter', function (ev, r) {
+tip.replaceChildren(el('div', 'muted', r.anio + (r.estimado ? ' · estimación' : ' · declaración oficial')), el('div', null, eur(r.activos)));
+tip.style.display = 'block';
+const bx = box.getBoundingClientRect(), cx = this.getBoundingClientRect();
+const left = Math.min(Math.max(0, cx.left - bx.left - 40), bx.width - 150);
+tip.style.left = left + 'px'; tip.style.top = Math.max(0, cx.top - bx.top - 46) + 'px';
+})
+.on('mouseleave', () => { tip.style.display = 'none'; });
+}
+dash.onData(() => {
+const G = dash.data('gobiernos'), M = dash.data('miembros'), P = dash.data('partidos'), D = dash.data('patrimonio');
+const K = dash.data('kpis'), U = dash.data('ultimo_decl'), S = dash.data('serie_patrimonio'), B = dash.data('por_partido'), C = dash.data('cambios');
+const ok = [G, M, P, D, K, U].every((x) => x.status === 'ok');
+if (!ok) {
+const bad = [G, M, P, D].some((x) => x.status === 'error');
+if (bad) { skel(); $('.o-pres').replaceChildren(el('div', 'muted', '● No se pudieron cargar los datos')); }
+return;
+}
+skel();
+const gobs = G.data.slice().sort((a, b) => Number(a.orden) - Number(b.orden));
+let gob = dash.params().gob || gobs[gobs.length - 1].gobierno;
+const color = new Map(P.data.map((p) => [p.sigla, p.color]));
+const ult = new Map(U.data.map((u) => [u.persona_id, u]));
+const ms = M.data.filter((m) => m.gobierno === gob).sort((a, b) => Number(a.orden) - Number(b.orden));
+const persona = ms.some((m) => m.persona_id === dash.params().persona) ? dash.params().persona : (ms[0] && ms[0].persona_id);
+// línea temporal
+$('.tl').replaceChildren(...gobs.map((g) => {
+const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(window.__gobClick === g.gobierno && g.gobierno === gob));
+b.append(el('b', null, g.nombre), el('span', 'muted', g.inicio.slice(0, 4) + ' – ' + (g.fin ? g.fin.slice(0, 4) : 'hoy') + ' · ' + g.legislatura + ' legislatura'));
+b.addEventListener('click', () => { window.__gobClick = g.gobierno; go(g.gobierno); if (window.obOpen) window.obOpen('gobierno', g.gobierno); });
+return b;
+}));
+// indicadores
+const k = K.data.find((r) => r.gobierno === gob);
+const kw = 'gobierno=' + encodeURIComponent(gob);
+root.querySelectorAll('[data-source="kpis"]').forEach((e) => e.setAttribute('data-where', kw));
+$('.k-nombre').textContent = k.nombre;
+$('.k-n').textContent = $('.k-n2').textContent = $('.k-cn2').textContent = k.miembros;
+$('.k-c').textContent = $('.k-c2').textContent = eurC(k.coste_total);
+$('.k-m').textContent = eurC(k.patrimonio_medio);
+$('.k-cob').textContent = pct(k.cobertura);
+$('.k-cn').textContent = k.con_patrimonio;
+$('.k-ct').textContent = k.con_total;
+$('.k-nd').textContent = k.miembros_delta == null ? 'Sin gobierno anterior cargado' : (k.miembros_delta > 0 ? '+' : '') + k.miembros_delta + ' frente a ' + k.anterior;
+$('.k-cd').textContent = k.coste_delta_pct == null ? 'Sin gobierno anterior cargado' : pct(k.coste_delta_pct, true) + ' frente a ' + k.anterior;
+// leyenda
+const usados = [...new Set(M.data.map((m) => window.obPart(m)))];
+$('.legend').replaceChildren(...P.data.filter((p) => usados.includes(p.sigla)).map((p) => { const s = el('span', 'badge', p.sigla); s.style.background = p.color; s.title = p.nombre; return s; }));
+// organigrama
+const c = (m) => color.get(window.obPart(m)) || 'var(--color-fg-muted)';
+$('.o-pres').replaceChildren(...ms.filter((m) => m.nivel === 'presidente').map((m) => card(m, c(m), ult.get(m.persona_id))));
+$('.o-vp').replaceChildren(...ms.filter((m) => m.nivel === 'vicepresidente').map((m) => card(m, c(m), ult.get(m.persona_id))));
+$('.o-min').replaceChildren(...ms.filter((m) => m.nivel === 'ministro').map((m) => card(m, c(m), ult.get(m.persona_id))));
+// ficha
+const p = ms.find((m) => m.persona_id === persona);
+const pc = c(p);
+const fav = $('.f-av'); fav.textContent = initials(p.nombre); fav.style.background = pc;
+$('.f-nm').textContent = p.nombre;
+$('.f-cargo').textContent = p.cargo + ' · ' + p.ministerio;
+const bd = el('span', 'badge', p.partido === 'Indep.' ? p.cuota : p.partido); bd.style.background = pc;
+const cuota = p.partido === 'Indep.' ? el('span', 'muted', '  sin afiliación, a propuesta del ' + p.cuota) : p.cuota !== p.partido ? el('span', 'muted', '  cuota ' + p.cuota) : '';
+$('.f-badge').replaceChildren(bd, cuota);
+{ const K = dash.data('casos'); const fc = el('div', 'f-caso'); const nn = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+if (K.status === 'ok') K.data.filter((r) => String(r.persona_observatorio || '').split(',').includes(p.persona_id)).forEach((r) => { const s = el('span', 'est ' + (window.obEst(r.estado)), 'Caso ' + r.caso + ': ' + r.estado.toLowerCase()); fc.append(s); });
+$('.f-badge').append(fc); }
+$('.f-ret').setAttribute('data-where', W(gob, persona));
+$('.f-ret').textContent = eur(Number(p.retribucion_anual));
+$('.f-retn').textContent = 'Importe oficial del cargo, ' + (gobs.find((g) => g.gobierno === gob).ret_anio);
+const u = ult.get(persona);
+const fp = $('.f-pat');
+fp.setAttribute('data-where', 'persona_id=' + encodeURIComponent(persona));
+$('.f-patl').textContent = u && u.medida === 'inmuebles' ? 'Solo inmuebles (sin desglose completo)' : 'Bienes en su última declaración';
+if (u && u.activos != null) { fp.setAttribute('data-field', 'activos'); fp.textContent = eur(u.activos); $('.f-patn').textContent = (u.tipo === 'otra fuente' ? 'Dato de prensa, ' : 'Declaración de ' + u.tipo + ', ') + u.anio; }
+else if (u && u.neto != null) { fp.setAttribute('data-field', 'neto'); fp.textContent = eur(u.neto) + ' neto'; $('.f-patn').textContent = 'Declaración de ' + u.tipo + ', ' + u.anio; }
+else { fp.removeAttribute('data-field'); fp.removeAttribute('data-where'); fp.textContent = 'No publicados'; $('.f-patn').textContent = window.obSinDecl(gob); }
+const decls = D.data.filter((r) => r.persona_id === persona).sort((a, b) => Number(a.anio) - Number(b.anio));
+const last = u && decls.find((r) => Number(r.anio) === u.anio && r.tipo === u.tipo);
+const stack = $('.f-stack'), sleg = $('.f-sleg');
+stack.replaceChildren(); sleg.replaceChildren();
+if (last && last.activos != null) {
+const parts = [['Inmuebles', last.inmuebles], ['Depósitos', last.depositos], ['Seguros y pensiones', last.seguros]].filter((x) => x[1] != null).map((x) => [x[0], Number(x[1])]);
+const resto = Number(last.activos) - d3.sum(parts, (x) => x[1]);
+if (resto > 0.5) parts.push(['Otros / sin desglose', resto]);
+parts.forEach(([n, v], i) => {
+const col = i === parts.length - 1 && n.startsWith('Otros') ? 'var(--cds-chart-muted)' : dash.colors[i];
+const seg = el('div'); seg.style.width = (v / Number(last.activos) * 100) + '%'; seg.style.background = col; stack.append(seg);
+const li = el('span'); const sw = el('span', 'sw'); sw.style.background = col; li.append(sw, n + ' ' + pct(v / Number(last.activos)));
+sleg.append(li);
+});
+} else sleg.append(el('span', 'muted', 'Sin desglose disponible.'));
+drawChart($('.f-chart'), S.status === 'ok' ? S.data.filter((r) => r.persona_id === persona).sort((a, b) => a.anio - b.anio) : []);
+const tb = $('.f-tab tbody');
+tb.replaceChildren(...decls.map((r) => {
+const tr = el('tr');
+tr.setAttribute('data-key', r.decl_id);
+tr.append(el('td', null, String(r.anio)), el('td', null, r.tipo), el('td', 'n', r.activos == null ? '—' : eur(r.activos)), el('td', 'n', r.pasivo == null ? '—' : eur(r.pasivo)), el('td', null, r.nota || ''));
+return tr;
+}));
+const src = $('.f-src'); src.replaceChildren();
+decls.forEach((r, i) => { if (!r.fuente) return; const a = el('a', null, 'Fuente ' + r.anio); a.href = r.fuente; a.target = '_blank'; a.rel = 'noopener'; if (i) src.append(' · '); src.append(a); });
+if (!decls.length) src.textContent = 'Aún no hay declaraciones cargadas para esta persona.';
+// ficha · Congreso
+const CG = dash.data('congreso');
+const fc = $('.f-cong');
+const crow = CG.status === 'ok' ? CG.data.find((r) => r.persona_id === persona) : null;
+fc.hidden = !crow;
+if (crow) {
+const cw = 'dip_id=' + encodeURIComponent(crow.dip_id);
+fc.querySelectorAll('[data-source="congreso"]').forEach((e) => e.setAttribute('data-where', cw));
+$('.f-cfecha').textContent = crow.fecha_declaracion;
+$('.f-caf').textContent = eur(crow.activos_financieros);
+$('.f-cdeu').textContent = eur(crow.deuda_pendiente);
+$('.f-cren').textContent = eur(crow.rentas_anuales);
+$('.f-cpro').textContent = crow.propiedades;
+const a = el('a', null, 'Ver declaración en el Congreso'); a.href = crow.declaracion_url; a.target = '_blank'; a.rel = 'noopener';
+$('.f-clink').replaceChildren(a);
+}
+// reparto por partido
+if (B.status === 'ok') {
+$('.b-bars').replaceChildren(...gobs.map((g) => {
+const rows = B.data.filter((r) => r.gobierno === g.gobierno).sort((a, b) => b.n - a.n);
+const tot = d3.sum(rows, (r) => r.n);
+const row = el('div', 'brow'); row.append(el('span', null, g.nombre));
+const bar = el('div', 'bar');
+rows.forEach((r) => { const s = mark(el('div', null, r.n), 'por_partido', 'n', 'clave=' + encodeURIComponent(r.clave)); s.style.width = (r.n / tot * 100) + '%'; s.style.background = color.get(r.partido) || 'var(--cds-chart-muted)'; s.title = r.partido + ': ' + r.n; bar.append(s); });
+row.append(bar); return row;
+}));
+}
+// cambios
+const cb = $('.c-body');
+const prev = gobs[gobs.findIndex((g) => g.gobierno === gob) - 1];
+$('.c-sub').textContent = prev ? k.nombre + ' frente a ' + prev.nombre : '';
+if (!prev) cb.replaceChildren(el('div', 'muted', 'No hay un gobierno anterior cargado para comparar.'));
+else if (C.status === 'ok') {
+const rows = C.data.filter((r) => r.gobierno === gob);
+const block = (estado, cls, label) => {
+const rs = rows.filter((r) => r.estado === estado);
+const d = el('div'); d.style.marginBottom = '10px';
+d.append(el('div', 'muted', label + ' (' + rs.length + ')'));
+const ch = el('div', 'chips');
+rs.forEach((r) => ch.append(mark(el('span', 'chip ' + cls, r.nombre), 'cambios', 'nombre', 'clave=' + encodeURIComponent(r.clave))));
+d.append(ch); return d;
+};
+cb.replaceChildren(block('continúa', '', 'Continúan'), block('entra', 'in', 'Entran'), block('sale', 'out', 'Salen'));
+}
+});
+})();
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eur = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', minimumFractionDigits: Number.isInteger(Number(v)) ? 0 : 2, maximumFractionDigits: 2}).format(v);
+const eurC = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const mill = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {maximumFractionDigits: 0}).format(v) + ' M€';
+const num = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES').format(v);
+const pct = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'percent', maximumFractionDigits: 1}).format(v);
+const mark = (e, src, field, where) => { e.setAttribute('data-source', src); e.setAttribute('data-field', field); if (where) e.setAttribute('data-where', where); return e; };
+const DEST = ['Empresas privadas', 'Público', 'Fundaciones y asociaciones', 'Personas físicas', 'Sin identificar'];
+const dcol = (d) => d === 'Sin identificar' ? 'var(--cds-chart-muted)' : dash.colors[DEST.indexOf(d)];
+// pestañas
+const TABS = ['portada', 'metodo', 'gobierno', 'congreso', 'dinero', 'corrupcion', 'comparativa', 'arbol', 'fuentes'];
+const setTab = (t) => { dash.setParams({tab: t}); dash.setLink(t); };
+root.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => setTab(b.dataset.t)));
+const h = location.hash.slice(1);
+if (TABS.includes(h)) dash.setParams({tab: h});
+let sort = {k: 'activos_financieros', dir: -1};
+root.querySelectorAll('.ct th').forEach((th) => th.addEventListener('click', () => {
+const k = th.dataset.k; sort = {k, dir: sort.k === k ? -sort.dir : (['nombre', 'grupo', 'circunscripcion'].includes(k) ? 1 : -1)}; draw();
+}));
+$('.cq').addEventListener('input', () => draw());
+root.querySelectorAll('.cg-sel button').forEach((b) => b.addEventListener('click', () => dash.setParams({cg: b.dataset.m})));
+function hbars(box, rows, {label, value, fmt, src, field, where, color, max}) {
+const mx = max || d3.max(rows, value) || 1;
+box.replaceChildren(...rows.map((r) => {
+const row = el('div', 'hrow');
+const lab = el('span', 'lab', label(r)); lab.title = label(r);
+const tr = el('div', 'track');
+const f = el('div'); f.style.width = Math.max(0.5, value(r) / mx * 100) + '%'; f.style.background = color ? color(r) : dash.colors[0]; tr.append(f);
+const v = mark(el('span', 'val', fmt(value(r))), src, field, where(r));
+row.append(lab, tr, v); return row;
+}));
+}
+function annual(box, rows) {
+box.querySelectorAll('svg').forEach((e) => e.remove());
+const tip = box.querySelector('.tip');
+if (!rows.length || !box.clientWidth) return;
+const years = [...new Set(rows.map((r) => Number(r.anio)))].sort();
+const data = years.map((y) => { const o = {anio: y}; DEST.forEach((d) => { o[d] = d3.sum(rows.filter((r) => Number(r.anio) === y && r.destino === d), (r) => Number(r.importe)); }); return o; });
+const st = d3.stack().keys(DEST)(data);
+const w = box.clientWidth, h = 240, m = {t: 10, r: 8, b: 24, l: 0};
+const y = d3.scaleLinear([0, d3.max(data, (d) => d3.sum(DEST, (k) => d[k])) * 1.08], [h - m.b, m.t]).nice(4);
+const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${w} ${h}`);
+const ticks = y.ticks(4);
+const lab = svg.append('g').selectAll('text').data(ticks).join('text').text((t) => eurC(t)).attr('font-size', 11).attr('fill', 'var(--color-fg-muted)');
+let lw = 0; lab.each(function () { lw = Math.max(lw, this.getComputedTextLength()); }); m.l = lw + 8;
+lab.attr('x', 0).attr('y', (t) => y(t) + 4);
+svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', (t) => y(t)).attr('y2', (t) => y(t)).attr('stroke', 'var(--cds-chart-grid)');
+const x = d3.scaleBand(years, [m.l, w - m.r]).padding(0.25);
+svg.append('g').selectAll('text').data(years).join('text').text((d) => d).attr('x', (d) => x(d) + x.bandwidth() / 2).attr('y', h - 6).attr('text-anchor', 'middle').attr('font-size', 11).attr('fill', 'var(--color-fg-muted)');
+svg.append('g').selectAll('g').data(st).join('g').attr('fill', (s) => dcol(s.key)).selectAll('rect').data((s) => s.map((d) => Object.assign(d, {key: s.key}))).join('rect')
+.attr('x', (d) => x(d.data.anio)).attr('width', x.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => Math.max(0, y(d[0]) - y(d[1])))
+.on('mouseenter', function (ev, d) {
+const tot = d3.sum(DEST, (k) => d.data[k]);
+tip.replaceChildren(el('div', 'muted', String(d.data.anio)), ...DEST.filter((k) => d.data[k] > 0).map((k) => { const l = el('div'); const sw = el('span', 'sw'); sw.style.background = dcol(k); l.append(sw, k + ': ' + eurC(d.data[k]) + ' (' + pct(d.data[k] / tot) + ')'); return l; }));
+tip.style.display = 'block';
+const bx = box.getBoundingClientRect(), r = this.getBoundingClientRect();
+tip.style.left = Math.min(Math.max(0, r.left - bx.left - 60), bx.width - 230) + 'px'; tip.style.top = '4px';
+}).on('mouseleave', () => { tip.style.display = 'none'; });
+}
+function draw() {
+
+const gob = dash.params().gob || 'sanchez3';
+if (window.obOn('congreso')) {
+const CK = dash.data('congreso_kpi'), CG = dash.data('congreso_grupo'), C = dash.data('congreso');
+if (CK.status === 'ok') {
+const k = CK.data[0];
+root.querySelectorAll('[data-source="congreso_kpi"]').forEach((e) => { e.classList.remove('dash-skeleton'); e.setAttribute('data-where', 'ambito=XV'); });
+$('.ck-n').textContent = k.diputados; $('.ck-r').textContent = eur(k.retribucion_media); $('.ck-a').textContent = eur(k.mediana_activos); $('.ck-d').textContent = pct(k.pct_con_deuda);
+}
+const met = dash.params().cg || 'mediana_activos';
+root.querySelectorAll('.cg-sel button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.m === met)));
+if (CG.status === 'ok') {
+const rows = CG.data.slice().sort((a, b) => b[met] - a[met]);
+hbars($('.cg-bars'), rows, {label: (r) => r.grupo + ' (' + r.n + ')', value: (r) => Number(r[met]), fmt: met === 'media_propiedades' ? (v) => num(v) : eur, src: 'congreso_grupo', field: met, where: (r) => 'grupo=' + encodeURIComponent(r.grupo)});
+}
+if (C.status === 'ok') {
+const q = $('.cq').value.trim().toLowerCase();
+let rows = C.data.filter((r) => !q || (r.nombre + ' ' + r.grupo + ' ' + r.circunscripcion).toLowerCase().includes(q));
+rows = rows.slice().sort((a, b) => { const x = a[sort.k], y = b[sort.k]; if (x == null) return 1; if (y == null) return -1; return (typeof x === 'string' ? x.localeCompare(y) : x - y) * sort.dir; });
+root.querySelectorAll('.ct th').forEach((th) => th.setAttribute('aria-sort', th.dataset.k === sort.k ? (sort.dir > 0 ? 'ascending' : 'descending') : 'none'));
+$('.ct tbody').replaceChildren(...rows.map((r) => {
+const tr = el('tr'); tr.setAttribute('data-key', r.dip_id);
+tr.append(el('td', null, r.nombre), el('td', null, r.grupo), el('td', null, r.circunscripcion), el('td', 'n', eur(r.retribucion_mensual)), el('td', 'n', r.propiedades == null ? '—' : String(r.propiedades)), el('td', 'n', eur(r.activos_financieros)), el('td', 'n', eur(r.rentas_anuales)), el('td', 'n', eur(r.deuda_pendiente)));
+return tr;
+}));
+}
+}
+if (window.obOn('dinero')) {
+const PT = dash.data('pge_total'), PP = dash.data('pge_politicas'), PC = dash.data('pge_capitulos'), CR = dash.data('contratos_resumen'), GA = dash.data('gasto_anual'), MT = dash.data('ministerio_tot'), TA = dash.data('top_adjudicatarios'), G = dash.data('gobiernos');
+if (PT.status === 'ok') { const t = PT.data[0]; $('.dk-p').textContent = mill(t.millones); $('.dk-penp').textContent = pct(t.pct_pensiones) + ' del total'; root.querySelectorAll('[data-source="pge_total"]').forEach((e) => e.setAttribute('data-where', 'ambito=PGE%202023')); }
+if (PP.status === 'ok') {
+const pen = PP.data.find((r) => r.politica === 'Pensiones'); $('.dk-pen').textContent = mill(pen && pen.millones);
+const box = $('.pg-bars'); box.replaceChildren();
+const mx = d3.max(PP.data, (r) => Number(r.millones));
+d3.groups(PP.data, (r) => r.area).map(([a, rs]) => [a, rs, d3.sum(rs, (r) => Number(r.millones))]).sort((a, b) => b[2] - a[2]).forEach(([a, rs, tot], i) => {
+box.append(el('div', 'area-h', a + ' · ' + mill(tot)));
+const sub = el('div', 'hb'); box.append(sub);
+hbars(sub, rs.slice().sort((x, y) => y.millones - x.millones), {label: (r) => r.politica, value: (r) => Number(r.millones), fmt: mill, src: 'pge_politicas', field: 'millones', where: (r) => 'politica=' + encodeURIComponent(r.politica), color: () => dash.colors[i % 8], max: mx});
+});
+}
+if (PC.status === 'ok') hbars($('.pc-bars'), PC.data.slice().sort((a, b) => a.orden - b.orden), {label: (r) => r.capitulo, value: (r) => Number(r.millones), fmt: mill, src: 'pge_capitulos', field: 'millones', where: (r) => 'capitulo=' + encodeURIComponent(r.capitulo), color: (r) => r.destino === 'Compras a proveedores' ? dash.colors[0] : 'var(--cds-chart-muted)'});
+const niv = dash.params().nivel || 'Estado';
+if (CR.status === 'ok') {
+const r = CR.data.find((x) => x.nivel === 'Estado');
+root.querySelectorAll('[data-source="contratos_resumen"]').forEach((e) => e.setAttribute('data-where', 'nivel=Estado'));
+if (r) { $('.dk-c').textContent = eurC(r.total); $('.dk-pr').textContent = pct(r.pct_privado); $('.dk-cn').textContent = num(r.contratos) + ' adjudicaciones, 2020–2026'; }
+}
+if (GA.status === 'ok') {
+const nivs = ['Estado', 'Comunidades autónomas', 'Entidades locales', 'Universidades', 'Otros / sin clasificar'];
+$('.ca-sel').replaceChildren(...nivs.map((n) => { const b = el('button', null, n); b.type = 'button'; b.setAttribute('aria-pressed', String(n === niv)); b.addEventListener('click', () => dash.setParams({nivel: n})); return b; }));
+$('.ca-leg').replaceChildren(...DEST.map((d) => { const l = el('span'); const sw = el('span', 'sw'); sw.style.background = dcol(d); l.append(sw, d); return l; }));
+annual($('.ca-chart'), GA.data.filter((r) => r.nivel === niv));
+}
+if (G.status === 'ok') {
+const gs = G.data.slice().sort((a, b) => a.orden - b.orden);
+$('.cm-gob').replaceChildren(...gs.map((g) => { const b = el('button', null, g.nombre); b.type = 'button'; b.setAttribute('aria-pressed', String(g.gobierno === gob)); b.addEventListener('click', () => dash.setParams({gob: g.gobierno})); return b; }));
+const gn = (gs.find((g) => g.gobierno === gob) || {}).nombre;
+$('.cm-sub').textContent = 'Gobierno ' + gn + ', según la fecha de adjudicación.';
+}
+if (MT.status === 'ok') {
+const rows = MT.data.filter((r) => r.gobierno === gob).sort((a, b) => b.total - a.total).slice(0, 15);
+const mx = d3.max(rows, (r) => r.total) || 1;
+$('.cm-bars').replaceChildren(...rows.map((r) => {
+const row = el('div', 'hrow');
+const lab = el('span', 'lab', r.ministerio.replace(/^Ministerio (de la |del |de |para la |para el )?/, '')); lab.title = r.ministerio;
+const tr = el('div', 'track'); tr.style.background = 'transparent';
+const a = el('div'); a.style.width = (r.privado / mx * 100) + '%'; a.style.background = dcol('Empresas privadas'); a.title = 'Empresas privadas: ' + eurC(r.privado);
+const b2 = el('div'); b2.style.width = (r.resto / mx * 100) + '%'; b2.style.background = 'var(--cds-chart-muted)'; b2.title = 'Resto: ' + eurC(r.resto);
+tr.append(a, b2);
+row.append(lab, tr, mark(el('span', 'val', eurC(r.total)), 'ministerio_tot', 'total', 'clave=' + encodeURIComponent(r.clave)));
+return row;
+}));
+}
+if (TA.status === 'ok') {
+$('.tt tbody').replaceChildren(...TA.data.filter((r) => r.gobierno === gob).sort((a, b) => a.posicion - b.posicion).map((r) => {
+const tr = el('tr'); tr.setAttribute('data-key', r.clave);
+tr.append(el('td', null, String(r.posicion)), el('td', null, r.adjudicatario), el('td', null, r.destino), el('td', 'n', eurC(r.importe)), el('td', 'n', num(r.contratos)));
+return tr;
+}));
+}
+}
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+window.obEst = (e) => e === 'Condena firme' ? 'firme' : e === 'Condena no firme' ? 'nofirme' : /^(Absoluci|Archivado|Condena anulada)/.test(e || '') ? 'limpio' : 'abierto';
+window.obGrupo = (e) => ({firme: 'Condena firme', nofirme: 'Condena no firme', limpio: 'Absolución o archivo', abierto: 'Abierto'})[window.obEst(e)];
+dash.calc('cgpj_kpi', {
+inputs: ['cgpj_anual'], title: 'Último año del CGPJ frente al anterior',
+description: 'Procedimientos concluidos y personas llevadas a juicio en el último año publicado, con la diferencia respecto al año anterior.',
+fn: (cgpj_anual) => { const s = [...cgpj_anual].sort((a, b) => a.anio - b.anio); const u = s[s.length - 1], a = s[s.length - 2]; if (!u || !a) return [];
+return [{anio: u.anio, anio_anterior: a.anio, procedimientos: u.procedimientos, procedimientos_delta: u.procedimientos - a.procedimientos, personas: u.personas, personas_delta: u.personas - a.personas}]; }
+});
+dash.calc('casos_kpi', {
+inputs: ['casos'], title: 'Recuento de casos cargados',
+description: 'Número de casos de la lista, cuántos tienen condena firme y cuántos acabaron en absolución, archivo o condena anulada.',
+fn: (casos) => [{casos: casos.length, firmes: casos.filter((r) => r.estado === 'Condena firme').length, limpios: casos.filter((r) => /^(Absoluci|Archivado|Condena anulada)/.test(r.estado || '')).length}]
+});
+dash.calc('casos_partido', {
+inputs: ['casos'], title: 'Casos por partido y situación',
+description: 'Recuento de casos de la lista por partido, agrupando el estado en cuatro situaciones: condena firme, condena no firme, abierto y absolución o archivo.',
+fn: (casos) => { const m = new Map(); casos.forEach((r) => { const g = window.obGrupo(r.estado), k = r.partido + '|' + g; m.set(k, (m.get(k) || 0) + 1); });
+return [...m].map(([k, n]) => ({clave: k, partido: k.split('|')[0], situacion: k.split('|')[1], casos: n})); }
+});
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const num = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES').format(v);
+const eurC = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const pct = (v) => v == null ? '—' : new Intl.NumberFormat('es-ES', {style: 'percent', maximumFractionDigits: 0}).format(v);
+const SIT = ['Condena firme', 'Condena no firme', 'Abierto', 'Absolución o archivo'];
+const scol = {'Condena firme': 'var(--color-bad)', 'Condena no firme': 'var(--color-warn)', 'Abierto': 'var(--cds-chart-muted)', 'Absolución o archivo': 'var(--color-ok)'};
+let fq = '', fcc = '', fpa = '', fes = '', sgob = 'sanchez3';
+const sg = (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + num(Math.abs(v));
+const fecha = (s) => { const d = new Date(s + 'T00:00:00Z'); return isNaN(d) ? s : d3.utcFormat('%d/%m/%Y')(d); };
+const link = (u) => { if (/^https?:\/\//.test(u || '')) { const a = el('a', null, new URL(u).hostname.replace(/^www\./, '')); a.href = u; a.target = '_blank'; a.rel = 'noopener'; return a; } return document.createTextNode(u || '—'); };
+let nivel = '';
+$('.xq').addEventListener('input', (e) => { fq = e.target.value; draw(); });
+[['.xf-cc', (v) => fcc = v], ['.xf-pa', (v) => fpa = v], ['.xf-es', (v) => fes = v]].forEach(([s, f]) => $(s).addEventListener('change', (e) => { f(e.target.value); draw(); }));
+root.querySelectorAll('.xs-gob button').forEach((b) => b.addEventListener('click', () => { sgob = b.dataset.g; draw(); }));
+const fill = (sel, first, vals, cur) => { const s = $(sel); if (s.options.length !== vals.length + 1) s.replaceChildren(new Option(first, ''), ...vals.map((v) => new Option(v))); s.value = cur; };
+const nn = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+root.querySelectorAll('.xc-niv button').forEach((b) => b.addEventListener('click', () => { nivel = b.dataset.n; draw(); }));
+function draw() {
+if (!window.obOn('corrupcion')) return;
+const G = dash.data('cgpj_anual'), GK = dash.data('cgpj_kpi'), K = dash.data('casos'), KK = dash.data('casos_kpi');
+const done = (sel, st) => { if (st !== 'loading') root.querySelectorAll(sel).forEach((e) => e.classList.remove('dash-skeleton')); };
+done('.xk-p,.xk-n', GK.status); done('.xk-c,.xk-f,.xk-l', KK.status);
+if (GK.status === 'ok' && GK.data[0]) { const k = GK.data[0];
+$('.xk-p').textContent = num(k.procedimientos); $('.xk-pd').textContent = k.anio + ' · ' + sg(k.procedimientos_delta) + ' frente a ' + k.anio_anterior;
+$('.xk-n').textContent = num(k.personas); $('.xk-nd').textContent = k.anio + ' · ' + sg(k.personas_delta) + ' frente a ' + k.anio_anterior;
+} else { $('.xk-p').textContent = '—'; $('.xk-n').textContent = '—'; }
+if (KK.status === 'ok' && KK.data[0]) { $('.xk-c').textContent = num(KK.data[0].casos); $('.xk-f').textContent = num(KK.data[0].firmes); $('.xk-l').textContent = num(KK.data[0].limpios); }
+const box = $('.xg-bars'), tb = $('.xs tbody');
+if (G.status === 'error') { box.replaceChildren(el('div', 'muted', 'No se han podido cargar las cifras del CGPJ.')); tb.replaceChildren(); }
+else if (G.status === 'ok') {
+const rows = [...G.data].sort((a, b) => a.anio - b.anio), mx = d3.max(rows, (r) => +r.personas) || 1;
+box.replaceChildren(...rows.map((r) => { const row = el('div', 'hrow'); row.style.gridTemplateColumns = '3rem 1fr auto';
+const tr = el('div', 'track'), b = el('div'); b.style.width = (100 * r.personas / mx) + '%'; b.style.background = dash.colors[0]; tr.append(b);
+const v = el('span', 'val'); const pe = el('b', null, num(r.personas)); pe.style.fontWeight = 'inherit'; pe.setAttribute('data-source', 'cgpj_anual'); pe.setAttribute('data-field', 'personas'); pe.setAttribute('data-where', 'anio=' + r.anio);
+const pr = el('span', 'muted', ' · ' + num(r.procedimientos) + ' proc.');
+v.append(pe, pr); row.append(el('span', 'lab', String(r.anio)), tr, v); return row; }));
+tb.replaceChildren(...rows.map((r) => { const t = el('tr'); t.setAttribute('data-key', r.anio); const f = el('td'); f.append(link(r.fuente_url));
+t.append(el('td', null, String(r.anio)), el('td', 'n', num(r.sentencias)), el('td', 'n', num(r.condenatorias)), f); return t; }));
+}
+const kb = $('.kc tbody');
+root.querySelectorAll('.xc-niv button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.n === nivel)));
+if (K.status === 'error') { const t = el('tr'), d = el('td', 'muted', 'No se ha podido cargar la lista de casos.'); d.colSpan = 8; t.append(d); kb.replaceChildren(t); }
+else if (K.status === 'ok') {
+fill('.xf-cc', 'Todas las comunidades', [...new Set(K.data.map((r) => r.ccaa).filter(Boolean))].sort((x, y) => x.localeCompare(y, 'es')), fcc);
+fill('.xf-pa', 'Todos los partidos', [...new Set(K.data.map((r) => r.partido))].sort(), fpa);
+fill('.xf-es', 'Cualquier situación', SIT, fes);
+const q = nn(fq);
+const rows = K.data.filter((r) => (!nivel || r.nivel === nivel) && (!fcc || r.ccaa === fcc) && (!fpa || r.partido === fpa) && (!fes || window.obGrupo(r.estado) === fes) && (!q || nn([r.caso, r.cargo_principal, r.resumen, r.ccaa, r.organo].join(' ')).includes(q))).sort((a, b) => String(b.fecha_estado).localeCompare(String(a.fecha_estado)));
+$('.xc-n').textContent = num(rows.length) + ' de ' + num(K.data.length) + ' casos';
+kb.replaceChildren(...rows.map((r) => { const t = el('tr'); t.setAttribute('data-key', r.caso_id);
+const pt = el('td'), gen = ['Ninguno', 'Varios', 'Sin acreditar'].includes(r.partido), bd = el('span', 'badge', gen && r.partido_gobierno ? 'Gob. ' + r.partido_gobierno : r.partido === 'Ninguno' ? 'Sin partido' : r.partido); if (gen && !r.partido_gobierno) { bd.style.cssText = 'background:transparent;color:var(--color-fg-muted);border:1px dashed var(--color-border-line)'; } else bd.style.background = gen ? ({PP: '#1D6FB8', PSOE: '#D9262E', PRC: '#6F8F2F'})[r.partido_gobierno] || 'var(--cds-chart-muted)' : (/^#[0-9a-f]{6}$/i.test(r.color || '') ? r.color : 'var(--cds-chart-muted)'); if (gen) bd.title = (r.partido === 'Varios' ? 'Implicados de varios partidos' : r.partido === 'Ninguno' ? 'Implicados sin cargo de partido' : 'Partido no acreditado') + (r.partido_gobierno ? '; gobernaba la administración el ' + r.partido_gobierno : ''); pt.append(bd);
+const es = el('td'); es.append(el('span', 'est ' + window.obEst(r.estado), r.estado));
+const f = el('td'); f.append(link(r.fuente_url));
+t.append(el('td', null, r.caso), pt, el('td', null, r.nivel + (r.ccaa ? ' · ' + r.ccaa : '')), el('td', null, r.cargo_principal || ''), es, el('td', null, fecha(r.fecha_estado)), el('td', null, r.organo), el('td', 'res', r.resumen), f); return t; }));
+}
+const CP = dash.data('casos_partido'), pb = $('.xp-bars');
+if (CP.status === 'ok') {
+$('.xp-leg').replaceChildren(...SIT.map((s) => { const x = el('span'); const sw = el('span', 'sw'); sw.style.background = scol[s]; x.append(sw, document.createTextNode(s)); return x; }));
+const by = d3.rollup(CP.data, (v) => v, (r) => r.partido), tot = [...by].map(([p, v]) => [p, d3.sum(v, (r) => r.casos), v]).sort((a, b) => b[1] - a[1]), mx = d3.max(tot, (x) => x[1]) || 1;
+pb.replaceChildren(...tot.map(([p, n, v]) => { const row = el('div', 'hrow'); row.style.gridTemplateColumns = '4.5rem 1fr auto';
+const tr = el('div', 'stk'); tr.style.width = (100 * n / mx) + '%';
+SIT.forEach((s) => { const c = v.find((r) => r.situacion === s); if (c) { const d = el('div'); d.style.width = (100 * c.casos / n) + '%'; d.style.background = scol[s]; d.title = s + ': ' + c.casos; tr.append(d); } });
+const wrap = el('div'); wrap.append(tr);
+row.append(el('span', 'lab', p), wrap, el('span', 'val', SIT.map((s) => (v.find((r) => r.situacion === s) || {casos: 0}).casos).join(' · '))); return row; }));
+} else if (CP.status !== 'loading') pb.replaceChildren();
+if ($('#senales').hidden) return;
+const CC = dash.data('contratos_concentracion'), CPr = dash.data('contratos_procedimientos'), CF = dash.data('contratos_fraccionamiento');
+const vacio = (box, txt) => box.replaceChildren(el('div', 'muted', txt));
+root.querySelectorAll('.xs-gob button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.g === sgob)));
+const cb = $('.xs-conc');
+if (CC.status === 'ok') { const rows = CC.data.filter((r) => r.gobierno === sgob && +r.importe_privado > 0).sort((a, b) => b.importe_privado - a.importe_privado).slice(0, 18);
+if (!rows.length) vacio(cb, 'Sin datos fiables para este indicador.');
+else cb.replaceChildren(...rows.map((r) => { const row = el('div', 'hrow'); const tr = el('div', 'track'), d = el('div'); d.style.width = (100 * r.cuota_top5) + '%'; d.style.background = dash.colors[0]; tr.append(d); tr.title = 'Mayor adjudicataria: ' + (r.nombre_top1 || '—');
+const v = el('span', 'val'); const b = el('b', null, pct(+r.cuota_top5)); b.style.fontWeight = 'inherit'; b.setAttribute('data-source', 'contratos_concentracion'); b.setAttribute('data-field', 'cuota_top5'); b.setAttribute('data-where', 'clave=' + encodeURIComponent(r.clave)); v.append(b, el('span', 'muted', ' de ' + eurC(+r.importe_privado)));
+const lab = el('span', 'lab', r.ministerio); lab.title = r.ministerio; row.append(lab, tr, v); return row; })); }
+else if (CC.status === 'error') vacio(cb, 'No se ha podido cargar la concentración.');
+const ptb = $('.xpr tbody');
+if (CPr.status === 'ok') ptb.replaceChildren(...[...CPr.data].sort((a, b) => b.anio - a.anio || b.importe_privado - a.importe_privado).map((r) => { const t = el('tr'); t.setAttribute('data-key', r.clave); t.append(el('td', null, String(r.anio)), el('td', null, r.procedimiento), el('td', 'n', num(+r.contratos_privados)), el('td', 'n', eurC(+r.importe_privado))); return t; }));
+const ftb = $('.xfr tbody');
+if (CF.status === 'ok') ftb.replaceChildren(...[...CF.data].sort((a, b) => b.suma - a.suma).map((r) => { const t = el('tr'); t.setAttribute('data-key', r.clave); t.append(el('td', null, r.organo), el('td', null, r.adjudicatario), el('td', null, String(r.anio)), el('td', null, r.tipo), el('td', 'n', num(+r.n_contratos)), el('td', 'n', eurC(+r.suma)), el('td', 'n', eurC(+r.mayor_contrato))); return t; }));
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+window.obNorm = (p) => ({'PSC': 'PSOE', 'PSOE/PSC': 'PSOE', 'Más Madrid': 'Sumar', 'UP': 'Podemos', 'CiU': 'CDC'})[p] || p;
+window.obPartMin = (m) => window.obNorm(m.partido === 'Indep.' ? m.cuota : m.partido);
+window.obGobPartido = (miembros) => { const r = {}; miembros.forEach((m) => { if (m.nivel === 'presidente') r[m.gobierno] = window.obNorm(m.partido); }); return r; };
+dash.calc('cmp_poder', {
+inputs: ['gobiernos', 'miembros'], title: 'Poder por partido',
+description: 'Años con la presidencia del Gobierno desde 1996 y número de personas distintas que fueron ministras en la composición inicial de cada gobierno, por partido.',
+fn: (gobiernos, miembros) => { const presupuesto = [], ipc = [];
+const gp = window.obGobPartido(miembros), hoy = new Date(), out = {};
+const add = (p, k, v) => { out[p] = out[p] || {partido: p, anios: 0, ministros: new Set(), presupuesto: 0, anios_presupuesto: 0}; out[p][k] = (k === 'ministros') ? out[p][k].add(v) : out[p][k] + v; };
+gobiernos.forEach((g) => { const p = gp[g.gobierno]; if (!p) return; const a = new Date(g.inicio), b = g.fin ? new Date(g.fin) : hoy; add(p, 'anios', (b - a) / 31557600000); });
+miembros.forEach((m) => add(window.obPartMin(m), 'ministros', m.persona_id));
+const ip = new Map((ipc || []).map((r) => [Number(r.anio), Number(r.ipc_indice_2025_100)]));
+(presupuesto || []).forEach((r) => {
+const y = Number(r.anio), mid = new Date(Date.UTC(y, 6, 1));
+const g = gobiernos.find((g) => new Date(g.inicio) <= mid && (!g.fin || new Date(g.fin) > mid)); if (!g || !gp[g.gobierno]) return;
+const f = ip.get(y) ? 100 / ip.get(y) : 1; add(gp[g.gobierno], 'presupuesto', Number(r.millones) * f); add(gp[g.gobierno], 'anios_presupuesto', 1);
+});
+return Object.values(out).map((r) => ({partido: r.partido, anios: Math.round(r.anios * 10) / 10, ministros: r.ministros.size}));
+}
+});
+dash.calc('cmp_presupuesto', {
+inputs: ['gobiernos', 'miembros', 'presupuesto'], title: 'Presupuesto gestionado por partido',
+description: 'Suma de los presupuestos consolidados del Estado (créditos iniciales, capítulos 1 a 8, euros corrientes) de los años en que cada partido tuvo la presidencia; cada año se asigna a quien gobernaba el 1 de julio. Los años prorrogados repiten el presupuesto anterior.',
+fn: (gobiernos, miembros, presupuesto) => { const ipc = []; const gp = window.obGobPartido(miembros), ip = new Map(ipc.map((r) => [Number(r.anio), Number(r.ipc_indice_2025_100)])), m = {};
+presupuesto.filter((r) => r.millones != null && r.millones !== '').forEach((r) => { const y = Number(r.anio), mid = Date.UTC(y, 6, 1); const g = gobiernos.find((g) => Date.parse(g.inicio) <= mid && (!g.fin || Date.parse(g.fin) > mid)); const p = g && gp[g.gobierno]; if (!p) return;
+m[p] = m[p] || {partido: p, presupuesto_m: 0, anios_presupuesto: 0}; m[p].presupuesto_m += Number(r.millones) * (ip.get(y) ? 100 / ip.get(y) : 1); m[p].anios_presupuesto += 1; });
+return Object.values(m).map((r) => ({...r, presupuesto_m: Math.round(r.presupuesto_m)})); }
+});
+dash.calc('cmp_gasto', {
+inputs: ['presu_politicas', 'gobiernos', 'miembros'], title: 'Gasto medio anual por política y gobierno',
+description: 'Para cada Gobierno de España, media anual de los créditos iniciales de cada política de gasto en los años que le corresponden (cada año se asigna a quien gobernaba el 1 de julio), en millones de euros corrientes.',
+fn: (presu_politicas, gobiernos, miembros) => { const gp = window.obGobPartido(miembros), acc = new Map();
+presu_politicas.forEach((r) => { const y = Number(r.anio), d = Date.UTC(y, 6, 1); const g = gobiernos.find((g) => Date.parse(g.inicio) <= d && (!g.fin || Date.parse(g.fin) > d)); if (!g || r.millones == null) return;
+const k = g.gobierno + '|' + r.politica; const a = acc.get(k) || {clave: k, gobierno: g.gobierno, nombre_gobierno: g.nombre, partido: gp[g.gobierno] || '', politica: r.politica, suma: 0, anios: new Set()}; a.suma += Number(r.millones); a.anios.add(y); acc.set(k, a); });
+return [...acc.values()].map((a) => ({clave: a.clave, gobierno: a.gobierno, nombre_gobierno: a.nombre_gobierno, partido: a.partido, politica: a.politica, millones_media: Math.round(a.suma / a.anios.size), anios: a.anios.size})); }
+});
+dash.calc('cmp_ccaa', {
+inputs: ['ccaa_gobiernos'], title: 'Años-comunidad por partido',
+description: 'Suma, para las 17 comunidades y Ceuta y Melilla, de los años de presidencia autonómica de cada partido desde el 1 de enero de 1996.',
+fn: (ccaa_gobiernos) => { const t0 = Date.UTC(1996, 0, 1), hoy = Date.now(), m = {};
+ccaa_gobiernos.forEach((r) => { const a = Math.max(t0, Date.parse(r.inicio)), b = r.fin ? Date.parse(r.fin) : hoy; if (!(b > a)) return; const p = window.obNorm(r.partido); m[p] = (m[p] || 0) + (b - a) / 31557600000; });
+return Object.entries(m).map(([partido, a]) => ({partido, anios_comunidad: Math.round(a * 10) / 10})); }
+});
+dash.calc('cmp_ranking', {
+inputs: ['patrimonio', 'miembros'], title: 'Variación del patrimonio neto por ministro',
+description: 'Neto de la primera y la última declaración completa publicada en el BOE de cada ministro, separadas al menos un año.',
+fn: (patrimonio, miembros) => { const per = new Map(); miembros.forEach((m) => per.set(m.persona_id, {nombre: m.nombre, partido: window.obPartMin(m)}));
+const by = d3.group(patrimonio.filter((r) => r.neto != null && r.medida === 'total' && /boe\.es/.test(r.fuente || '')), (r) => r.persona_id);
+const out = []; by.forEach((ds, pid) => { ds.sort((a, b) => a.anio - b.anio || (a.tipo === 'nombramiento' ? -1 : 1)); const a = ds[0], b = ds[ds.length - 1]; if (!per.has(pid) || b.anio - a.anio < 1) return;
+out.push({persona_id: pid, nombre: per.get(pid).nombre, partido: per.get(pid).partido, anio_ini: a.anio, anio_fin: b.anio, neto_ini: Number(a.neto), neto_fin: Number(b.neto), variacion: Number(b.neto) - Number(a.neto), variacion_anual: (Number(b.neto) - Number(a.neto)) / (b.anio - a.anio)}); });
+return out; }
+});
+dash.calc('cmp_patrimonio', {
+inputs: ['patrimonio', 'miembros', 'cmp_ranking'], title: 'Patrimonio declarado por partido',
+description: 'Por partido: número de ministros, mediana del neto en su primera declaración y medianas de la variación total y anual entre la primera y la última.',
+fn: (patrimonio, miembros, cmp_ranking) => { const per = new Map(miembros.map((m) => [m.persona_id, window.obPartMin(m)]));
+const first = d3.rollup(patrimonio.filter((r) => r.neto != null && r.medida === 'total' && /boe\.es/.test(r.fuente || '')), (v) => Number(v.sort((a, b) => a.anio - b.anio)[0].neto), (r) => r.persona_id);
+const lv = d3.group([...first].filter(([pid]) => per.has(pid)), ([pid]) => per.get(pid));
+const vr = d3.group(cmp_ranking, (r) => r.partido);
+return [...lv].map(([partido, v]) => ({partido, ministros_con_declaracion: v.length, mediana_neto_entrada: Math.round(d3.median(v, (x) => x[1])),
+ministros_con_dos: (vr.get(partido) || []).length, mediana_variacion: vr.get(partido) ? Math.round(d3.median(vr.get(partido), (r) => r.variacion)) : null,
+mediana_variacion_anual: vr.get(partido) ? Math.round(d3.median(vr.get(partido), (r) => r.variacion_anual)) : null})); }
+});
+dash.calc('cmp_corr_partido', {
+inputs: ['casos'], title: 'Dinero y prisión por partido',
+description: 'Por partido de los cargos afectados: casos, casos con condena, casos con absolución o archivo, suma del dinero fijado en las sentencias condenatorias, suma de años de prisión y euros por año de prisión.',
+fn: (casos) => { const m = d3.group(casos, (r) => window.obNorm(r.partido));
+return [...m].map(([partido, v]) => { const con = v.filter((r) => /^Condena (firme|no firme)$/.test(r.estado)); const ok = (r) => r.dinero_eur != null && r.dinero_tipo !== 'otro'; const din = d3.sum(con.filter(ok), (r) => Number(r.dinero_eur)), pr = d3.sum(con, (r) => Number(r.anios_prision_total) || 0); const both = con.filter((r) => ok(r) && Number(r.anios_prision_total) > 0); const bd = d3.sum(both, (r) => Number(r.dinero_eur)), bp = d3.sum(both, (r) => Number(r.anios_prision_total));
+return {partido, casos: v.length, condenas: con.length, limpios: v.filter((r) => /^(Absoluci|Archivado|Condena anulada)/.test(r.estado)).length, dinero: Math.round(din), prision: Math.round(pr * 10) / 10, eur_por_anio: bp > 0 ? Math.round(bd / bp) : null, casos_ratio: both.length}; }); }
+});
+dash.calc('cmp_corr_total', {
+inputs: ['casos'], title: 'Dinero y prisión, total',
+description: 'Suma del dinero fijado en sentencias condenatorias y de los años de prisión impuestos, y número de casos condenados con alguna cifra.',
+fn: (casos) => { const con = casos.filter((r) => /^Condena (firme|no firme)$/.test(r.estado)); const ok = (r) => r.dinero_eur != null && r.dinero_tipo !== 'otro'; const din = d3.sum(con.filter(ok), (r) => Number(r.dinero_eur)), pr = d3.sum(con, (r) => Number(r.anios_prision_total) || 0); const both = con.filter((r) => ok(r) && Number(r.anios_prision_total) > 0); const bp = d3.sum(both, (r) => Number(r.anios_prision_total));
+return [{dinero: Math.round(din), prision: Math.round(pr * 10) / 10, eur_por_anio: bp > 0 ? Math.round(d3.sum(both, (r) => Number(r.dinero_eur)) / bp) : null, con_cifras: con.filter((r) => r.dinero_eur != null || r.anios_prision_total != null).length, condenados: con.length}]; }
+});
+dash.calc('cmp_corr_gobierno', {
+inputs: ['casos', 'gobiernos', 'miembros'], title: 'Casos por Gobierno de España',
+description: 'Casos cuyo primer año de hechos cae dentro de cada Gobierno de España, separando los ocurridos en la Administración del Estado y sus empresas del resto, por partido implicado.',
+fn: (casos, gobiernos, miembros) => { const gp = window.obGobPartido(miembros);
+const gs = [...gobiernos].sort((a, b) => a.orden - b.orden); const out = [];
+casos.forEach((r) => { const y = Number(r.anio_hechos_ini); if (!y) return; const d = Date.UTC(y, 6, 1);
+const g = gs.find((g) => Date.parse(g.inicio) <= d && (!g.fin || Date.parse(g.fin) > d)) || (y < 1996 ? null : null); if (!g) return;
+const estado = /^(Estado|Empresa p[uú]blica estatal)/i.test(r.institucion || '') || r.nivel === 'Estatal';
+out.push({clave: g.gobierno + '|' + r.caso_id, gobierno: g.gobierno, nombre_gobierno: g.nombre, partido_gobierno: gp[g.gobierno] || '', caso_id: r.caso_id, caso: r.caso, partido: window.obNorm(r.partido), en_estado: estado, estado: r.estado, dinero_eur: r.dinero_eur == null ? null : Number(r.dinero_eur)}); });
+return out; }
+});
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const nf = (o) => new Intl.NumberFormat('es-ES', o);
+const eurC = (v) => v == null ? '—' : nf({style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const num = (v, d = 0) => v == null ? '—' : nf({maximumFractionDigits: d}).format(v);
+const pct = (v) => v == null ? '—' : nf({style: 'percent', maximumFractionDigits: 1}).format(v);
+const mark = (e, src, field, where) => { e.setAttribute('data-source', src); e.setAttribute('data-field', field); if (where) e.setAttribute('data-where', where); return e; };
+const W = (k, v) => k + '=' + encodeURIComponent(v);
+const PC = {PP: '#1D6FB8', PSOE: '#D9262E', Sumar: '#E2266B', Podemos: '#6E3B8E', IU: '#B2163A', CDC: '#1F3F7A', Junts: '#00A59B', PNV: '#2E8540', ERC: '#E0A100', CC: '#C9A400', UPN: '#3A5BA0', PAR: '#B8860B', PRC: '#6F8F2F', BNG: '#5AA9D6', Foro: '#4F7FBF', 'Geroa Bai': '#C0392B', UDC: '#4A6FA5'};
+const pcol = (p) => { if (PC[p]) return PC[p]; const P = dash.data('partidos'); const r = P.status === 'ok' && P.data.find((x) => x.sigla === p); return r && /^#[0-9a-f]{6}$/i.test(r.color) ? r.color : 'var(--cds-chart-muted)'; };
+const GEN = ['Ninguno', 'Varios', 'Sin acreditar'];
+const badge = (p) => { const b = el('span', 'badge', p); if (GEN.includes(p)) b.classList.add('gen'); else b.style.background = pcol(p); return b; };
+const cbadge = (r) => { const p = window.obNorm(r.partido); if (GEN.includes(p) && r.partido_gobierno) { const b = el('span', 'badge', 'Gob. ' + r.partido_gobierno); b.style.background = pcol(r.partido_gobierno); b.style.opacity = '.75'; b.title = (p === 'Ninguno' ? 'Implicados sin militancia acreditada' : p === 'Varios' ? 'Implicados de varios partidos' : 'Partido no acreditado') + '; gobernaba la administración el ' + r.partido_gobierno; return b; } const b = badge(p); if (p === 'Ninguno') { b.textContent = 'Sin partido'; b.title = 'Implicados sin cargo de partido (funcionarios, directivos, particulares)'; } return b; };
+const sel = {partido: null, gobierno: null, caso: null};
+const pick = (k, v) => { sel[k] = sel[k] === v ? null : v; if (k !== 'caso') sel.caso = null; draw(); const ex = root.querySelector('#cmp-explorar'); if (ex && sel[k]) ex.scrollIntoView({block: 'nearest', behavior: 'smooth'}); };
+const toFicha = (pid) => { if (window.obOpen) return window.obOpen('persona', pid); const M = dash.data('miembros'); if (M.status !== 'ok') return; const G = dash.data('gobiernos'); const ord = new Map((G.data || []).map((g) => [g.gobierno, g.orden])); const g = M.data.filter((m) => m.persona_id === pid).sort((a, b) => (ord.get(b.gobierno) || 0) - (ord.get(a.gobierno) || 0))[0]; if (!g) return; dash.setParams({tab: 'gobierno', gob: g.gobierno, persona: pid}); dash.setLink('gobierno'); window.scrollTo({top: 0}); };
+root.querySelector('.cx-clear').addEventListener('click', () => { sel.partido = sel.gobierno = sel.caso = null; draw(); });
+const msg = (box, t) => box.replaceChildren(el('div', 'muted', t));
+const bars = (box, rows, {key, val, fmt, src, field, max}) => {
+const mx = max || d3.max(rows, (r) => Math.abs(val(r))) || 1;
+box.replaceChildren(...rows.map((r) => { const row = el('div', 'hrow'); row.style.gridTemplateColumns = 'minmax(4.5rem,22%) 1fr auto';
+row.classList.add('cx-click'); row.addEventListener('click', () => pick('partido', key(r))); if (sel.partido && sel.partido !== key(r)) row.classList.add('cx-dim');
+const lab = el('span', 'lab'); lab.append(badge(key(r)));
+const tr = el('div', 'track'), f = el('div'); const v = val(r); f.style.width = Math.max(0.5, Math.abs(v) / mx * 100) + '%'; f.style.background = v < 0 ? 'var(--cds-chart-muted)' : pcol(key(r)); tr.append(f);
+row.append(lab, tr, mark(el('span', 'val', fmt(v)), src, field, W('partido', key(r)))); return row; }));
+};
+let rkOrd = -1, polSel = null, gMode = 'eur';
+root.querySelectorAll('.cx-rk button').forEach((b) => b.addEventListener('click', () => { rkOrd = Number(b.dataset.o); root.querySelectorAll('.cx-rk button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); draw(); }));
+const state = (d, box, what) => { if (d.status === 'ok') return true; if (d.status === 'error') msg(box, 'No se han podido cargar ' + what + '.'); else if (d.status === 'missing') msg(box, 'Datos de ' + what + ' aún no cargados.'); return false; };
+function draw() {
+if (!window.obOn('comparativa')) return;
+const G = dash.data('gobiernos'), M = dash.data('miembros');
+const tl = $('.cx-tl');
+if (G.status === 'ok' && M.status === 'ok') {
+const gp = window.obGobPartido(M.data), gs = [...G.data].sort((a, b) => a.orden - b.orden), t0 = Date.UTC(1996, 0, 1), t1 = Date.now();
+const bar = el('div'); bar.style.cssText = 'display:flex;height:34px;border-radius:6px;overflow:hidden';
+gs.forEach((g) => { const a = Math.max(t0, Date.parse(g.inicio)), b = g.fin ? Date.parse(g.fin) : t1; const s = el('div'); s.style.cssText = 'flex:' + (b - a) + ' 0 0;background:' + pcol(gp[g.gobierno]) + ';color:#fff;font-size:.68rem;display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;border-right:1px solid var(--color-panel)'; s.textContent = g.nombre; s.title = g.nombre + ' · ' + (gp[g.gobierno] || '') + ' · ' + g.inicio.slice(0, 4) + '–' + (g.fin ? g.fin.slice(0, 4) : 'hoy'); bar.append(s); });
+const ax = el('div', 'muted'); ax.style.cssText = 'display:flex;justify-content:space-between'; ['1996', '2004', '2011', '2018', 'hoy'].forEach((y) => ax.append(el('span', null, y)));
+tl.replaceChildren(bar, ax);
+}
+const P = dash.data('cmp_poder');
+if (state(P, $('.cx-anios'), 'poder')) {
+const rows = [...P.data].sort((a, b) => b.anios - a.anios);
+bars($('.cx-anios'), rows.filter((r) => r.anios > 0), {key: (r) => r.partido, val: (r) => r.anios, fmt: (v) => num(v, 1) + ' años', src: 'cmp_poder', field: 'anios'});
+bars($('.cx-min'), [...P.data].sort((a, b) => b.ministros - a.ministros), {key: (r) => r.partido, val: (r) => r.ministros, fmt: (v) => num(v), src: 'cmp_poder', field: 'ministros'});
+}
+const PR = dash.data('cmp_presupuesto');
+if (state(PR, $('.cx-pre'), 'presupuesto')) { const pr = [...PR.data].sort((a, b) => b.presupuesto_m - a.presupuesto_m);
+if (pr.length) { bars($('.cx-pre'), pr, {key: (r) => r.partido, val: (r) => r.presupuesto_m * 1e6, fmt: (v) => eurC(v), src: 'cmp_presupuesto', field: 'presupuesto_m'}); $('.cx-pre-n').textContent = pr.map((r) => r.partido + ': ' + r.anios_presupuesto + ' presupuestos').join(' · '); }
+else msg($('.cx-pre'), 'Datos de presupuesto aún no cargados.'); }
+if (P.status === 'ok') { const rows = [...P.data].sort((a, b) => b.anios - a.anios);
+const top = rows[0], sec = rows[1]; if (top && sec) $('.cx-lead').textContent = top.partido + ' ha tenido la presidencia ' + num(top.anios, 1) + ' años desde 1996 y ' + sec.partido + ' ' + num(sec.anios, 1) + '.';
+}
+const PZ = dash.data('presu_politicas'), gbx = $('.cx-gasto');
+if (state(PZ, gbx, 'gasto por políticas') && G.status === 'ok' && M.status === 'ok') {
+root.querySelectorAll('.cx-gmode button').forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.m === gMode)); b.onclick = () => { gMode = b.dataset.m; draw(); }; });
+const rows = PZ.data.filter((r) => r.millones != null); const tot = d3.rollup(rows, (v) => d3.sum(v, (r) => Number(r.millones)), (r) => r.politica);
+const top = [...tot].sort((a, b) => b[1] - a[1]).slice(0, 8).map((x) => x[0]); const keys = [...top, 'Resto'];
+const colOf = (p) => { const i = top.indexOf(p); return i < 0 || i >= dash.colors.length ? 'var(--cds-chart-muted)' : dash.colors[i]; };
+const leg = $('.cx-gleg'); leg.replaceChildren(...keys.map((p) => { const x = el('span', 'cx-click'); const sw = el('span', 'sw'); sw.style.background = colOf(p); x.append(sw, p); if (polSel && polSel !== p) x.style.opacity = '.4'; x.addEventListener('click', () => { polSel = polSel === p ? null : p; draw(); }); return x; }));
+const yrs = [...new Set(rows.map((r) => Number(r.anio)))].sort((a, b) => a - b); const pr = new Set(rows.filter((r) => r.prorrogado).map((r) => Number(r.anio))); const MID = new Set([2012, 2017, 2018]);
+const gp = window.obGobPartido(M.data); const gOf = (y) => { const d = Date.UTC(y, 6, 1); return G.data.find((g) => Date.parse(g.inicio) <= d && (!g.fin || Date.parse(g.fin) > d)); };
+const data = yrs.map((y) => { const rs = rows.filter((r) => Number(r.anio) === y); const o = {anio: y, total: d3.sum(rs, (r) => Number(r.millones))}; keys.forEach((k) => { o[k] = d3.sum(rs.filter((r) => k === 'Resto' ? !top.includes(r.politica) : r.politica === k), (r) => Number(r.millones)); }); return o; });
+const show = polSel ? [polSel] : keys; const val = (o, k) => gMode === 'pct' ? o[k] / o.total * 100 : o[k];
+const W = Math.max(520, gbx.clientWidth || 900), H = 440, m = {l: 52, r: 8, t: 18, b: 64};
+const x = d3.scaleBand(yrs, [m.l, W - m.r]).padding(0.18); const ymax = d3.max(data, (o) => d3.sum(show, (k) => val(o, k))) || 1; const y = d3.scaleLinear([0, ymax * 1.04], [H - m.b, m.t]).nice();
+gbx.replaceChildren(); const svg = d3.select(gbx).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Presupuesto del Estado por política de gasto y año, 1996-2026');
+const defs = svg.append('defs'); defs.append('pattern').attr('id', 'cx-hatch').attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)').append('rect').attr('width', 2).attr('height', 5).attr('fill', 'rgba(0,0,0,.35)');
+svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat((v) => gMode === 'pct' ? v + ' %' : d3.format(',')(v / 1000).replace(/,/g, '.') + ' mil M')).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--color-border-line)')).selectAll('text').style('font-size', '11px');
+const st = d3.stack().keys(show).value((o, k) => val(o, k))(data);
+st.forEach((s) => { const g = svg.append('g'); s.forEach((d) => { const o = d.data; const h = y(d[0]) - y(d[1]); if (h <= 0) return; const r = g.append('rect').attr('x', x(o.anio)).attr('width', x.bandwidth()).attr('y', y(d[1])).attr('height', h).attr('fill', colOf(s.key)).style('cursor', 'pointer').on('click', () => { polSel = polSel === s.key ? null : s.key; draw(); });
+r.append('title').text(o.anio + ' · ' + s.key + ': ' + eurC(o[s.key] * 1e6) + ' (' + pct(o[s.key] / o.total) + ' del total)' + (pr.has(o.anio) ? ' · prorrogado' : ''));
+if (pr.has(o.anio)) g.append('rect').attr('x', x(o.anio)).attr('width', x.bandwidth()).attr('y', y(d[1])).attr('height', h).attr('fill', 'url(#cx-hatch)').attr('pointer-events', 'none'); }); });
+data.forEach((o) => { const v = d3.sum(show, (k) => val(o, k)); if (MID.has(o.anio)) svg.append('text').attr('x', x(o.anio) + x.bandwidth() / 2).attr('y', y(v) - 3).attr('text-anchor', 'middle').attr('fill', 'currentColor').style('font-size', '12px').text('*'); });
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((v) => W < 760 && v % 2 ? '' : "'" + String(v).slice(2))).call((g) => g.select('.domain').remove()).selectAll('text').style('font-size', '11px');
+const gy = H - m.b + 22; let prev = null, x0 = 0; const flush = (gg, xEnd) => { if (!gg) return; const p = gp[gg.gobierno] || ''; const w = xEnd - x0 - 2; const b = svg.append('g').style('cursor', 'pointer').on('click', () => pick('gobierno', gg.gobierno)); b.append('title').text(gg.nombre + ' · ' + gg.presidente);
+b.append('rect').attr('x', x0 + 1).attr('y', gy).attr('width', Math.max(1, w)).attr('height', 18).attr('rx', 3).attr('fill', pcol(p)); if (w > 40) b.append('text').attr('x', x0 + 5).attr('y', gy + 13).attr('fill', '#fff').style('font-size', '11px').text(w > 70 ? gg.nombre : gg.nombre.split(' ')[0].slice(0, 6)); };
+yrs.forEach((yr) => { const g = gOf(yr); if (!prev || !g || g.gobierno !== prev.gobierno) { flush(prev, x(yr) - x.step() * x.paddingInner() / 2); prev = g; x0 = x(yr) - x.step() * x.paddingInner() / 2; } }); flush(prev, x(yrs[yrs.length - 1]) + x.bandwidth() + x.step() * x.paddingInner() / 2);
+}
+const C = dash.data('ccaa_gobiernos'), hb = $('.cx-heat');
+if (state(C, hb, 'comunidades')) {
+const yrs = d3.range(1996, new Date().getFullYear() + 1), cc = [...new Set(C.data.map((r) => r.ccaa))].sort((a, b) => a.localeCompare(b, 'es'));
+const grid = el('div'); grid.style.cssText = 'display:grid;grid-template-columns:8.5rem repeat(' + yrs.length + ',minmax(9px,1fr));gap:1px;font-size:.68rem;min-width:520px';
+grid.append(el('span')); yrs.forEach((y) => { const s = el('span', 'muted', y % 5 === 0 ? String(y) : ''); s.style.overflow = 'visible'; grid.append(s); });
+cc.forEach((c) => { const lab = el('span', null, c); lab.style.cssText = 'white-space:nowrap;overflow:hidden;text-overflow:ellipsis'; grid.append(lab);
+yrs.forEach((y) => { const d = Date.UTC(y, 6, 1); const r = C.data.find((x) => x.ccaa === c && Date.parse(x.inicio) <= d && (!x.fin || Date.parse(x.fin) > d)); const s = el('span'); s.style.cssText = 'height:14px;border-radius:2px;background:' + (r ? pcol(window.obNorm(r.partido)) : 'var(--color-border-line)'); s.title = c + ' ' + y + (r ? ': ' + r.presidente + ' (' + r.partido + ')' : ''); grid.append(s); }); });
+hb.replaceChildren(grid);
+}
+const CA = dash.data('cmp_ccaa'); if (state(CA, $('.cx-ccaa'), 'comunidades')) bars($('.cx-ccaa'), [...CA.data].sort((a, b) => b.anios_comunidad - a.anios_comunidad), {key: (r) => r.partido, val: (r) => r.anios_comunidad, fmt: (v) => num(v, 0) + ' años-comunidad', src: 'cmp_ccaa', field: 'anios_comunidad'});
+const PA = dash.data('cmp_patrimonio');
+if (state(PA, $('.cx-pn'), 'patrimonio')) {
+const rows = PA.data.filter((r) => r.ministros_con_declaracion >= 2).sort((a, b) => b.mediana_neto_entrada - a.mediana_neto_entrada);
+bars($('.cx-pn'), rows, {key: (r) => r.partido, val: (r) => r.mediana_neto_entrada, fmt: (v) => eurC(v), src: 'cmp_patrimonio', field: 'mediana_neto_entrada'});
+const rv = PA.data.filter((r) => r.ministros_con_dos >= 2).sort((a, b) => b.mediana_variacion - a.mediana_variacion);
+bars($('.cx-pv'), rv, {key: (r) => r.partido, val: (r) => r.mediana_variacion, fmt: (v) => (v > 0 ? '+' : '') + eurC(v), src: 'cmp_patrimonio', field: 'mediana_variacion'});
+bars($('.cx-pa'), rv, {key: (r) => r.partido, val: (r) => r.mediana_variacion_anual, fmt: (v) => (v > 0 ? '+' : '') + eurC(v) + '/año', src: 'cmp_patrimonio', field: 'mediana_variacion_anual'});
+}
+const RK = dash.data('cmp_ranking');
+if (RK.status === 'ok') $('.cx-rt tbody').replaceChildren(...[...RK.data].filter((r) => !sel.partido || r.partido === sel.partido).sort((a, b) => rkOrd * (a.variacion - b.variacion)).slice(0, 15).map((r) => { const t = el('tr', 'cx-click'); t.title = 'Abrir su ficha'; t.addEventListener('click', () => toFicha(r.persona_id)); t.setAttribute('data-key', r.persona_id); const p = el('td'); p.append(badge(r.partido));
+t.append(el('td', null, r.nombre), p, el('td', null, String(r.anio_ini)), el('td', null, String(r.anio_fin)), el('td', 'n', eurC(r.neto_ini)), el('td', 'n', eurC(r.neto_fin)), el('td', 'n', (r.variacion > 0 ? '+' : '') + eurC(r.variacion))); return t; }));
+const CG = dash.data('contratos_gobierno'), ct = $('.cx-ct tbody');
+if (CG.status === 'ok' && G.status === 'ok' && M.status === 'ok') { const gp = window.obGobPartido(M.data), nm = new Map(G.data.map((g) => [g.gobierno, g.nombre]));
+ct.replaceChildren(...[...CG.data].sort((a, b) => (G.data.find((g) => g.gobierno === a.gobierno) || {}).orden - (G.data.find((g) => g.gobierno === b.gobierno) || {}).orden).map((r) => { const t = el('tr'); t.setAttribute('data-key', r.gobierno); const g = el('td'); g.append(badge(gp[r.gobierno] || r.partido_presidente || '?'), ' ' + (nm.get(r.gobierno) || r.gobierno));
+t.append(g, el('td', 'n', eurC(Number(r.importe_privado_mes))), el('td', 'n', pct(Number(r.pct_privado))), el('td', 'n', pct(Number(r.pct_nsp_privado))), el('td', 'n', pct(Number(r.cuota_top10)))); return t; })); }
+else if (CG.status === 'missing') { const t = el('tr'), d = el('td', 'muted', 'Datos de contratos 2012-2026 aún no cargados.'); d.colSpan = 5; t.append(d); ct.replaceChildren(t); }
+const CT = dash.data('cmp_corr_total');
+if (CT.status === 'ok' && CT.data[0]) { const k = CT.data[0]; $('.cx-k1').textContent = eurC(k.dinero); $('.cx-k2').textContent = num(k.prision, 0); $('.cx-k3').textContent = eurC(k.eur_por_anio); $('.cx-k4').textContent = num(k.con_cifras); $('.cx-k4d').textContent = 'de ' + num(k.condenados) + ' casos con condena'; }
+const CP = dash.data('cmp_corr_partido');
+if (CP.status === 'ok') $('.cx-cp tbody').replaceChildren(...[...CP.data].filter((r) => r.casos >= 2 || r.condenas).sort((a, b) => b.casos - a.casos).map((r) => { const t = el('tr', 'cx-click'); if (sel.partido && sel.partido !== r.partido) t.classList.add('cx-dim'); t.addEventListener('click', () => pick('partido', r.partido)); t.setAttribute('data-key', r.partido); const p = el('td'); p.append(badge(r.partido));
+t.append(p, el('td', 'n', num(r.casos)), el('td', 'n', num(r.condenas)), el('td', 'n', num(r.limpios)), el('td', 'n', r.dinero ? eurC(r.dinero) : '—'), el('td', 'n', r.prision ? num(r.prision, 1) : '—'), el('td', 'n', r.eur_por_anio == null ? '—' : eurC(r.eur_por_anio))); return t; }));
+const GG = dash.data('cmp_corr_gobierno'), gb = $('.cx-cg');
+if (GG.status === 'ok' && G.status === 'ok') {
+if (!GG.data.length) msg(gb, 'Faltan los años de los hechos de los casos; se están cargando.');
+else { const gs = [...G.data].sort((a, b) => a.orden - b.orden); const mx = d3.max(gs, (g) => GG.data.filter((r) => r.gobierno === g.gobierno).length) || 1;
+gb.replaceChildren(...gs.map((g) => { const rs = GG.data.filter((r) => r.gobierno === g.gobierno); const row = el('div', 'hrow'); row.style.gridTemplateColumns = '7.5rem 1fr auto';
+row.classList.add('cx-click'); if (sel.gobierno && sel.gobierno !== g.gobierno) row.classList.add('cx-dim');
+const lab = el('span', 'lab'); lab.append(badge(rs[0] ? rs[0].partido_gobierno : ''), ' ' + g.nombre); lab.addEventListener('click', () => pick('gobierno', g.gobierno));
+const tr = el('div'); tr.style.cssText = 'display:flex;flex-wrap:wrap;gap:2px';
+[...rs].sort((a, b) => (b.en_estado - a.en_estado) || a.partido.localeCompare(b.partido)).forEach((r) => { const s = el('span'); s.style.cssText = 'width:12px;height:12px;border-radius:' + (r.en_estado ? '2px' : '50%') + ';background:' + pcol(r.partido) + ';opacity:' + (/^(Absoluci|Archivado|Condena anulada)/.test(r.estado) ? '.35' : '1'); s.title = r.caso + ' · ' + r.partido + ' · ' + r.estado + (r.en_estado ? ' · en el Estado' : ''); if (sel.partido && sel.partido !== r.partido) s.style.opacity = '.15'; s.style.cursor = 'pointer'; s.addEventListener('click', (e) => { e.stopPropagation(); pick('caso', r.caso_id); }); tr.append(s); });
+const v = el('span', 'val', rs.length + ' casos · ' + rs.filter((r) => r.en_estado).length + ' en el Estado'); row.append(lab, tr, v); return row; }));
+const lg = el('div', 'muted'); lg.textContent = 'Cuadrado: hechos en la Administración del Estado. Círculo: comunidades, diputaciones o ayuntamientos. Atenuado: absolución, archivo o condena anulada. Pasa el puntero por encima para ver el caso.'; gb.append(lg); }
+}
+const K = dash.data('casos');
+if (K.status === 'ok') $('.cx-cc tbody').replaceChildren(...K.data.filter((r) => /^Condena (firme|no firme)$/.test(r.estado) && (!sel.partido || window.obNorm(r.partido) === sel.partido)).sort((a, b) => (Number(b.dinero_eur) || 0) - (Number(a.dinero_eur) || 0)).map((r) => { const t = el('tr', 'cx-click'); t.addEventListener('click', () => pick('caso', r.caso_id)); t.setAttribute('data-key', r.caso_id); const p = el('td'); p.append(cbadge(r));
+const f = el('td'); if (/^https?:\/\//.test(r.fuente_cifras || '')) { const a = el('a', null, new URL(r.fuente_cifras).hostname.replace(/^www\./, '')); a.href = r.fuente_cifras; a.target = '_blank'; a.rel = 'noopener'; f.append(a); } else f.textContent = '—';
+t.append(el('td', null, r.caso), p, el('td', null, r.estado), el('td', null, r.anio_hechos_ini ? r.anio_hechos_ini + (r.anio_hechos_fin && r.anio_hechos_fin !== r.anio_hechos_ini ? '–' + r.anio_hechos_fin : '') : '—'), el('td', 'n', r.dinero_eur == null ? '—' : eurC(Number(r.dinero_eur))), el('td', null, r.dinero_tipo || ''), el('td', 'n', r.anios_prision_total == null ? '—' : num(Number(r.anios_prision_total), 1) + ' años'), el('td', 'n', r.anios_prision_principal == null ? '—' : num(Number(r.anios_prision_principal), 1) + ' años'), f); return t; }));
+drill(G, M, K, GG);
+}
+function drill(G, M, K, GG) {
+const chips = $('.cx-chips'), box = $('.cx-drill'); chips.replaceChildren(); box.replaceChildren();
+const gname = (id) => ((G.data || []).find((g) => g.gobierno === id) || {}).nombre || id;
+if (sel.partido) chips.append(badge(sel.partido)); if (sel.gobierno) chips.append(el('span', 'chip', gname(sel.gobierno)));
+const any = sel.partido || sel.gobierno || sel.caso; $('.cx-clear').hidden = !any; $('.cx-hint').hidden = !!any;
+if (!any || K.status !== 'ok' || M.status !== 'ok') return;
+const col = (title) => { const c = el('div'); c.append(el('div', 'area-h', title)); const l = el('div', 'cx-list'); c.append(l); box.append(c); return l; };
+const caseBtn = (r) => { const b = el('button'); b.type = 'button'; b.append(cbadge(r), el('span', 'est ' + window.obEst(r.estado), r.estado), el('span', null, r.caso)); b.addEventListener('click', () => pick('caso', r.caso_id)); return b; };
+if (sel.caso) { const r = K.data.find((x) => x.caso_id === sel.caso); if (r) { const c = el('div'); c.style.gridColumn = '1/-1';
+const h = el('div'); h.style.cssText = 'display:flex;gap:6px;align-items:center;flex-wrap:wrap'; h.append(cbadge(r), el('b', null, r.caso), el('span', 'est ' + window.obEst(r.estado), r.estado), el('span', 'muted', [r.nivel, r.ccaa, r.organo, r.fecha_estado].filter(Boolean).join(' · ')));
+c.append(h, el('p', null, r.resumen || ''));
+const facts = [r.cargo_principal && 'Cargo más alto: ' + r.cargo_principal, r.anio_hechos_ini && 'Hechos: ' + r.anio_hechos_ini + (r.anio_hechos_fin && r.anio_hechos_fin !== r.anio_hechos_ini ? '–' + r.anio_hechos_fin : ''), r.dinero_eur != null && 'Dinero: ' + eurC(Number(r.dinero_eur)) + (r.dinero_tipo ? ' (' + r.dinero_tipo + ')' : ''), r.anios_prision_total != null && 'Prisión total: ' + num(Number(r.anios_prision_total), 1) + ' años'].filter(Boolean);
+if (facts.length) c.append(el('div', 'muted', facts.join(' · ')));
+const links = el('div'); links.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;margin-top:4px';
+if (/^https?:\/\//.test(r.fuente_url || '')) { const a = el('a', null, 'Fuente: ' + new URL(r.fuente_url).hostname.replace(/^www\./, '')); a.href = r.fuente_url; a.target = '_blank'; a.rel = 'noopener'; links.append(a); }
+String(r.persona_observatorio || '').split(',').filter(Boolean).forEach((pid) => { const m = M.data.find((x) => x.persona_id === pid); if (!m) return; const b = el('button', 'chip', 'Ficha de ' + m.nombre); b.type = 'button'; b.style.cursor = 'pointer'; b.addEventListener('click', () => toFicha(pid)); links.append(b); });
+c.append(links); box.append(c); } }
+if (sel.partido) { const p = sel.partido;
+const cs = K.data.filter((r) => window.obNorm(r.partido) === p || r.partido_gobierno === p).sort((a, b) => String(b.fecha_estado).localeCompare(String(a.fecha_estado)));
+const l1 = col('Casos del ' + p + ' (' + cs.length + ')'); cs.forEach((r) => l1.append(caseBtn(r)));
+const gp = window.obGobPartido(M.data); const gs = (G.data || []).filter((g) => gp[g.gobierno] === p).sort((a, b) => a.orden - b.orden);
+if (gs.length) { const l2 = col('Sus gobiernos de España'); gs.forEach((g) => { const b = el('button'); b.type = 'button'; b.append(badge(p), el('span', null, g.nombre + ' · ' + g.inicio.slice(0, 4) + '–' + (g.fin ? g.fin.slice(0, 4) : 'hoy'))); b.addEventListener('click', () => pick('gobierno', g.gobierno)); l2.append(b); }); }
+const RK = dash.data('cmp_ranking'); if (RK.status === 'ok') { const rs = RK.data.filter((r) => r.partido === p).sort((a, b) => b.variacion - a.variacion); if (rs.length) { const l3 = col('Sus ministros: variación del patrimonio'); rs.forEach((r) => { const b = el('button'); b.type = 'button'; b.append(el('span', null, r.nombre), el('span', 'muted', (r.variacion > 0 ? '+' : '') + eurC(r.variacion) + ' (' + r.anio_ini + '–' + r.anio_fin + ')')); b.addEventListener('click', () => toFicha(r.persona_id)); l3.append(b); }); } } }
+if (sel.gobierno) { const g = sel.gobierno;
+const ms = M.data.filter((m) => m.gobierno === g).sort((a, b) => a.orden - b.orden); const l1 = col('Miembros de ' + gname(g) + ' (' + ms.length + ')');
+ms.forEach((m) => { const b = el('button'); b.type = 'button'; b.append(badge(window.obPartMin(m)), el('span', null, m.nombre), el('span', 'muted', m.ministerio)); b.addEventListener('click', () => toFicha(m.persona_id)); l1.append(b); });
+const rs = GG.status === 'ok' ? GG.data.filter((r) => r.gobierno === g) : []; const l2 = col('Casos con hechos en ese periodo (' + rs.length + ')');
+if (!rs.length) l2.append(el('span', 'muted', 'Aún faltan los años de los hechos de la mayoría de casos.'));
+rs.forEach((x) => { const r = K.data.find((k) => k.caso_id === x.caso_id); if (r) l2.append(caseBtn(r)); }); }
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+window.obArr = (v) => { if (Array.isArray(v)) return v; if (typeof v === 'string' && /^\s*\[/.test(v)) { try { return JSON.parse(v); } catch (e) { return []; } } return []; };
+dash.calc('fz_kpi', {
+inputs: ['medios', 'bulos', 'publicidad_total'], title: 'Resumen de fuentes',
+description: 'Medios auditados, falsedades documentadas (y cuántas por sentencia), medios con algún vínculo documentado con un partido y publicidad institucional del Estado del último año con dato.',
+fn: (medios, bulos, publicidad_total) => { const inst = publicidad_total.filter((r) => /institucional/i.test(r.administracion) && /AGE|Estado/i.test(r.administracion)); const u = d3.max(inst, (r) => Number(r.anio));
+return [{medios: medios.length, bulos: bulos.length, sentencias: bulos.filter((b) => b.tipo_prueba === 'sentencia').length, con_vinculos: medios.filter((m) => window.obArr(m.vinculos_partidos).length).length, publicidad_ultimo: d3.sum(inst.filter((r) => Number(r.anio) === u), (r) => Number(r.importe_eur)), anio_publicidad: u}]; }
+});
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eurC = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const fecha = (s) => { const d = new Date(String(s) + 'T00:00:00Z'); return isNaN(d) ? (s || '—') : d3.utcFormat('%d/%m/%Y')(d); };
+const PC = {PP: '#1D6FB8', PSOE: '#D9262E', Vox: '#5FA300', Podemos: '#6E3B8E', Sumar: '#E2266B', IU: '#B2163A', PNV: '#2E8540', ERC: '#E0A100', Junts: '#00A59B', Cs: '#EB6109', CDC: '#1F3F7A'};
+const pb = (p) => { const b = el('span', 'badge', p); b.style.background = PC[p] || 'var(--cds-chart-muted)'; return b; };
+const link = (u, txt) => { if (!/^https?:\/\//.test(u || '')) return document.createTextNode(txt || '—'); const a = el('a', null, txt || new URL(u).hostname.replace(/^www\./, '')); a.href = u; a.target = '_blank'; a.rel = 'noopener'; return a; };
+const PRU = {sentencia: 'Sentencia', rectificacion: 'Rectificación', verificador: 'Verificador'};
+let q = '', tipo = '', sel = null, bm = '', bp = '';
+$('.fz-q').addEventListener('input', (e) => { q = e.target.value.toLowerCase(); draw(); });
+root.querySelectorAll('.fz-tipo button').forEach((b) => b.addEventListener('click', () => { tipo = b.dataset.t; draw(); }));
+root.querySelectorAll('.fz-bp button').forEach((b) => b.addEventListener('click', () => { bp = b.dataset.p; draw(); }));
+$('.fz-bm').addEventListener('change', (e) => { bm = e.target.value; draw(); });
+function detail(m, B) { const box = $('.fz-det'); box.replaceChildren(); if (!m) return;
+const c = el('div', 'card'); c.style.cssText = 'margin:6px 0;background:var(--color-bg)';
+const h = el('div'); h.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap'; const x = el('button', 'chip', 'Cerrar'); x.type = 'button'; x.style.cursor = 'pointer'; x.addEventListener('click', () => { sel = null; draw(); });
+h.append(el('b', null, m.medio), el('span', 'muted', [m.grupo, m.tipo].filter(Boolean).join(' · ')), x); c.append(h);
+const sec = (t, items, f) => { c.append(el('div', 'area-h', t)); const l = el('div', 'cx-list'); if (!items || !items.length) l.append(el('span', 'muted', 'Nada documentado.')); else items.forEach((i) => l.append(f(i))); c.append(l); };
+sec('Propietarios', window.obArr(m.accionistas), (a) => { const d = el('div'); d.append(el('span', null, a.nombre + (a.pct != null ? ' · ' + a.pct + ' %' : '') + (a.fecha ? ' (' + a.fecha + ')' : '') + ' — '), link(a.fuente_url)); return d; });
+sec('Vínculos documentados con partidos', window.obArr(m.vinculos_partidos), (v) => { const d = el('div'); d.append(pb(v.partido), ' ' + v.descripcion + (v.fecha ? ' (' + v.fecha + ') ' : ' '), link(v.fuente_url)); return d; });
+sec('Financiación pública', window.obArr(m.financiacion_publica), (f) => { const d = el('div'); d.append(el('span', null, f.concepto + (f.importe_eur != null ? ': ' + eurC(Number(f.importe_eur)) : '') + ' — '), link(f.fuente_url)); return d; });
+const bs = B.filter((b) => b.medio === m.medio); sec('Falsedades probadas (' + bs.length + ')', bs, (b) => { const d = el('div'); d.append(el('span', 'muted', fecha(b.fecha) + ' · ' + (PRU[b.tipo_prueba] || b.tipo_prueba) + ' · '), el('span', null, b.titular_resumen + ' '), link(b.fuente_url, 'fuente')); return d; });
+if (m.notas) c.append(el('div', 'muted', m.notas)); box.append(c); }
+function draw() {
+if (!window.obOn('fuentes')) return;
+const M = dash.data('medios'), B = dash.data('bulos'), P = dash.data('publicidad_total'), K = dash.data('fz_kpi');
+if (K.status === 'ok' && K.data[0]) { const k = K.data[0]; $('.fz-k1').textContent = k.medios; $('.fz-k2').textContent = k.bulos; $('.fz-k2d').textContent = k.sentencias + ' por sentencia judicial'; $('.fz-k3').textContent = k.con_vinculos; $('.fz-k4').textContent = eurC(k.publicidad_ultimo); $('.fz-k4d').textContent = 'Campañas institucionales, ' + k.anio_publicidad; }
+root.querySelectorAll('.fz-tipo button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === tipo)));
+root.querySelectorAll('.fz-bp button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.p === bp)));
+const tb = $('.fz-mt tbody');
+if (M.status === 'ok') { const Bd = B.status === 'ok' ? B.data : [];
+const rows = M.data.filter((m) => (!tipo || m.tipo === tipo) && (!q || (m.medio + ' ' + (m.grupo || '')).toLowerCase().includes(q)));
+tb.replaceChildren(...rows.map((m) => { const t = el('tr', 'cx-click'); t.setAttribute('data-key', m.medio); t.addEventListener('click', () => { sel = sel === m.medio ? null : m.medio; draw(); }); if (sel === m.medio) t.style.background = 'var(--color-bg)';
+const pv = el('td'); [...new Set(window.obArr(m.vinculos_partidos).map((v) => v.partido))].forEach((p) => { pv.append(pb(p), ' '); }); if (!pv.childNodes.length) pv.append(el('span', 'muted', '—'));
+t.append(el('td', null, m.medio), el('td', null, m.grupo || '—'), el('td', null, m.propietarios || '—'), pv, el('td', 'n', m.publicidad_grupo_2025 == null ? '—' : eurC(Number(m.publicidad_grupo_2025))), el('td', 'n', String(Bd.filter((b) => b.medio === m.medio).length))); return t; }));
+detail(M.data.find((m) => m.medio === sel), Bd);
+} else if (M.status === 'missing') { const t = el('tr'), d = el('td', 'muted', 'La auditoría de propiedad de los medios aún no está cargada.'); d.colSpan = 6; t.append(d); tb.replaceChildren(t); }
+const G = dash.data('gobiernos'), Mi = dash.data('miembros');
+if (P.status === 'ok' && G.status === 'ok' && Mi.status === 'ok') { const gp = window.obGobPartido(Mi.data);
+const inst = P.data.filter((r) => /institucional/i.test(r.administracion) && /AGE|Estado/i.test(r.administracion)).sort((a, b) => a.anio - b.anio); const mx = d3.max(inst, (r) => Number(r.importe_eur)) || 1;
+$('.fz-pub').replaceChildren(...inst.map((r) => { const d = Date.UTC(Number(r.anio), 6, 1); const g = G.data.find((g) => Date.parse(g.inicio) <= d && (!g.fin || Date.parse(g.fin) > d)); const p = g ? gp[g.gobierno] : '';
+const row = el('div', 'hrow'); row.style.gridTemplateColumns = '3rem 1fr auto'; const tr = el('div', 'track'), f = el('div'); f.style.width = (Number(r.importe_eur) / mx * 100) + '%'; f.style.background = PC[p] || 'var(--cds-chart-muted)'; f.title = r.anio + ' · ' + (g ? g.nombre : ''); tr.append(f);
+const v = el('span', 'val'); v.append(link(r.fuente_url, eurC(Number(r.importe_eur)))); row.append(el('span', 'lab', String(r.anio)), tr, v); return row; })); }
+const bt = $('.fz-bt tbody');
+if (B.status === 'ok') { const ms = [...new Set(B.data.map((b) => b.medio))].sort((a, b) => a.localeCompare(b, 'es')); const s = $('.fz-bm'); if (s.options.length !== ms.length + 1) s.replaceChildren(new Option('Todos los medios', ''), ...ms.map((m) => new Option(m))); s.value = bm;
+bt.replaceChildren(...B.data.filter((b) => (!bm || b.medio === bm) && (!bp || b.tipo_prueba === bp)).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))).map((b) => { const t = el('tr'); t.setAttribute('data-key', b.clave); t.title = b.notas || '';
+const f = el('td'); f.append(link(b.fuente_url)); t.append(el('td', null, fecha(b.fecha)), el('td', null, b.medio), el('td', 'res', b.titular_resumen), el('td', null, b.afecta_a || '—'), el('td', null, (PRU[b.tipo_prueba] || b.tipo_prueba) + (b.verificador_o_tribunal ? ' · ' + b.verificador_o_tribunal : '')), f); return t; })); }
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+(() => {
+const root = document.querySelector('.ob');
+const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eurC = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const PC = {PP: '#1D6FB8', PSOE: '#D9262E', Sumar: '#E2266B', Podemos: '#6E3B8E', IU: '#B2163A', 'Indep.': '#8A8F98'};
+const pb = (p) => { const b = el('span', 'badge', p); b.style.background = PC[p] || 'var(--cds-chart-muted)'; return b; };
+const link = (u, t) => { if (!/^https?:\/\//.test(u || '')) return document.createTextNode(''); const a = el('a', null, t || new URL(u).hostname.replace(/^www\./, '')); a.href = u; a.target = '_blank'; a.rel = 'noopener'; return a; };
+const open = new Set(); let filtro = '', q = '';
+root.querySelectorAll('.ab-f button').forEach((b) => b.addEventListener('click', () => { filtro = b.dataset.f; draw(); }));
+$('.ab-q').addEventListener('input', (e) => { q = e.target.value.toLowerCase(); draw(); });
+const det = (key, sum, fill) => { const d = el('details'); d.style.cssText = 'margin:2px 0 2px 0;border-left:2px solid var(--color-border-line);padding-left:8px'; if (open.has(key) || q) d.open = true; const s = el('summary'); s.style.cursor = 'pointer'; s.append(...sum); d.append(s); let done = false; const f = () => { if (d.open && !done) { done = true; fill(d); } }; d.addEventListener('toggle', () => { if (d.open) open.add(key); else open.delete(key); f(); }); f(); return d; };
+const toFicha = (pid, gob) => { if (window.obOpen) return window.obOpen('persona', pid); dash.setParams({tab: 'gobierno', gob, persona: pid}); dash.setLink('gobierno'); window.scrollTo({top: 0}); };
+function draw() {
+if (!window.obOn('arbol')) return;
+root.querySelectorAll('.ab-f button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.f === filtro)));
+const G = dash.data('gobiernos'), M = dash.data('miembros'), K = dash.data('casos'), P = dash.data('puertas'), CG = dash.data('cmp_corr_gobierno'), RK = dash.data('cmp_ranking');
+const box = $('.ab-tree');
+if (G.status !== 'ok' || M.status !== 'ok' || K.status !== 'ok') { if ([G, M, K].some((x) => x.status === 'error')) box.replaceChildren(el('div', 'muted', 'No se han podido cargar los datos.')); return; }
+const Pd = P.status === 'ok' ? P.data : [], RKd = RK.status === 'ok' ? RK.data : [];
+const casosDe = (pid) => K.data.filter((r) => String(r.persona_observatorio || '').split(',').includes(pid));
+const puertasDe = (pid) => Pd.filter((r) => r.persona_id === pid);
+const gp = window.obGobPartido(M.data);
+const gs = [...G.data].sort((a, b) => b.orden - a.orden);
+box.replaceChildren(...gs.map((g) => {
+let ms = M.data.filter((m) => m.gobierno === g.gobierno).sort((a, b) => a.orden - b.orden);
+const mark = (m) => casosDe(m.persona_id).length + puertasDe(m.persona_id).length;
+if (filtro === 'marcados') ms = ms.filter((m) => mark(m) > 0);
+if (q) ms = ms.filter((m) => (m.nombre + ' ' + puertasDe(m.persona_id).map((p) => p.empresa).join(' ')).toLowerCase().includes(q));
+const ocurridos = CG.status === 'ok' ? CG.data.filter((r) => r.gobierno === g.gobierno) : [];
+if ((filtro || q) && !ms.length) return el('span');
+const nC = new Set(ms.flatMap((m) => casosDe(m.persona_id).map((c) => c.caso_id))).size, nP = ms.reduce((s, m) => s + puertasDe(m.persona_id).length, 0);
+return det('g:' + g.gobierno, [pb(gp[g.gobierno] || ''), ' ', el('b', null, g.nombre), el('span', 'muted', '  ' + g.inicio.slice(0, 4) + '–' + (g.fin ? g.fin.slice(0, 4) : 'hoy') + ' · ' + ms.length + ' miembros · ' + nC + ' casos de sus miembros · ' + nP + ' cargos en empresas · ' + ocurridos.length + ' casos ocurridos en su mandato')], (d) => {
+const byP = d3.group(ms, (m) => window.obPartMin(m));
+[...byP].forEach(([p, mm]) => d.append(det('p:' + g.gobierno + p, [pb(p), el('span', 'muted', '  ' + mm.length + ' miembros')], (dp) => {
+mm.forEach((m) => { const cs = casosDe(m.persona_id), ps = puertasDe(m.persona_id), rk = RKd.find((r) => r.persona_id === m.persona_id);
+const tags = []; if (cs.length) tags.push(el('span', 'chip out', cs.length + (cs.length > 1 ? ' casos' : ' caso'))); if (ps.length) tags.push(el('span', 'chip', ps.length + ' cargos en empresas')); if (rk) tags.push(el('span', 'muted', ' patrimonio ' + (rk.variacion > 0 ? '+' : '') + eurC(rk.variacion) + ' (' + rk.anio_ini + '–' + rk.anio_fin + ')'));
+dp.append(det('m:' + g.gobierno + m.persona_id, [el('span', null, m.nombre), el('span', 'muted', ' · ' + (m.nivel === 'ministro' ? '' : m.cargo + ' · ') + m.ministerio + '  '), ...tags], (dm) => {
+const fb = el('button', 'chip', 'Abrir su ficha'); fb.type = 'button'; fb.style.cursor = 'pointer'; fb.addEventListener('click', () => toFicha(m.persona_id, g.gobierno)); dm.append(fb);
+if (cs.length) { dm.append(el('div', 'area-h', 'Casos judiciales')); cs.forEach((c) => { const r = el('div'); r.style.fontSize = 'var(--cds-font-size-caption)'; r.append(el('span', 'est ' + window.obEst(c.estado), c.estado), ' ', el('b', null, c.caso), el('span', 'muted', ' · hechos ' + (c.anio_hechos_ini || '¿?') + (c.anio_hechos_fin && c.anio_hechos_fin !== c.anio_hechos_ini ? '–' + c.anio_hechos_fin : '') + (c.dinero_eur != null ? ' · ' + eurC(Number(c.dinero_eur)) + ' (' + (c.dinero_tipo || '') + ')' : '') + (c.anios_prision_principal != null ? ' · ' + c.anios_prision_principal + ' años al principal' : '') + ' · '), link(c.fuente_url, 'fuente')); dm.append(r); }); }
+if (ps.length) { dm.append(el('div', 'area-h', 'Cargos en empresas')); ps.sort((a, b) => (a.anio_ini || 0) - (b.anio_ini || 0)).forEach((x) => { const r = el('div'); r.style.fontSize = 'var(--cds-font-size-caption)'; r.append(el('span', 'chip' + (x.momento === 'despues' ? ' out' : ''), x.momento === 'despues' ? 'después' : 'antes'), ' ', el('b', null, x.empresa), el('span', 'muted', ' · ' + (x.cargo || '') + ' · ' + (x.anio_ini || '¿?') + '–' + (x.anio_fin || '') + (x.gran_adjudicataria ? ' · gran adjudicataria del Estado' : '') + (x.relacion_ministerio ? ' · ' + x.relacion_ministerio : '') + ' · '), link(x.fuente_url, 'fuente')); dm.append(r); }); }
+if (!cs.length && !ps.length) dm.append(el('div', 'muted', 'Sin casos ni cargos privados documentados en el Observatorio.'));
+})); });
+})));
+if (ocurridos.length) d.append(det('o:' + g.gobierno, [el('span', null, 'Casos ocurridos durante este gobierno (' + ocurridos.length + '), de cualquier administración')], (dc) => {
+d3.group(ocurridos, (r) => r.partido).forEach((rs, p) => { dc.append(det('o:' + g.gobierno + p, [pb(p), el('span', 'muted', '  ' + rs.length + ' casos')], (dd) => rs.forEach((x) => { const c = K.data.find((k) => k.caso_id === x.caso_id); if (!c) return; const r = el('div'); r.style.fontSize = 'var(--cds-font-size-caption)'; r.append(el('span', 'est ' + window.obEst(c.estado), c.estado), ' ', el('b', null, c.caso), el('span', 'muted', ' · ' + (x.en_estado ? 'en el Estado' : (c.institucion || c.ccaa || '')) + ' · '), link(c.fuente_url, 'fuente')); dd.append(r); }))); });
+}));
+});
+}));
+const pt = $('.ab-pt tbody');
+if (P.status === 'ok') pt.replaceChildren(...Pd.filter((x) => !q || (x.nombre + ' ' + x.empresa).toLowerCase().includes(q)).sort((a, b) => (b.gran_adjudicataria - a.gran_adjudicataria) || (b.relacion_ministerio ? 1 : 0) - (a.relacion_ministerio ? 1 : 0)).map((x) => { const t = el('tr'); t.setAttribute('data-key', x.clave); const f = el('td'); f.append(link(x.fuente_url));
+t.append(el('td', null, x.nombre), el('td', null, x.empresa), el('td', null, x.cargo || ''), el('td', null, x.momento === 'despues' ? 'Después' : 'Antes'), el('td', null, (x.anio_ini || '¿?') + '–' + (x.anio_fin || '')), el('td', 'res', x.relacion_ministerio || ''), el('td', null, x.gran_adjudicataria ? 'Sí' : ''), f); return t; }));
+}
+dash.onData(draw);
+})();
+</script>
+<script src="portada.js"></script><script src="tablas.js"></script>
+<script>
+(() => {
+const root = document.querySelector('.ob'); const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eurC = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const PC = {PP: '#1D6FB8', PSOE: '#D9262E'};
+function draw() { if (!window.obOn('gobierno')) return;
+const H0 = dash.data('eventuales_historico'), MI = dash.data('eventuales_ministerio'), M = dash.data('miembros');
+if (H0.status === 'ok' && M.status === 'ok') { const box = $('.as-h'); box.replaceChildren(); const gp = window.obGobPartido(M.data); const rows = [...H0.data].sort((a, b) => a.anio - b.anio);
+const W = Math.max(360, box.clientWidth || 800), H = 280, m = {l: 40, r: 56, t: 16, b: 28}; const yrs = d3.range(2005, 2027);
+const x = d3.scaleBand(yrs, [m.l, W - m.r]).padding(0.2), y = d3.scaleLinear([0, 1100], [H - m.b, m.t]), y2 = d3.scaleLinear([0, 90e6], [H - m.b, m.t]);
+const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Asesores del Gobierno por año y su coste');
+svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--color-border-line)')).selectAll('text').style('font-size', '11px');
+svg.append('g').attr('transform', `translate(${W - m.r},0)`).call(d3.axisRight(y2).ticks(5).tickFormat((v) => d3.format('.0f')(v / 1e6) + ' M€')).call((g) => g.select('.domain').remove()).selectAll('text').style('font-size', '11px');
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((v) => "'" + String(v).slice(2))).call((g) => g.select('.domain').remove()).selectAll('text').style('font-size', '11px');
+rows.forEach((r) => { const p = gp[r.gobierno] || ''; const b = svg.append('rect').attr('x', x(r.anio)).attr('width', x.bandwidth()).attr('y', y(r.n_eventuales_total)).attr('height', y(0) - y(r.n_eventuales_total)).attr('fill', PC[p] || 'var(--cds-chart-muted)').attr('opacity', /respuesta parlamentaria|UPyD/i.test(r.fuente + r.ambito) ? 0.45 : 0.9);
+b.append('title').text(r.anio + ' (' + (r.fecha_referencia || '') + '): ' + r.n_eventuales_total + ' eventuales · ' + (p || '') + (r.coste_total_eur ? ' · coste ' + eurC(r.coste_total_eur) : '') + '\n' + r.ambito);
+svg.append('text').attr('x', x(r.anio) + x.bandwidth() / 2).attr('y', y(r.n_eventuales_total) - 3).attr('text-anchor', 'middle').attr('fill', 'currentColor').style('font-size', '10px').text(r.n_eventuales_total); });
+const cs = rows.filter((r) => r.coste_total_eur); svg.append('path').datum(cs).attr('fill', 'none').attr('stroke', 'var(--color-warn)').attr('stroke-width', 2.5).attr('d', d3.line((r) => x(r.anio) + x.bandwidth() / 2, (r) => y2(r.coste_total_eur)));
+svg.append('g').selectAll('circle').data(cs).join('circle').attr('cx', (r) => x(r.anio) + x.bandwidth() / 2).attr('cy', (r) => y2(r.coste_total_eur)).attr('r', 3.5).attr('fill', 'var(--color-warn)').append('title').text((r) => r.anio + ': ' + eurC(r.coste_total_eur) + ' en personal eventual');
+const lg = svg.append('g').attr('transform', `translate(${m.l + 8},${m.t + 4})`); [['PP', PC.PP], ['PSOE', PC.PSOE], ['Coste (eje derecho)', 'var(--color-warn)']].forEach(([l, c], i) => { lg.append('rect').attr('x', i * 110).attr('y', 0).attr('width', 10).attr('height', 10).attr('fill', c); lg.append('text').attr('x', i * 110 + 14).attr('y', 9).attr('fill', 'currentColor').style('font-size', '11px').text(l); }); }
+if (MI.status === 'ok') { const box = $('.as-m'); const rs = MI.data.filter((r) => !/^TOTAL|Organismos/.test(r.ministerio)).sort((a, b) => b.n_eventuales - a.n_eventuales); const mx = d3.max(rs, (r) => r.n_eventuales) || 1;
+box.replaceChildren(...rs.map((r) => { const row = el('div', 'hrow'); const tr = el('div', 'track'), f = el('div'); f.style.cssText = `width:${r.n_eventuales / mx * 100}%;background:var(--color-accent, #378ADD)`; tr.append(f); const l = el('span', 'lab', r.ministerio); l.title = r.ministerio; row.append(l, tr, el('span', 'val', String(r.n_eventuales))); return row; }));
+const tot = MI.data.find((r) => /^TOTAL/.test(r.ministerio)); const s = $('.as-src'); s.replaceChildren('Total: ' + (tot ? tot.n_eventuales : '—') + ' eventuales en los ministerios. Fuentes: '); const a = el('a', null, 'BEPSAP enero 2026'); a.href = 'https://digital.gob.es/content/dam/portal-mtdfp/funcion-publica/rcp/boletin/2026_01/EPSAP_Enero_2026.pdf'; a.target = '_blank'; a.rel = 'noopener'; const b = el('a', null, 'IGAE, avance de pagos'); b.href = 'https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadPublica/CPE/EjecucionPresupuestaria/Documents/AVANCE%20COMENTADO%20PAGOS%2012-25.pdf'; b.target = '_blank'; b.rel = 'noopener'; s.append(a, ' · ', b, '.'); }
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+(() => {
+const root = document.querySelector('.ob'); const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eurC = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const LV = [['Secretaría de Estado', '#534AB7'], ['Secretaría General', '#7F77DD'], ['Subsecretaría', '#1D9E75'], ['Dirección General', '#5DCAA5']];
+let sel = null;
+function draw() { if (!window.obOn('gobierno')) return;
+const A = dash.data('altos_cargos'), HH = dash.data('altos_cargos_historico'), M = dash.data('miembros');
+if (A.status === 'ok') { const box = $('.ac-m'); box.replaceChildren(); const by = d3.groups(A.data, (r) => r.ministerio.replace(/^Ministerio (de |del |para )?(la |el )?/, '')).sort((a, b) => b[1].length - a[1].length); const mx = d3.max(by, (b) => b[1].length) || 1;
+by.forEach(([m, rs]) => { const row = el('div', 'hrow cx-click'); row.addEventListener('click', () => { sel = sel === m ? null : m; draw(); }); const st = el('div', 'stk'); st.style.width = (rs.length / mx * 100) + '%';
+LV.forEach(([l, c]) => { const n = rs.filter((r) => r.nivel === l).length; if (!n) return; const s = el('div'); s.style.cssText = `flex:${n};background:${c}`; s.title = l + ': ' + n; st.append(s); });
+const w = el('div'); w.append(st); const lab = el('span', 'lab', m); lab.title = m; const cost = d3.sum(rs, (r) => r.retribucion_anual || 0); row.append(lab, w, el('span', 'val', rs.length + ' · ' + eurC(cost) + '/año')); box.append(row);
+if (sel === m) { const l = el('div', 'cx-list'); l.style.gridColumn = '1/-1'; rs.sort((a, b) => LV.findIndex((x) => x[0] === a.nivel) - LV.findIndex((x) => x[0] === b.nivel)).forEach((r) => { const d = el('div'); d.append(el('b', null, r.nombre || '—'), ' · ' + r.cargo + ' ', el('span', 'muted', r.retribucion_anual ? eurC(r.retribucion_anual) + '/año' : '')); l.append(d); }); const f = el('a', null, 'Fuente: informe de la Oficina de Conflictos de Intereses, 1.er semestre de 2026'); f.href = rs[0].fuente; f.target = '_blank'; f.rel = 'noopener'; l.append(f); box.append(l); } });
+const t = el('div', 'muted', 'Total: ' + A.data.length + ' altos cargos; sueldos legales sumados ' + eurC(d3.sum(A.data, (r) => r.retribucion_anual || 0)) + ' al año.'); box.append(t); }
+if (HH.status === 'ok' && M.status === 'ok') { const box = $('.ac-h'); box.replaceChildren(); const gp = window.obGobPartido(M.data); const pts = [];
+HH.data.forEach((r) => { if (r.total_altos_cargos != null) pts.push({f: r.fecha_referencia, n: r.total_altos_cargos, g: r.gobierno, src: r.fuente}); Object.entries((() => { let s = r.serie_adicional; if (typeof s === 'string') { try { s = JSON.parse(s); } catch (e) { s = null; } } return s && typeof s === 'object' && !Array.isArray(s) ? s : {}; })()).forEach(([f, n]) => pts.push({f, n, g: r.gobierno, src: r.fuente})); });
+const seen = new Set(); for (let i = pts.length - 1; i >= 0; i--) { if (seen.has(pts[i].f)) pts.splice(i, 1); else seen.add(pts[i].f); } pts.sort((a, b) => a.f.localeCompare(b.f)); const W = Math.max(360, box.clientWidth || 800), H = 200, m = {l: 40, r: 10, t: 16, b: 26};
+const x = d3.scaleBand(pts.map((p) => p.f), [m.l, W - m.r]).padding(0.25), y = d3.scaleLinear([0, 900], [H - m.b, m.t]);
+const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Altos cargos del Estado por fecha');
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((f) => f.slice(5, 7) + '/' + f.slice(2, 4))).call((g) => g.select('.domain').remove()).selectAll('text').style('font-size', '11px');
+pts.forEach((p) => { const c = {PP: '#1D6FB8', PSOE: '#D9262E'}[gp[p.g]] || 'var(--cds-chart-muted)'; svg.append('rect').attr('x', x(p.f)).attr('width', x.bandwidth()).attr('y', y(p.n)).attr('height', y(0) - y(p.n)).attr('fill', c).append('title').text(p.f + ': ' + p.n + ' altos cargos');
+svg.append('text').attr('x', x(p.f) + x.bandwidth() / 2).attr('y', y(p.n) - 3).attr('text-anchor', 'middle').attr('fill', 'currentColor').style('font-size', '11px').text(p.n); }); }
+}
+dash.onData(draw);
+})();
+</script>
+<script>
+(() => {
+const root = document.querySelector('.ob'); const $ = (s) => root.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const eurC = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', notation: 'compact', maximumFractionDigits: 1}).format(v);
+const eur0 = (v) => v == null || isNaN(v) ? '—' : new Intl.NumberFormat('es-ES', {style: 'currency', currency: 'EUR', maximumFractionDigits: 0}).format(v);
+const PC = {PP: '#1D6FB8', PSOE: '#D9262E', PSC: '#D9262E', Vox: '#5FA300', PNV: '#2E8540', CC: '#E6C200', PRC: '#9BBF2A', UPN: '#2E5AAC', 'EH Bildu': '#2BA84A', Geroa: '#7A9E3B', 'Geroa Bai': '#7A9E3B', 'Contigo-Zurekin': '#6E3B8E', IU: '#B2163A', Sumar: '#E2266B', Podemos: '#6E3B8E', CpM: '#7B3F99', ASG: '#00838F', 'PSOE-IU': '#D9262E', 'Coalición Canaria': '#E6C200'};
+const arr = (v) => window.obArr ? window.obArr(v) : (Array.isArray(v) ? v : []);
+const short = (p) => /PNV/.test(p || '') ? 'PNV' : /^PSE|PSdeG|PSIB/.test(p || '') ? 'PSOE' : /^IU/.test(p || '') ? 'IU' : p;
+const pb = (p) => { const s = short(p); const b = el('span', 'badge', s || '—'); b.title = p || ''; b.style.background = PC[s] || (s === 'AHI' ? '#2C8C99' : 'var(--cds-chart-muted)'); return b; };
+const POB = {'Andalucía': 8.63, 'Aragón': 1.36, 'Asturias': 1.01, 'Illes Balears': 1.24, 'Canarias': 2.25, 'Cantabria': 0.59, 'Castilla y León': 2.39, 'Castilla-La Mancha': 2.11, 'Cataluña': 8.12, 'Comunitat Valenciana': 5.32, 'Extremadura': 1.05, 'Galicia': 2.71, 'La Rioja': 0.32, 'Comunidad de Madrid': 7.06, 'Región de Murcia': 1.57, 'Navarra': 0.68, 'País Vasco': 2.23, 'Ceuta': 0.083, 'Melilla': 0.086};
+const pobOf = (c) => { const k = Object.keys(POB).find((x) => c.includes(x) || x.includes(c) || (c.includes('Madrid') && x.includes('Madrid')) || (c.includes('Murcia') && x.includes('Murcia')) || (/Balear/.test(c) && /Balear/.test(x)) || (/Vasco|Euskadi/.test(c) && /Vasco/.test(x)) || (/Valencia/.test(c) && /Valencia/.test(x))); return k ? POB[k] * 1e6 : null; };
+let sel = null;
+function draw() { if (!window.obOn('comparativa')) return;
+const R = dash.data('ccaa_resumen'), C = dash.data('ccaa_consejeros'), P = dash.data('ccaa_patrimonio'); if (R.status !== 'ok') return;
+const box = $('.cc-t'); const tb = el('table'); const th = el('tr'); ['Comunidad', 'Gobierno', 'Presidencia', 'Consejerías', 'Presupuesto', '€ por habitante', 'Sueldo presidencia', 'Declara (depósitos · deudas)'].forEach((h, i) => { const c = el('th', i > 2 ? 'n' : null, h); th.append(c); }); tb.append(th);
+const pres = (c) => C.status === 'ok' ? C.data.find((x) => x.ccaa === c && (x.presidente === true || x.presidente === 'true')) : null;
+const rows = [...R.data].map((r) => ({r, ph: r.presupuesto_anual_eur && pobOf(r.ccaa) ? r.presupuesto_anual_eur / pobOf(r.ccaa) : null})); const mph = d3.max(rows, (x) => x.ph) || 1;
+rows.sort((a, b) => (b.ph || 0) - (a.ph || 0)).forEach(({r, ph}) => { const tr = el('tr', 'cx-click'); tr.addEventListener('click', () => { sel = sel === r.ccaa ? null : r.ccaa; draw(); });
+const g = el('td'); arr(r.partidos_gobierno).forEach((p) => { g.append(pb(p), ' '); }); const p = pres(r.ccaa); const pa = P.status === 'ok' ? P.data.find((x) => x.ccaa === r.ccaa) : null;
+const bar = el('td', 'n'); const w = el('div'); w.style.cssText = 'display:flex;gap:6px;align-items:center;justify-content:flex-end'; const tr2 = el('div', 'stk'); tr2.style.cssText = `width:${ph ? ph / mph * 90 : 0}px;background:${PC[r.partido_presidente] || 'var(--cds-chart-muted)'}`; w.append(tr2, el('span', null, ph ? eur0(ph) : '—')); bar.append(w);
+const pr = r.anio_presupuesto && r.anio_presupuesto < 2026 ? ' P' + String(r.anio_presupuesto).slice(2) : '';
+const dec = pa && (pa.depositos_eur != null || pa.pasivo_eur != null) ? eurC(pa.depositos_eur) + ' · ' + eurC(pa.pasivo_eur) + (pa.anio && pa.anio < 2024 ? ' (' + pa.anio + ')' : '') : 'no localizada';
+[el('td', null, r.ccaa), g, el('td', null, r.presidente), el('td', 'n', String(r.n_consejerias ?? '—')), el('td', 'n', eurC(r.presupuesto_anual_eur) + pr), bar, el('td', 'n', p && p.retribucion_anual_eur ? eur0(p.retribucion_anual_eur) : '—'), el('td', 'n', dec)].forEach((c) => tr.append(c)); tr.title = r.nota || ''; tb.append(tr); });
+box.replaceChildren(tb);
+const d = $('.cc-d'); d.replaceChildren(); if (sel && C.status === 'ok') { const c = el('div', 'card'); c.style.background = 'var(--color-bg)'; c.append(el('b', null, 'Gobierno de ' + sel)); const l = el('div', 'cx-list'); l.style.maxHeight = 'none';
+C.data.filter((x) => x.ccaa === sel).forEach((x) => { const r = el('div'); r.style.cssText = 'display:flex;gap:6px;align-items:baseline;flex-wrap:wrap'; r.append(pb(x.partido || x.cuota), el('span', null, x.nombre), el('span', 'muted', x.cargo + (x.retribucion_anual_eur ? ' · ' + eur0(x.retribucion_anual_eur) + '/año' : '') + (x.partido ? '' : ' · afiliación sin confirmar'))); l.append(r); });
+const pa = P.status === 'ok' ? P.data.find((x) => x.ccaa === sel) : null; if (pa && pa.nota) l.append(el('div', 'muted', 'Declaración de bienes: ' + pa.nota));
+c.append(l); d.append(c); }
+}
+dash.onData(draw);
+})();
+</script>
+<footer class="ob-pie">Observatorio del Gobierno · Datos recopilados de fuentes públicas (BOE, Congreso, CGPJ, INE, Ministerio del Interior, Plataforma de Contratación, prensa contrastada…); cada dato enlaza a su fuente. Las deducciones están marcadas y desactivadas por defecto. Si ves un error, abre una incidencia en el repositorio.</footer>
+</body>
+</html>

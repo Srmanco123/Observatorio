@@ -4,7 +4,7 @@ const $ = (s) => root.querySelector(s);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 // Secciones y subpáginas. items: '!sel' = elemento tal cual; '.x' o '#x' = su tarjeta (.card) más cercana.
 const S = [
- {id: 'inicio', t: 'Inicio', subs: [{id: 'resumen', t: 'Resumen', needs: ['portada'], items: ['!.pt-kpis', '.pt-tl', '#pt-red'], lead: 'Treinta años de poder en España: cifras clave, la cronología de casos y gobiernos y un explorador para seguir cualquier hilo.'}]},
+ {id: 'inicio', t: 'Inicio', subs: [{id: 'resumen', t: 'Resumen', needs: ['portada'], items: ['!.pt-kpis', '.pt-tl', '.pt-gdin', '.pt-gimp', '.pt-gind', '#pt-red'], lead: 'Treinta años de poder en España: cifras clave, la cronología de casos y gobiernos y un explorador para seguir cualquier hilo.'}]},
  {id: 'poder', t: 'Poder', subs: [
   {id: 'gobierno', t: 'Gobiernos', needs: ['gobierno', 'comparativa'], items: ['!#linea-temporal', '!#indicadores', '#organigrama', '#reparto-partidos', '#cambios', '#cmp-linea', '#cmp-poder']},
   {id: 'congreso', t: 'Congreso', needs: ['congreso'], items: ['#congreso-grupos', '#congreso-tabla']},

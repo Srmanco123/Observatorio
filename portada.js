@@ -136,6 +136,55 @@ q.addEventListener('input', search);
 function nav() { dedBtn.setAttribute('aria-pressed', String(ded())); dedBtn.textContent = 'Deducciones: ' + (ded() ? 'sí' : 'no'); $('.pt-ded-warn').hidden = !ded(); const t = curTab(); if (SUB.includes(t)) lastSub = t; const sub = SUB.includes(t);
 root.querySelectorAll('.topnav button[data-top]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.top === (sub ? 'explorar' : t))));
 }
+const SIT = (i, k) => { const t = String(i.situacion || '').toLowerCase(); if (/no imputado|no lleg/.test(t)) return null;
+if (/absuelt|archiv|sobrese|anulad|amnist/.test(t)) return 'Absuelto o archivado'; if (/condena|conformidad|pact|inhabilit|multa/.test(t)) return 'Condenado';
+if (/investig|acusad|procesad/.test(t)) return 'Investigado o acusado'; const e = window.obEst ? window.obEst(k.estado) : ''; return e === 'firme' || e === 'nofirme' ? 'Condenado' : e === 'limpio' ? 'Absuelto o archivado' : 'Investigado o acusado'; };
+const SITC = {'Condenado': '#B3261E', 'Investigado o acusado': '#E0A100', 'Absuelto o archivado': '#8A8F98'};
+const nPer = (i) => { if (i.nombre) return 1; const m = String(i.papel || '').match(/(\d+)/); return m ? Math.min(+m[1], 200) : 1; };
+const yrOf = (k) => Math.max(1996, Math.min(2026, Math.floor(Number(k.anio_hechos_ini || k.anio_inicio))));
+const moneyS = (k) => k.dinero_origen === 'sentencia' ? money(k) : null;
+function stackChart(box, legBox, rows, keys, cols, fmt, label, onKey) {
+box.replaceChildren(); const W = Math.max(320, box.clientWidth || 700), H = 230, m = {l: 52, r: 8, t: 10, b: 22}; const yrs = d3.range(1996, 2027);
+const data = yrs.map((y) => { const o = {y}; keys.forEach((kk) => { o[kk] = (rows.get(y) || new Map()).get(kk) || 0; }); return o; });
+const st = d3.stack().keys(keys)(data); const x = d3.scaleBand(yrs, [m.l, W - m.r]).padding(0.18); const y = d3.scaleLinear([0, d3.max(st.at(-1) || [], (d) => d[1]) || 1], [H - m.b, m.t]).nice();
+const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label);
+svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt).tickSize(-(W - m.l - m.r))).call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--color-border-line)').attr('stroke-opacity', 0.6); g.selectAll('text').style('font-size', '11px'); });
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(yrs.filter((v) => v % 4 === 0)).tickSizeOuter(0)).selectAll('text').style('font-size', '11px');
+st.forEach((s) => { const g = svg.append('g').attr('fill', cols(s.key)); if (onKey) g.style('cursor', 'pointer').on('click', () => onKey(s.key));
+g.selectAll('rect').data(s.filter((d) => d[1] > d[0])).join('rect').attr('x', (d) => x(d.data.y)).attr('width', x.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => Math.max(0.5, y(d[0]) - y(d[1])))
+.append('title').text((d) => d.data.y + ' · ' + s.key + ': ' + fmt(d[1] - d[0])); });
+legBox.replaceChildren(); keys.forEach((kk) => { const sp = el('span', onKey ? 'cx-click' : ''); const i = el('i', 'sw'); i.style.background = cols(kk); sp.append(i, kk); if (onKey) sp.addEventListener('click', () => onKey(kk)); legBox.append(sp); }); }
+function tlExtra(K) {
+const eurF = (v) => eurC(v);
+// 1. Dinero de sentencia por año y partido
+const md = new Map(), tot = new Map(); K.forEach((k) => { const v = moneyS(k); if (!v) return; const y = yrOf(k), p = pN(k) || 'Sin partido'; if (!md.has(y)) md.set(y, new Map()); md.get(y).set(p, (md.get(y).get(p) || 0) + v); tot.set(p, (tot.get(p) || 0) + v); });
+const pk = [...tot].sort((a, b) => b[1] - a[1]).map((d) => d[0]);
+const nS = K.filter((k) => moneyS(k)).length;
+stackChart($('.pt-gdin'), $('.pt-gdin-leg'), md, pk, pcol, eurF, 'Dinero fijado en sentencia por año y partido', (p) => PC[p] && open('partido', p));
+$('.pt-gdin-n').textContent = nS + ' de ' + K.length + ' casos tienen una cifra fijada en sentencia; el resto no suma. Total: ' + eurF(d3.sum(tot.values())) + '.';
+// 2. Personas por año y situación
+const pd = new Map(), per = new Map(), cum = new Map(); let nT = 0;
+K.forEach((k) => { const y = yrOf(k), p = pN(k) || 'Sin partido'; let n = 0; arr(k.implicados).forEach((i) => { const s = SIT(i, k); if (!s) return; const c = nPer(i); n += c; if (!pd.has(y)) pd.set(y, new Map()); pd.get(y).set(s, (pd.get(y).get(s) || 0) + c); });
+nT += n; if (!per.has(p)) per.set(p, new Map()); per.get(p).set(y, (per.get(p).get(y) || 0) + n); });
+const sk = Object.keys(SITC); stackChart($('.pt-gimp'), $('.pt-gimp-leg'), pd, sk, (s) => SITC[s], d3.format(',d'), 'Personas implicadas por año y situación');
+$('.pt-gimp-n').textContent = nT + ' personas en total. Cuando la fuente da solo un grupo («29 condenados…»), se cuenta ese número.';
+// 3. Índice acumulado €/persona por partido
+const box = $('.pt-gind'); box.replaceChildren(); const W = Math.max(320, box.clientWidth || 700), H = 250, m = {l: 58, r: 70, t: 10, b: 22}; const yrs = d3.range(1996, 2027);
+const nFig = new Map(); K.forEach((k) => { if (moneyS(k)) nFig.set(pN(k), (nFig.get(pN(k)) || 0) + 1); });
+const series = pk.filter((p) => !GENP.test(p) && p !== 'Sin partido' && (nFig.get(p) || 0) >= 2).map((p) => { let cm = 0, cp = 0; const pts = []; yrs.forEach((y) => { cm += (md.get(y) || new Map()).get(p) || 0; cp += (per.get(p) || new Map()).get(y) || 0; if (cp > 0 && cm > 0) { const v = cm / cp; const pv = pts.at(-1); if (!pv || Math.abs(pv.v - v) > 1e-6) pts.push({y, v, cm, cp}); } }); return {p, pts}; }).filter((s) => s.pts.length);
+const x = d3.scaleLinear([1996, 2026], [m.l, W - m.r]); const yv = d3.scaleLog([Math.max(1000, d3.min(series, (s) => d3.min(s.pts, (d) => d.v)) || 1000), d3.max(series, (s) => d3.max(s.pts, (d) => d.v)) || 1e6], [H - m.b, m.t]).nice();
+const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Dinero de sentencia por persona implicada, acumulado, por partido');
+svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(yv).tickValues([1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9].filter((v) => v >= yv.domain()[0] && v <= yv.domain()[1])).tickFormat((v) => eurF(v)).tickSize(-(W - m.l - m.r))).call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--color-border-line)').attr('stroke-opacity', 0.6); g.selectAll('text').style('font-size', '11px'); });
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat(d3.format('d')).ticks(Math.min(8, W / 70))).selectAll('text').style('font-size', '11px');
+const line = d3.line().x((d) => x(d.y)).y((d) => yv(Math.max(yv.domain()[0], d.v))).curve(d3.curveStepAfter);
+series.forEach((s) => { const g = svg.append('g').style('cursor', PC[s.p] ? 'pointer' : null).on('click', () => PC[s.p] && open('partido', s.p));
+const ext = [...s.pts, {...s.pts.at(-1), y: 2026}];
+g.append('path').attr('d', line(ext)).attr('fill', 'none').attr('stroke', pcol(s.p)).attr('stroke-width', 2.2);
+g.selectAll('circle').data(s.pts).join('circle').attr('cx', (d) => x(d.y)).attr('cy', (d) => yv(Math.max(yv.domain()[0], d.v))).attr('r', 2.6).attr('fill', pcol(s.p)).append('title').text((d) => s.p + ' · ' + d.y + ': ' + eurF(d.v) + ' por persona (' + eurF(d.cm) + ' ÷ ' + d.cp + ' personas, acumulado)');
+const last = s.pts.at(-1); g.append('text').attr('x', W - m.r + 4).attr('y', yv(Math.max(yv.domain()[0], last.v)) + 4).attr('fill', pcol(s.p)).style('font-size', '11px').text(s.p); });
+const otros = pk.filter((p) => !GENP.test(p) && p !== 'Sin partido' && (nFig.get(p) || 0) === 1); $('.pt-gind-n').textContent = otros.length ? 'Solo partidos con al menos dos casos con cifra en sentencia; con uno solo (sin línea): ' + otros.join(', ') + '.' : '';
+const lg = $('.pt-gind-leg'); lg.replaceChildren(); series.forEach((s) => { const sp = el('span', 'cx-click'); const i = el('i', 'sw'); i.style.background = pcol(s.p); const l = s.pts.at(-1); sp.append(i, s.p + ' ' + eurF(l.v) + '/persona'); sp.addEventListener('click', () => PC[s.p] && open('partido', s.p)); lg.append(sp); });
+}
 function timeline(K, G, M) {
 const box = $('.pt-tl'); box.replaceChildren(); const W = Math.max(320, box.clientWidth || 700), H = 230, m = {l: 8, r: 8, t: 22, b: 22};
 const x = d3.scaleLinear([1996, 2027], [m.l, W - m.r]);
@@ -324,7 +373,7 @@ return o; }
 const EXPANDABLE = new Set(['politico', 'partido', 'gobierno', 'persona', 'caso', 'medio', 'fundacion', 'empresa', 'migracion', 'inst']); const FICHA = new Set(['partido', 'gobierno', 'persona', 'caso', 'medio']);
 function explorador() { const X = exData(); if (!X.K.length || !X.G.length) return; if (!exPath.length) exPath = [{tipo: 'inicio', id: 'inicio'}];
 const wrap = $('.ex-wrap'); if (!wrap.querySelector('.nn-cols')) { wrap.replaceChildren(); const sty = el('style'); sty.textContent = `.ob .ex-wrap{position:relative;height:560px;overflow-x:auto;overflow-y:hidden;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg)}
-.ob .nn-cols{position:relative;display:flex;gap:110px;height:100%;padding:0 12px;width:max-content;min-width:100%}
+.ob .nn-cols{position:relative;display:flex;gap:110px;height:100%;padding:0 12px;width:max-content;min-width:100%;box-sizing:border-box}
 .ob .nn-svg{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
 .ob .nn-col{width:300px;flex:none;display:flex;flex-direction:column;height:100%;padding:10px 0;position:relative;z-index:1}
 .ob .nn-hd{border-bottom:1px solid var(--color-border-line);padding-bottom:6px;margin-bottom:4px}
@@ -434,6 +483,7 @@ add('Dinero en los casos', eurC(d3.sum(K, (k) => money(k) || 0)), 'según senten
 add('Años de cárcel impuestos', num(d3.sum(K, (k) => Number(k.anios_prision_total) || 0)), num(d3.sum(K, (k) => Number(k.n_condenados) || 0)) + ' condenados con cifra');
 if (B && ME) add('Falsedades probadas en medios', num(B.length), 'en ' + new Set(B.map((b) => b.medio)).size + ' de ' + ME.length + ' medios', () => window.obGoLegacy('fuentes'));
 if (G && M) timeline(K, G, M);
+tlExtra(K);
 const by = d3.rollups(K.filter((k) => PC[pN(k)]), (rs) => ({d: d3.sum(rs, (r) => money(r) || 0), a: d3.sum(rs, (r) => Number(r.anios_prision_total) || Number(r.anios_prision_principal) || 0), both: rs.filter((r) => money(r) > 0 && (Number(r.anios_prision_total) || Number(r.anios_prision_principal)) > 0)}), pN).filter(([, v]) => v.d > 0 || v.a > 0).sort((a, b) => b[1].d - a[1].d);
 const md = d3.max(by, (b) => b[1].d) || 1, ma = d3.max(by, (b) => b[1].a) || 1; const box = $('.pt-din'); box.replaceChildren();
 const hd = el('div', 'hrow muted'); hd.style.gridTemplateColumns = '4.5rem 1fr 1fr 5.5rem'; hd.append(el('span'), el('span', null, 'Dinero'), el('span', null, 'Años de cárcel'), el('span', null, '€ por año')); box.append(hd);

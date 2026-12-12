@@ -211,6 +211,24 @@ svg text{fill:currentColor}
 <div class="pt-tl chart" data-source="casos"></div>
 <div class="sleg pt-tl-leg"></div>
 </div>
+<div class="card" data-idx="Dinero por año">
+<h2>Dinero defraudado por año</h2>
+<span class="muted">Dinero que fija una sentencia (comisiones, dinero desviado, fraude fiscal, indemnizaciones…), sumado por el primer año de los hechos y apilado por partido. No incluye cifras de prensa ni de la acusación. <span class="pt-gdin-n"></span></span>
+<div class="pt-gdin chart" data-source="casos"></div>
+<div class="sleg pt-gdin-leg"></div>
+</div>
+<div class="card" data-idx="Personas por año">
+<h2>Personas implicadas por año</h2>
+<span class="muted">Todos los implicados de cada caso, por el primer año de los hechos y apilados según cómo está su situación hoy. <span class="pt-gimp-n"></span></span>
+<div class="pt-gimp chart" data-source="casos"></div>
+<div class="sleg pt-gimp-leg"></div>
+</div>
+<div class="card" data-idx="Dinero por persona">
+<h2>Dinero por persona implicada, por partido</h2>
+<span class="muted">Índice acumulado: todo el dinero fijado en sentencia hasta ese año, dividido entre todas las personas implicadas en casos del partido hasta ese año. Escala logarítmica, una línea por partido sin apilar. Pulsa una línea para abrir la ficha del partido. Cada punto marca un año en que el índice cambia. <span class="pt-gind-n"></span></span>
+<div class="pt-gind chart" data-source="casos"></div>
+<div class="sleg pt-gind-leg"></div>
+</div>
 <div class="card" id="pt-red" data-idx="Explorador de conexiones">
 <h2>Explorador de conexiones</h2>
 <span class="muted">Funciona como una red por capas: pulsa un nodo y a su derecha se abre una capa nueva con todo lo que conecta con él, y así sucesivamente. Cada capa tiene su buscador, sus grupos se pliegan y van ordenados por importancia (más dinero o más casos primero). «Ficha» abre todos los datos; la ruta de arriba sirve para volver. Solo se une lo que tiene un dato documentado detrás.</span>

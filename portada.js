@@ -144,16 +144,27 @@ const nPer = (i) => { if (i.nombre) return 1; const m = String(i.papel || '').ma
 const yrOf = (k) => Math.max(1996, Math.min(2026, Math.floor(Number(k.anio_hechos_ini || k.anio_inicio))));
 const moneyS = (k) => k.dinero_origen === 'sentencia' ? money(k) : null;
 function stackChart(box, legBox, rows, keys, cols, fmt, label, onKey) {
-box.replaceChildren(); const W = Math.max(320, box.clientWidth || 700), H = 230, m = {l: 52, r: 8, t: 10, b: 22}; const yrs = d3.range(1996, 2027);
-const data = yrs.map((y) => { const o = {y}; keys.forEach((kk) => { o[kk] = (rows.get(y) || new Map()).get(kk) || 0; }); return o; });
-const st = d3.stack().keys(keys)(data); const x = d3.scaleBand(yrs, [m.l, W - m.r]).padding(0.18); const y = d3.scaleLinear([0, d3.max(st.at(-1) || [], (d) => d[1]) || 1], [H - m.b, m.t]).nice();
-const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label);
+box.replaceChildren(); const W = Math.max(320, box.clientWidth || 700), H = 240, m = {l: 52, r: 8, t: 10, b: 22}; const yrs = d3.range(1996, 2027);
+const run = {}; keys.forEach((kk) => { run[kk] = 0; });
+const data = yrs.map((y) => { const o = {y}; keys.forEach((kk) => { run[kk] += (rows.get(y) || new Map()).get(kk) || 0; o[kk] = run[kk]; }); return o; });
+const st = d3.stack().keys(keys)(data); const x = d3.scaleLinear([1996, 2026], [m.l, W - m.r]); const y = d3.scaleLinear([0, d3.max(st.at(-1) || [], (d) => d[1]) || 1], [H - m.b, m.t]).nice();
+const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label + ' (acumulado)');
 svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(fmt).tickSize(-(W - m.l - m.r))).call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--color-border-line)').attr('stroke-opacity', 0.6); g.selectAll('text').style('font-size', '11px'); });
-svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(yrs.filter((v) => v % 4 === 0)).tickSizeOuter(0)).selectAll('text').style('font-size', '11px');
-st.forEach((s) => { const g = svg.append('g').attr('fill', cols(s.key)); if (onKey) g.style('cursor', 'pointer').on('click', () => onKey(s.key));
-g.selectAll('rect').data(s.filter((d) => d[1] > d[0])).join('rect').attr('x', (d) => x(d.data.y)).attr('width', x.bandwidth()).attr('y', (d) => y(d[1])).attr('height', (d) => Math.max(0.5, y(d[0]) - y(d[1])))
-.append('title').text((d) => d.data.y + ' · ' + s.key + ': ' + fmt(d[1] - d[0])); });
-legBox.replaceChildren(); keys.forEach((kk) => { const sp = el('span', onKey ? 'cx-click' : ''); const i = el('i', 'sw'); i.style.background = cols(kk); sp.append(i, kk); if (onKey) sp.addEventListener('click', () => onKey(kk)); legBox.append(sp); }); }
+svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat(d3.format('d')).ticks(Math.min(8, W / 70)).tickSizeOuter(0)).selectAll('text').style('font-size', '11px');
+const area = d3.area().x((d) => x(d.data.y)).y0((d) => y(d[0])).y1((d) => y(d[1])).curve(d3.curveMonotoneX);
+st.forEach((s) => { const g = svg.append('path').attr('d', area(s)).attr('fill', cols(s.key)).attr('fill-opacity', 0.85).attr('stroke', 'var(--color-bg)').attr('stroke-width', 0.6);
+if (onKey) g.style('cursor', 'pointer').on('click', () => onKey(s.key)); g.append('title').text(s.key + ': ' + fmt(s.at(-1)[1] - s.at(-1)[0]) + ' acumulado en 2026'); });
+const tot = data.at(-1); const T = d3.sum(keys, (kk) => tot[kk]);
+const vl = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).attr('stroke', 'var(--color-fg)').attr('stroke-opacity', 0.5).style('display', 'none');
+const info = el('div', 'muted'); info.style.cssText = 'font-size:var(--cds-font-size-caption);min-height:1.4em';
+const show = (o) => { info.replaceChildren(); const b = el('b', '', o.y + ': ' + fmt(d3.sum(keys, (kk) => o[kk])) + ' acumulado'); info.append(b); keys.filter((kk) => o[kk] > 0).sort((p, q) => o[q] - o[p]).slice(0, 6).forEach((kk) => { const sp = el('span'); sp.style.marginLeft = '10px'; const i = el('i', 'sw'); i.style.background = cols(kk); sp.append(i, ' ' + kk + ' ' + fmt(o[kk])); info.append(sp); }); };
+show(tot);
+svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+.on('pointermove', (ev) => { const yr = Math.max(1996, Math.min(2026, Math.round(x.invert(d3.pointer(ev)[0])))); const o = data[yr - 1996]; vl.style('display', null).attr('x1', x(yr)).attr('x2', x(yr)); show(o); })
+.on('pointerleave', () => { vl.style('display', 'none'); show(tot); })
+.on('click', (ev) => { if (!onKey) return; const yr = Math.max(1996, Math.min(2026, Math.round(x.invert(d3.pointer(ev)[0])))); const yy = y.invert(d3.pointer(ev)[1]); const s = st.find((ss) => ss[yr - 1996][0] <= yy && yy <= ss[yr - 1996][1]); if (s) onKey(s.key); });
+box.append(info);
+legBox.replaceChildren(); keys.forEach((kk) => { const sp = el('span', onKey ? 'cx-click' : ''); const i = el('i', 'sw'); i.style.background = cols(kk); sp.append(i, kk + ' ' + fmt(tot[kk])); if (onKey) sp.addEventListener('click', () => onKey(kk)); legBox.append(sp); }); }
 function tlExtra(K) {
 const eurF = (v) => eurC(v);
 // 1. Dinero de sentencia por año y partido

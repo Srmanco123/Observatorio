@@ -485,7 +485,7 @@ svg text{fill:currentColor}
 </section>
 <section class="main">
 <div class="card" id="contratos-ministerio">
-<h2>Contratos del Estado por ministerio</h2>
+<h2>Contratos publicados del Estado, por ministerio</h2>
 <div class="seg cm-gob"></div>
 <div class="hb cm-bars" data-source="ministerio_tot"></div>
 <span class="muted">Ministerio según la dependencia del órgano que contrata; incluye sus organismos y empresas públicas. Para Rajoy I, Rajoy II y Sánchez I, la plataforma asigna los órganos a ministerios con nombres posteriores; aquí se agrupan con la estructura de Sánchez II. Aznar y Zapatero salen en gris porque la plataforma no tiene contratos de antes de 2012.</span>
@@ -1233,17 +1233,19 @@ annual($('.ca-chart'), GA.data.filter((r) => r.nivel === niv));
 }
 if (G.status === 'ok') {
 const gs = G.data.slice().sort((a, b) => a.orden - b.orden);
-const conDatos = new Set(MT.status === 'ok' ? MT.data.map((r) => r.gobierno) : []);
+const conDatos = new Set(MT.status === 'ok' ? MT.data.map((r) => r.gobierno).filter((g) => g !== 'rajoy1' && g !== 'rajoy2') : []);
+const COB = {sanchez1: 'la plataforma recoge ~68 %', sanchez2: 'datos completos', sanchez3: 'datos completos'};
 const AVISO = {rajoy1: 'Ojo: de 2012 a 2016 la plataforma de contratación solo recoge una pequeña parte de lo que se contrató (entre el 2 % y el 24 % del importe de un año normal). No sirve para comparar importes con otros gobiernos.', rajoy2: 'Ojo: en 2017 y 2018 la plataforma recoge entre el 30 % y el 48 % del importe de un año normal. Úsalo para ver a quién se contrataba, no para comparar totales.', sanchez1: 'En 2019 la plataforma ya recoge alrededor del 76 % del importe de un año normal.'};
-$('.cm-gob').replaceChildren(...gs.map((g) => { const b = el('button', null, g.nombre); b.type = 'button'; b.setAttribute('aria-pressed', String(g.gobierno === gob)); const ok = !MT.status || MT.status !== 'ok' || conDatos.has(g.gobierno); if (!ok) { b.disabled = true; b.style.opacity = '0.4'; b.style.cursor = 'not-allowed'; b.title = 'Sin datos: la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012'; } else b.addEventListener('click', () => dash.setParams({gob: g.gobierno})); return b; }));
+$('.cm-gob').replaceChildren(...gs.map((g) => { const b = el('button', null, g.nombre); b.type = 'button'; b.setAttribute('aria-pressed', String(g.gobierno === gob)); const ok = !MT.status || MT.status !== 'ok' || conDatos.has(g.gobierno); if (!ok) { b.disabled = true; b.style.opacity = '0.4'; b.style.cursor = 'not-allowed'; b.title = /^rajoy/.test(g.gobierno) ? 'Oculto: entre 2012 y 2018 la plataforma solo recoge entre el 2 % y el 48 % de lo contratado; no sirve para comparar' : 'Sin datos: la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012'; } else { if (COB[g.gobierno]) { const sm = el('small', null, ' · ' + COB[g.gobierno]); sm.style.opacity = '0.7'; b.append(sm); } b.addEventListener('click', () => dash.setParams({gob: g.gobierno})); } return b; }));
 const gn = (gs.find((g) => g.gobierno === gob) || {}).nombre;
 const sinDatos = MT.status === 'ok' && !conDatos.has(gob);
-$('.cm-sub').textContent = sinDatos ? 'No hay contratos por ministerio del Gobierno ' + gn + ': la plataforma de contratación del Estado empieza en 2012. Elige otro gobierno.' : 'Gobierno ' + gn + ', según la fecha de adjudicación.' + (AVISO[gob] ? ' ' + AVISO[gob] : '');
+$('.cm-sub').textContent = sinDatos ? 'No se muestran contratos por ministerio del Gobierno ' + gn + '.' : 'Gobierno ' + gn + ', según la fecha de adjudicación.' + (AVISO[gob] ? ' ' + AVISO[gob] : '');
 let av = $('.cm-aviso'); if (!av) { av = el('div', 'muted cm-aviso'); av.style.cssText = 'border-left:3px solid var(--color-warn);padding-left:8px;font-size:var(--cds-font-size-caption)'; $('.cm-bars').before(av); }
-av.textContent = sinDatos ? 'Sin datos para el Gobierno ' + gn + ': la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012. Elige Rajoy I o posterior.' : (AVISO[gob] || ''); av.hidden = !av.textContent;
+const NOTA = 'Son contratos publicados, no gasto: un contrato cuenta entero el año en que se adjudica aunque se pague en varios, y parte de la compra de defensa no pasa por la plataforma. Lo que gastó de verdad cada gobierno está en Presupuesto.';
+av.textContent = sinDatos ? (/^rajoy/.test(gob) ? 'Rajoy I y Rajoy II no se muestran: entre 2012 y 2018 la plataforma de contratación solo recoge entre el 2 % y el 48 % de lo que se contrató, y compararlo engaña.' : 'Sin datos para el Gobierno ' + gn + ': la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012.') + ' Elige Sánchez I o posterior. ' + NOTA : ((AVISO[gob] ? AVISO[gob] + ' ' : '') + NOTA); av.hidden = !av.textContent;
 }
 if (MT.status === 'ok') {
-const rows = MT.data.filter((r) => r.gobierno === gob).sort((a, b) => b.total - a.total).slice(0, 15);
+const rows = MT.data.filter((r) => r.gobierno === gob && !/^rajoy/.test(gob)).sort((a, b) => b.total - a.total).slice(0, 15);
 const mx = d3.max(rows, (r) => r.total) || 1;
 $('.cm-bars').replaceChildren(...rows.map((r) => {
 const row = el('div', 'hrow');
@@ -1257,7 +1259,7 @@ return row;
 }));
 }
 if (TA.status === 'ok') {
-$('.tt tbody').replaceChildren(...TA.data.filter((r) => r.gobierno === gob).sort((a, b) => a.posicion - b.posicion).map((r) => {
+$('#contratos-top .tt tbody').replaceChildren(...TA.data.filter((r) => r.gobierno === gob && !/^rajoy/.test(gob)).sort((a, b) => a.posicion - b.posicion).map((r) => {
 const tr = el('tr'); tr.setAttribute('data-key', r.clave);
 tr.append(el('td', null, String(r.posicion)), el('td', null, r.adjudicatario), el('td', null, r.destino), el('td', 'n', eurC(r.importe)), el('td', 'n', num(r.contratos)));
 return tr;

@@ -488,7 +488,7 @@ svg text{fill:currentColor}
 <h2>Contratos del Estado por ministerio</h2>
 <div class="seg cm-gob"></div>
 <div class="hb cm-bars" data-source="ministerio_tot"></div>
-<span class="muted">Ministerio según la dependencia del órgano que contrata; incluye sus organismos y empresas públicas. Los nombres de ministerios antiguos aparecen tal como figuran en la plataforma de contratación.</span>
+<span class="muted">Ministerio según la dependencia del órgano que contrata; incluye sus organismos y empresas públicas. Para Rajoy I, Rajoy II y Sánchez I, la plataforma asigna los órganos a ministerios con nombres posteriores; aquí se agrupan con la estructura de Sánchez II. Aznar y Zapatero salen en gris porque la plataforma no tiene contratos de antes de 2012.</span>
 </div>
 <div class="card" id="contratos-top">
 <h2>Mayores adjudicatarios del Estado</h2>
@@ -1233,9 +1233,14 @@ annual($('.ca-chart'), GA.data.filter((r) => r.nivel === niv));
 }
 if (G.status === 'ok') {
 const gs = G.data.slice().sort((a, b) => a.orden - b.orden);
-$('.cm-gob').replaceChildren(...gs.map((g) => { const b = el('button', null, g.nombre); b.type = 'button'; b.setAttribute('aria-pressed', String(g.gobierno === gob)); b.addEventListener('click', () => dash.setParams({gob: g.gobierno})); return b; }));
+const conDatos = new Set(MT.status === 'ok' ? MT.data.map((r) => r.gobierno) : []);
+const AVISO = {rajoy1: 'Ojo: de 2012 a 2016 la plataforma de contratación solo recoge una pequeña parte de lo que se contrató (entre el 2 % y el 24 % del importe de un año normal). No sirve para comparar importes con otros gobiernos.', rajoy2: 'Ojo: en 2017 y 2018 la plataforma recoge entre el 30 % y el 48 % del importe de un año normal. Úsalo para ver a quién se contrataba, no para comparar totales.', sanchez1: 'En 2019 la plataforma ya recoge alrededor del 76 % del importe de un año normal.'};
+$('.cm-gob').replaceChildren(...gs.map((g) => { const b = el('button', null, g.nombre); b.type = 'button'; b.setAttribute('aria-pressed', String(g.gobierno === gob)); const ok = !MT.status || MT.status !== 'ok' || conDatos.has(g.gobierno); if (!ok) { b.disabled = true; b.style.opacity = '0.4'; b.style.cursor = 'not-allowed'; b.title = 'Sin datos: la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012'; } else b.addEventListener('click', () => dash.setParams({gob: g.gobierno})); return b; }));
 const gn = (gs.find((g) => g.gobierno === gob) || {}).nombre;
-$('.cm-sub').textContent = 'Gobierno ' + gn + ', según la fecha de adjudicación.';
+const sinDatos = MT.status === 'ok' && !conDatos.has(gob);
+$('.cm-sub').textContent = sinDatos ? 'No hay contratos por ministerio del Gobierno ' + gn + ': la plataforma de contratación del Estado empieza en 2012. Elige otro gobierno.' : 'Gobierno ' + gn + ', según la fecha de adjudicación.' + (AVISO[gob] ? ' ' + AVISO[gob] : '');
+let av = $('.cm-aviso'); if (!av) { av = el('div', 'muted cm-aviso'); av.style.cssText = 'border-left:3px solid var(--color-warn);padding-left:8px;font-size:var(--cds-font-size-caption)'; $('.cm-bars').before(av); }
+av.textContent = sinDatos ? 'Sin datos para el Gobierno ' + gn + ': la plataforma de contratación del Estado no publica contratos por ministerio antes de 2012. Elige Rajoy I o posterior.' : (AVISO[gob] || ''); av.hidden = !av.textContent;
 }
 if (MT.status === 'ok') {
 const rows = MT.data.filter((r) => r.gobierno === gob).sort((a, b) => b.total - a.total).slice(0, 15);

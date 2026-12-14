@@ -1336,11 +1336,12 @@ const kb = $('.kc tbody');
 root.querySelectorAll('.xc-niv button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.n === nivel)));
 if (K.status === 'error') { const t = el('tr'), d = el('td', 'muted', 'No se ha podido cargar la lista de casos.'); d.colSpan = 8; t.append(d); kb.replaceChildren(t); }
 else if (K.status === 'ok') {
-fill('.xf-cc', 'Todas las comunidades', [...new Set(K.data.map((r) => r.ccaa).filter(Boolean))].sort((x, y) => x.localeCompare(y, 'es')), fcc);
+{ const caP = window.obCA ? window.obCA() : null; if (caP !== window.__caK) { window.__caK = caP; fcc = caP || ''; } }
+fill('.xf-cc', 'Todas las comunidades', [...new Set(K.data.map((r) => window.obCaNorm ? window.obCaNorm(r.ccaa) : r.ccaa).filter((c) => c && !/ y /.test(c)))].sort((x, y) => x.localeCompare(y, 'es')), fcc);
 fill('.xf-pa', 'Todos los partidos', [...new Set(K.data.map((r) => r.partido))].sort(), fpa);
 fill('.xf-es', 'Cualquier situación', SIT, fes);
 const q = nn(fq);
-const rows = K.data.filter((r) => (!nivel || r.nivel === nivel) && (!fcc || r.ccaa === fcc) && (!fpa || r.partido === fpa) && (!fes || window.obGrupo(r.estado) === fes) && (!q || nn([r.caso, r.cargo_principal, r.resumen, r.ccaa, r.organo].join(' ')).includes(q))).sort((a, b) => String(b.fecha_estado).localeCompare(String(a.fecha_estado)));
+const rows = K.data.filter((r) => (!nivel || r.nivel === nivel) && (!fcc || (window.obCaNorm ? window.obCaNorm(r.ccaa) : r.ccaa) === fcc) && (!fpa || r.partido === fpa) && (!fes || window.obGrupo(r.estado) === fes) && (!q || nn([r.caso, r.cargo_principal, r.resumen, r.ccaa, r.organo].join(' ')).includes(q))).sort((a, b) => String(b.fecha_estado).localeCompare(String(a.fecha_estado)));
 $('.xc-n').textContent = num(rows.length) + ' de ' + num(K.data.length) + ' casos';
 kb.replaceChildren(...rows.map((r) => { const t = el('tr'); t.setAttribute('data-key', r.caso_id);
 const pt = el('td'), gen = ['Ninguno', 'Varios', 'Sin acreditar'].includes(r.partido), bd = el('span', 'badge', gen && r.partido_gobierno ? 'Gob. ' + r.partido_gobierno : r.partido === 'Ninguno' ? 'Sin partido' : r.partido); if (gen && !r.partido_gobierno) { bd.style.cssText = 'background:transparent;color:var(--color-fg-muted);border:1px dashed var(--color-border-line)'; } else bd.style.background = gen ? ({PP: '#1D6FB8', PSOE: '#D9262E', PRC: '#6F8F2F'})[r.partido_gobierno] || 'var(--cds-chart-muted)' : (/^#[0-9a-f]{6}$/i.test(r.color || '') ? r.color : 'var(--cds-chart-muted)'); if (gen) bd.title = (r.partido === 'Varios' ? 'Implicados de varios partidos' : r.partido === 'Ninguno' ? 'Implicados sin cargo de partido' : 'Partido no acreditado') + (r.partido_gobierno ? '; gobernaba la administración el ' + r.partido_gobierno : ''); pt.append(bd);
@@ -1815,9 +1816,10 @@ const short = (p) => /PNV/.test(p || '') ? 'PNV' : /^PSE|PSdeG|PSIB/.test(p || '
 const pb = (p) => { const s = short(p); const b = el('span', 'badge', s || '—'); b.title = p || ''; b.style.background = PC[s] || (s === 'AHI' ? '#2C8C99' : 'var(--cds-chart-muted)'); return b; };
 const POB = {'Andalucía': 8.63, 'Aragón': 1.36, 'Asturias': 1.01, 'Illes Balears': 1.24, 'Canarias': 2.25, 'Cantabria': 0.59, 'Castilla y León': 2.39, 'Castilla-La Mancha': 2.11, 'Cataluña': 8.12, 'Comunitat Valenciana': 5.32, 'Extremadura': 1.05, 'Galicia': 2.71, 'La Rioja': 0.32, 'Comunidad de Madrid': 7.06, 'Región de Murcia': 1.57, 'Navarra': 0.68, 'País Vasco': 2.23, 'Ceuta': 0.083, 'Melilla': 0.086};
 const pobOf = (c) => { const k = Object.keys(POB).find((x) => c.includes(x) || x.includes(c) || (c.includes('Madrid') && x.includes('Madrid')) || (c.includes('Murcia') && x.includes('Murcia')) || (/Balear/.test(c) && /Balear/.test(x)) || (/Vasco|Euskadi/.test(c) && /Vasco/.test(x)) || (/Valencia/.test(c) && /Valencia/.test(x))); return k ? POB[k] * 1e6 : null; };
-let sel = null;
+let sel = null, lastCA;
 function draw() { if (!window.obOn('comparativa')) return;
 const R = dash.data('ccaa_resumen'), C = dash.data('ccaa_consejeros'), P = dash.data('ccaa_patrimonio'); if (R.status !== 'ok') return;
+{ const caP = window.obCA ? window.obCA() : null; if (caP !== lastCA) { lastCA = caP; const m0 = caP ? R.data.find((r) => window.obCaNorm(r.ccaa) === caP) : null; sel = m0 ? m0.ccaa : null; } }
 const box = $('.cc-t'); const tb = el('table'); const th = el('tr'); ['Comunidad', 'Gobierno', 'Presidencia', 'Consejerías', 'Presupuesto', '€ por habitante', 'Sueldo presidencia', 'Declara (depósitos · deudas)'].forEach((h, i) => { const c = el('th', i > 2 ? 'n' : null, h); th.append(c); }); tb.append(th);
 const pres = (c) => C.status === 'ok' ? C.data.find((x) => x.ccaa === c && (x.presidente === true || x.presidente === 'true')) : null;
 const rows = [...R.data].map((r) => ({r, ph: r.presupuesto_anual_eur && pobOf(r.ccaa) ? r.presupuesto_anual_eur / pobOf(r.ccaa) : null})); const mph = d3.max(rows, (x) => x.ph) || 1;

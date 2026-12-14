@@ -1857,7 +1857,7 @@ const CPN = {'País Vasco': 'En Euskadi la declaración de bienes es obligatoria
 function drawPat() {
 const Q = dash.data('ccaa_patrimonio_consejeros'); const card = $('#ccaa-pat'); if (!card) return; if (Q.status !== 'ok') return;
 const cas = [...new Set(Q.data.map((x) => x.ccaa))];
-if (sel && cas.includes(sel)) pcCA = sel; if (!pcCA || !cas.includes(pcCA)) pcCA = cas[0];
+if (sel !== window.__pcSel) { window.__pcSel = sel; if (sel && cas.includes(sel)) pcCA = sel; } if (!pcCA || !cas.includes(pcCA)) pcCA = cas[0];
 const seg = card.querySelector('.cp-seg'); seg.replaceChildren(); const sl = el('select'); sl.setAttribute('aria-label', 'Comunidad');
 cas.forEach((c) => { const all = Q.data.filter((x) => x.ccaa === c); const o = el('option', null, c + ' · ' + all.filter((x) => x.comparable).length + '/' + all.length); o.value = c; if (c === pcCA) o.selected = true; sl.append(o); });
 sl.addEventListener('change', () => { pcCA = sl.value; pcOpen = null; drawPat(); }); seg.append(sl);

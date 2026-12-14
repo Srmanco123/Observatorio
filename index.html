@@ -643,6 +643,9 @@ svg text{fill:currentColor}
 <div class="flt"><div class="seg cp-seg"></div><div class="sleg"><span><i class="sw" style="background:#7F77DD"></i>Inmuebles (catastral)</span><span><i class="sw" style="background:#1D9E75"></i>Cuentas</span><span><i class="sw" style="background:#EF9F27"></i>Fondos, planes y valores</span><span><i class="sw" style="background:#D4537E"></i>Vehículos</span><span><i class="sw" style="background:repeating-linear-gradient(45deg,#878787 0 3px,transparent 3px 6px)"></i>Deudas</span></div></div>
 <div class="kpis cp-k"></div>
 <div class="cp-b" data-source="ccaa_patrimonio_consejeros"></div>
+<div class="area-h">Comparar: neto mediano declarado por gobierno</div>
+<span class="muted">Mediana del patrimonio neto (bienes menos deudas) de quienes tienen cifras completas, en cada gobierno autonómico y en el Gobierno de España (última declaración en el BOE de cada ministro y alto cargo recogido en esta web). Los criterios no son idénticos: el BOE incluye los seguros y no detalla vehículos, y varias comunidades solo dan totales o declaraciones antiguas. Úsalo como orden de magnitud, no como ranking exacto. Pulsa una comunidad para verla arriba.</span>
+<div class="hb cp-cmp" data-source="patrimonio"></div>
 <span class="muted cp-n"></span>
 </div>
 <div class="card" id="cmp-pat-nivel" data-embeddable>
@@ -1887,6 +1890,10 @@ grp('Declaración leída, pero sin cifras para calcular el neto', lei, (r, x) =>
 grp('Declaración localizada que no hemos podido leer', all.filter((x) => x.estado === 'sin_leer'), (r, x) => { const a = lnk(x, 'abrir la declaración ↗'); if (a) r.append(a); });
 grp('Sin declaración publicada o no localizada', all.filter((x) => x.estado === 'no_localizada'), (r, x) => { r.append(el('span', 'muted', x.nota || '')); });
 grp('Sin comprobar todavía', all.filter((x) => x.estado === 'sin_verificar'), (r, x) => { r.append(el('span', 'muted', 'El portal no respondió: que no salga no significa que no la haya publicado.')); });
+{ const PM = dash.data('patrimonio'); const cb = card.querySelector('.cp-cmp'); cb.replaceChildren(); const rows = cas.map((c) => { const v = Q.data.filter((x) => x.ccaa === c && x.comparable); return {c, n: v.length, m: v.length ? d3.median(v, (x) => x.neto_declarado_eur) : null}; }).filter((r) => r.n >= 3);
+if (PM.status === 'ok') { const last = d3.rollup(PM.data.filter((x) => x.neto != null && x.medida !== 'parcial'), (v) => v.sort((a, b) => b.anio - a.anio)[0], (x) => x.persona_id); const ns = [...last.values()].map((x) => x.neto); rows.push({c: 'Gobierno de España (BOE)', n: ns.length, m: d3.median(ns), es: true}); }
+rows.sort((a, b) => b.m - a.m); const mx = d3.max(rows, (r) => Math.abs(r.m)) || 1;
+rows.forEach((r) => { const row = el('div', 'hrow' + (r.es ? '' : ' cx-click')); const lab = el('div', 'lab', r.c.replace('Comunidad de ', '') + ' (' + r.n + ')'); if (r.c === pcCA || r.es) lab.style.fontWeight = '600'; const tr = el('div', 'track'); const b = el('div'); b.style.cssText = `width:${Math.max(0, r.m) / mx * 100}%;background:${r.es ? 'var(--color-fg)' : (r.c === pcCA ? '#7F77DD' : 'var(--cds-chart-muted,#999)')}`; tr.append(b); row.append(lab, tr, el('div', 'val', eurC(r.m))); if (!r.es) row.addEventListener('click', () => { pcCA = r.c; pcOpen = null; drawPat(); }); cb.append(row); }); }
 card.querySelector('.cp-n').replaceChildren('Andalucía, Madrid, Comunitat Valenciana, Navarra, Cantabria, Castilla y León, Castilla-La Mancha, Murcia, Canarias, Galicia, La Rioja y Extremadura se han leído en las webs oficiales; Cataluña, Baleares y Ceuta, en la prensa que reproduce la declaración (marcadas «prensa»). Si no hay declaración del cargo actual se usa la última publicada y se indica el año. Los seguros de vida y los avales se anotan pero no se suman. Consultado en diciembre de 2026.');
 }
 function patDet(x) {

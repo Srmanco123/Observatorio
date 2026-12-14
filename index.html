@@ -637,6 +637,14 @@ svg text{fill:currentColor}
 <div class="cc-d"></div>
 <span class="muted">Fuentes: webs oficiales y boletines de cada gobierno; retribuciones del informe ISPA 2025 (datos de 2024) del Ministerio para la Transformación Digital y de la Función Pública y, para Euskadi, BOPV de marzo de 2026; población aproximada a 1 de enero de 2025 (INE, redondeada a decenas de miles). Afiliación sin confirmar en algunos consejeros (Cantabria, Murcia, Castilla-La Mancha, Ceuta, Melilla): se indica el partido del gobierno.</span>
 </div>
+<div class="card org" id="ccaa-pat" data-embeddable style="grid-column:1/-1">
+<h2>Patrimonio declarado de los consejeros</h2>
+<span class="muted">Última declaración de bienes publicada de cada miembro del gobierno autonómico actual. De momento, Andalucía y Madrid. Cada barra suma lo que declaran tener: inmuebles a valor catastral (suele ser bastante menor que el de mercado), dinero en cuentas, fondos, planes y valores y, solo en Andalucía, vehículos con su valor. A la izquierda, las deudas. La cifra es el neto (bienes menos deudas): es un cálculo nuestro con lo declarado, no un dato que dé la declaración. Pulsa a una persona para ver partida a partida y abrir la declaración original.</span>
+<div class="flt"><div class="seg cp-seg"></div><div class="sleg"><span><i class="sw" style="background:#7F77DD"></i>Inmuebles (catastral)</span><span><i class="sw" style="background:#1D9E75"></i>Cuentas</span><span><i class="sw" style="background:#EF9F27"></i>Fondos, planes y valores</span><span><i class="sw" style="background:#D4537E"></i>Vehículos</span><span><i class="sw" style="background:repeating-linear-gradient(45deg,#878787 0 3px,transparent 3px 6px)"></i>Deudas</span></div></div>
+<div class="kpis cp-k"></div>
+<div class="cp-b" data-source="ccaa_patrimonio_consejeros"></div>
+<span class="muted cp-n"></span>
+</div>
 <div class="card" id="cmp-pat-nivel" data-embeddable>
 <h2>Poder adquisitivo declarado al llegar</h2>
 <span class="muted">Mediana del patrimonio neto (bienes menos deudas) en la primera declaración publicada de cada ministro.</span>
@@ -1834,6 +1842,53 @@ const d = $('.cc-d'); d.replaceChildren(); if (sel && C.status === 'ok') { const
 C.data.filter((x) => x.ccaa === sel).forEach((x) => { const r = el('div'); r.style.cssText = 'display:flex;gap:6px;align-items:baseline;flex-wrap:wrap'; r.append(pb(x.partido || x.cuota), el('span', null, x.nombre), el('span', 'muted', x.cargo + (x.retribucion_anual_eur ? ' · ' + eur0(x.retribucion_anual_eur) + '/año' : '') + (x.partido ? '' : ' · afiliación sin confirmar'))); l.append(r); });
 const pa = P.status === 'ok' ? P.data.find((x) => x.ccaa === sel) : null; if (pa && pa.nota) l.append(el('div', 'muted', 'Declaración de bienes: ' + pa.nota));
 c.append(l); d.append(c); }
+drawPat();
+}
+
+let pcCA = null, pcOpen = null;
+const CPC = {inm: '#7F77DD', dep: '#1D9E75', fin: '#EF9F27', veh: '#D4537E'};
+function drawPat() {
+const Q = dash.data('ccaa_patrimonio_consejeros'); const card = $('#ccaa-pat'); if (!card) return; if (Q.status !== 'ok') return;
+const cas = [...new Set(Q.data.map((x) => x.ccaa))];
+if (sel && cas.includes(sel)) pcCA = sel; if (!pcCA || !cas.includes(pcCA)) pcCA = cas[0];
+const seg = card.querySelector('.cp-seg'); seg.replaceChildren(); cas.forEach((c) => { const b = el('button', null, c.replace('Comunidad de ', '')); b.type = 'button'; b.setAttribute('aria-pressed', c === pcCA); b.addEventListener('click', () => { pcCA = c; pcOpen = null; drawPat(); }); seg.append(b); });
+const all = Q.data.filter((x) => x.ccaa === pcCA); const pub = all.filter((x) => x.publicada); const sin = all.filter((x) => !x.publicada);
+const med = d3.median(pub, (x) => x.neto_declarado_eur); const mx = d3.max(pub, (x) => x.neto_declarado_eur); const top = pub.find((x) => x.neto_declarado_eur === mx);
+const deu = d3.sum(pub, (x) => x.deudas_eur); const ninm = d3.sum(pub, (x) => x.inmuebles_n);
+const kp = card.querySelector('.cp-k'); kp.replaceChildren();
+[[pub.length + ' de ' + all.length, 'con declaración publicada'], [eurC(med), 'neto mediano declarado'], [eurC(mx), 'mayor neto: ' + (top ? top.nombre : '—')], [String(ninm), 'inmuebles declarados en total'], [eurC(deu), 'deudas sumadas']].forEach(([v, d]) => { const k = el('div', 'kpi'); k.append(el('div', 'v', v), el('div', 'd', d)); kp.append(k); });
+const box = card.querySelector('.cp-b'); box.replaceChildren();
+const rows = [...pub].sort((a, b) => b.neto_declarado_eur - a.neto_declarado_eur);
+const maxA = d3.max(rows, (x) => x.activos_declarados_eur) || 1, maxD = d3.max(rows, (x) => x.deudas_eur) || 0; const tot = maxA + maxD;
+const wrap = el('div', 'hb');
+rows.forEach((x) => {
+const r = el('div', 'hrow cx-click'); r.style.gridTemplateColumns = 'minmax(8rem,30%) 1fr auto';
+const lab = el('div', 'lab'); lab.append(pb(x.partido), ' ', el('span', null, x.nombre)); lab.title = x.cargo;
+const tr = el('div'); tr.style.cssText = 'display:flex;height:16px;align-items:stretch';
+const left = el('div'); left.style.cssText = `width:${maxD / tot * 100}%;display:flex;justify-content:flex-end`;
+if (x.deudas_eur) { const d = el('div'); d.style.cssText = `width:${x.deudas_eur / maxD * 100}%;background:repeating-linear-gradient(45deg,#878787 0 3px,transparent 3px 6px);border-radius:3px 0 0 3px`; d.title = 'Deudas: ' + eur0(x.deudas_eur); left.append(d); }
+const axis = el('div'); axis.style.cssText = 'width:1px;background:var(--color-fg-muted)';
+const right = el('div'); right.style.cssText = `width:${maxA / tot * 100}%;display:flex`;
+[['inm', x.inmuebles_catastral_eur, 'Inmuebles (catastral)'], ['dep', x.depositos_eur, 'Cuentas'], ['fin', x.financieros_eur, 'Fondos, planes y valores'], ['veh', x.vehiculos_eur, 'Vehículos']].forEach(([k, v, t]) => { if (!v) return; const s = el('div'); s.style.cssText = `width:${v / maxA * 100}%;background:${CPC[k]}`; s.title = t + ': ' + eur0(v); right.append(s); });
+tr.append(left, axis, right);
+const val = el('div', 'val', eurC(x.neto_declarado_eur)); if (x.neto_declarado_eur < 0) val.style.color = 'var(--color-bad)';
+r.append(lab, tr, val); r.addEventListener('click', () => { pcOpen = pcOpen === x.nombre ? null : x.nombre; drawPat(); }); wrap.append(r);
+if (pcOpen === x.nombre) wrap.append(patDet(x));
+});
+box.append(wrap);
+if (sin.length) { const s = el('div', 'muted'); s.style.marginTop = '8px'; s.append('Sin declaración localizada: ' + sin.map((x) => x.nombre + ' (' + (x.nota || '') + ')').join('; ') + ' '); box.append(s); }
+card.querySelector('.cp-n').replaceChildren((pcCA.includes('Madrid') ? 'Madrid publica la declaración en PDF junto con los rendimientos del trabajo del IRPF, pero no da el valor de los vehículos (solo cuántos). Varias son de 2023, cuando entraron en el gobierno anterior de Ayuso: es la última que hay publicada. ' : 'Andalucía publica las declaraciones en el Registro de Actividades, Bienes e Intereses de la Junta, con el valor de cada vehículo. Si la persona aún no ha presentado la de su cargo actual, se usa la última publicada (por ejemplo, de un cargo anterior) y se indica la fecha. Los seguros de vida y los avales se anotan pero no se suman. ') + 'Fuentes: Portal de Transparencia de la Comunidad de Madrid; Registro de la Junta de Andalucía. Consultado en diciembre de 2026.');
+}
+function patDet(x) {
+const c = el('div', 'card'); c.style.cssText = 'background:var(--color-bg);margin:4px 0 8px'; c.addEventListener('click', (e) => e.stopPropagation());
+const h = el('div'); h.style.cssText = 'display:flex;gap:6px;align-items:baseline;flex-wrap:wrap'; h.append(pb(x.partido), el('b', null, x.nombre), el('span', 'muted', x.cargo)); c.append(h);
+c.append(el('div', 'muted', 'Declaración del ' + x.fecha_declaracion.split('-').reverse().join('/') + (x.motivo ? ' · ' + x.motivo : '')));
+const g = el('div', 'fgrid'); [['Inmuebles', x.inmuebles_n + ' · ' + eur0(x.inmuebles_catastral_eur)], ['Cuentas', eur0(x.depositos_eur)], ['Fondos, planes y valores', eur0(x.financieros_eur)], ['Vehículos', x.vehiculos_n ? x.vehiculos_n + (x.vehiculos_eur != null ? ' · ' + eur0(x.vehiculos_eur) : ' (sin valor declarado)') : 'Ninguno'], ['Deudas', eur0(x.deudas_eur)], ['Neto (bienes − deudas)', eur0(x.neto_declarado_eur)]].concat(x.rend_trabajo_eur ? [['Rendimientos del trabajo (IRPF)', eur0(x.rend_trabajo_eur)]] : []).forEach(([k, v]) => { const d = el('div'); d.append(el('div', 'muted', k), el('div', 'v', v)); g.append(d); }); c.append(g);
+if (x.inmuebles && x.inmuebles.length) { const t = el('table'); const hr = el('tr'); ['Inmueble', 'Dónde', 'Valor catastral', 'Derecho'].forEach((k, i) => hr.append(el('th', i === 2 ? 'n' : null, k))); t.append(hr); x.inmuebles.forEach((i) => { const r = el('tr'); r.append(el('td', null, i.tipo), el('td', null, i.lugar || '—'), el('td', 'n', i.catastral_eur != null ? eur0(i.catastral_eur) : '—'), el('td', null, i.derecho || '')); t.append(r); }); c.append(t); }
+const fv = (x.financieros || []).map((f) => f.concepto + ' ' + eur0(f.eur)).concat((x.vehiculos || []).length ? ['Vehículos: ' + x.vehiculos.join(', ')] : []); if (fv.length) c.append(el('div', 'muted', fv.join(' · ')));
+if (x.nota) c.append(el('div', 'muted', x.nota));
+const a = el('a', null, 'Ver la declaración original ↗'); a.href = x.fuente; a.target = '_blank'; a.rel = 'noopener'; c.append(a);
+return c;
 }
 dash.onData(draw);
 })();

@@ -10,7 +10,7 @@ const S = [
   {id: 'congreso', t: 'Congreso', needs: ['congreso'], items: ['#congreso-grupos', '#congreso-tabla']},
   {id: 'elecciones', t: 'Elecciones', needs: ['portada', 'elec'], items: ['.sc-elec', '.pt-hemi']},
   {id: 'instituciones', t: 'Instituciones', needs: ['portada'], items: ['.pt-ins']},
-  {id: 'comunidades', t: 'Comunidades', needs: ['comparativa'], items: ['#ccaa-hoy', '#cmp-ccaa']},
+  {id: 'comunidades', t: 'Comunidades', needs: ['comparativa'], items: ['#ccaa-hoy', '#ccaa-pat', '#cmp-ccaa']},
   {id: 'partidos', t: 'Partidos y tránsfugas', needs: ['partidos'], items: ['.sc-gen', '.sc-tra']}]},
  {id: 'dinero', t: 'Dinero público', subs: [
   {id: 'presupuesto', t: 'Presupuesto', needs: ['comparativa', 'dinero', 'gastofun'], ca: true, items: ['.sc-gf', '.sc-gc', '#cmp-gasto', '#cmp-presupuesto', '#presupuesto-politicas', '#presupuesto-capitulos']},

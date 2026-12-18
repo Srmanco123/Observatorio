@@ -495,7 +495,7 @@ svg text{fill:currentColor}
 <section class="main">
 <div class="card" id="congreso-grupos">
 <h2>Por grupo parlamentario</h2>
-<span class="muted">Mediana de ahorro e inversiones declarados y media de inmuebles por diputado.</span>
+<span class="muted">Mediana de ahorro e inversiones declarados y media de inmuebles por diputado. Composición de la XV legislatura (2023-2026); el Congreso salido de las elecciones del 29/11/2026 todavía no está incorporado.</span>
 <div class="seg cg-sel"><button type="button" data-m="mediana_activos" aria-pressed="true">Ahorro e inversiones</button><button type="button" data-m="media_propiedades" aria-pressed="false">Inmuebles</button><button type="button" data-m="mediana_rentas" aria-pressed="false">Rentas</button></div>
 <div class="hb cg-bars" data-source="congreso_grupo"></div>
 </div>
@@ -535,6 +535,7 @@ svg text{fill:currentColor}
 <section class="main">
 <div class="card org" id="contratos-anual">
 <h2>Contratos adjudicados por año y destinatario</h2>
+<span class="muted">Todas las administraciones. La cifra del Estado sale algo distinta de la de las tarjetas por gobierno y por procedimiento porque aquellas reparten los importes compartidos entre lotes y adjudicatarios para no contarlos dos veces.</span>
 <div class="seg ca-sel" data-source="gasto_anual"></div>
 <div class="sleg ca-leg"></div>
 <div class="chart ca-chart" data-source="gasto_anual" style="min-height:240px"><div class="tip"></div></div>
@@ -544,6 +545,7 @@ svg text{fill:currentColor}
 <section class="main">
 <div class="card" id="contratos-ministerio">
 <h2>Contratos publicados del Estado, por ministerio</h2>
+<span class="muted">Los ministerios se agrupan con el nombre que tenían en 2020-2023 para poder comparar gobiernos. «Empresas privadas» incluye sociedades y uniones temporales de empresas, igual que en el resto de tarjetas de contratos.</span>
 <div class="seg cm-gob"></div>
 <div class="hb cm-bars" data-source="ministerio_tot"></div>
 <span class="muted">Ministerio según la dependencia del órgano que contrata; incluye sus organismos y empresas públicas. Para Rajoy I, Rajoy II y Sánchez I, la plataforma asigna los órganos a ministerios con nombres posteriores; aquí se agrupan con la estructura de Sánchez II. Aznar y Zapatero salen en gris porque la plataforma no tiene contratos de antes de 2012.</span>
@@ -741,7 +743,7 @@ svg text{fill:currentColor}
 <section class="main">
 <div class="card org" id="cmp-contratos" data-embeddable>
 <h2>Cómo contrata cada gobierno</h2>
-<span class="muted">Importe adjudicado por el Estado a sociedades anónimas y limitadas por mes de gobierno, peso del negociado sin publicidad y cuota de las diez mayores empresas. Desde 2012.</span>
+<span class="muted">Importe adjudicado por el Estado a empresas privadas (sociedades y uniones temporales de empresas) por mes de gobierno, peso del negociado sin publicidad y cuota de las diez mayores empresas. Desde 2012.</span>
 <div class="scroll">
 <table class="cx-ct" data-source="contratos_gobierno" data-row-key="gobierno">
 <thead><tr><th data-field="gobierno">Gobierno</th><th class="n" data-field="importe_privado_mes">A privadas por mes</th><th class="n" data-field="pct_privado">% a privadas</th><th class="n" data-field="pct_nsp_privado">% sin publicidad</th><th class="n" data-field="cuota_top10">Top 10 empresas</th></tr></thead>

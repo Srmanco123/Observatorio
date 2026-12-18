@@ -236,6 +236,37 @@ svg text{fill:currentColor}
 .ob-v50 .ob-bot button{font:inherit;font-size:var(--cds-font-size-caption);background:none;border:0;color:var(--color-fg-muted);padding:8px 10px;border-radius:8px;cursor:pointer;min-height:40px}
 .ob-v50 .ob-bot button[aria-current=true]{color:var(--color-fg);font-weight:700;background:var(--cds-fill-ghost-selected,rgba(127,127,127,.15))}}
 @media (prefers-reduced-motion:reduce){.ob-v50 .ob-tile,.ob-v50 .card.fz>h2::before{transition:none}}
+
+/* v51 · más visual: nada plegado, tablas recortadas, mapa de tramas, pista de interacción */
+.ob-v50 .card.fz>h2{cursor:default}.ob-v50 .card.fz>h2::before{content:none}
+.ob-v50 .ob-main.no-toc{grid-template-columns:minmax(0,1fr)}
+.ob-v50 .ob-tap{font-family:var(--font-anthropic-sans);font-weight:400;font-size:.7rem;color:var(--color-fg-muted);border:1px solid var(--color-border-line);border-radius:999px;padding:1px 8px;margin-left:8px;white-space:nowrap;vertical-align:middle}
+.ob-v50 .ob-tap::before{content:'☝ '}
+.ob-v50 .cx-click{cursor:pointer}
+@media (hover:hover) and (pointer:fine){.ob-v50 .cx-click:hover{background:var(--cds-fill-ghost-selected,rgba(127,127,127,.12))}.ob-v50 .map-row:hover{background:var(--cds-fill-ghost-selected,rgba(127,127,127,.12))}.ob-v50 .ob-tile-l button:hover,.ob-v50 .ob-tile-h:hover{text-decoration:underline}}
+.ob-v50 .scroll.tb-clamp:not(.tb-open){max-height:23rem;overflow:auto}
+.ob-v50 .tb-more{align-self:flex-start;font:inherit;font-size:var(--cds-font-size-caption);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:5px 14px;color:inherit;cursor:pointer}
+.ob-v50 .ob-subs{padding:0 0 4px 12px}.ob-v50 .ob-subs button{padding:3px 10px}
+.ob-v50 div.ob-tile{cursor:default}
+.ob-v50 .ob-tile-h{font:inherit;font-family:var(--font-anthropic-serif);font-weight:600;font-size:1.1rem;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.ob-v50 .ob-tile-l{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:4px}
+.ob-v50 .ob-tile-l button{font:inherit;font-size:var(--cds-font-size-caption);background:none;border:1px solid var(--color-border-line);border-radius:999px;padding:2px 9px;color:inherit;cursor:pointer}
+.ob-v50 .ob-tile-map{grid-column:1/-1;background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.ob-v50 .ob-tile-map small{color:inherit;opacity:.8}
+.ob-v50 .map-wrap{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:14px;align-items:start}
+.ob-v50 .map-net{border:1px solid var(--color-border-line);border-radius:10px;overflow:hidden;background:var(--color-bg);min-width:0}
+.ob-v50 .map-net svg{display:block;cursor:grab}
+.ob-v50 .map-panel{display:flex;flex-direction:column;gap:6px;max-height:78vh;overflow:auto;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);border-radius:10px;padding:12px}
+.ob-v50 .map-panel p{margin:0}.ob-v50 .map-panel>b{margin-top:6px}
+.ob-v50 .map-ph{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.ob-v50 .map-row{font:inherit;text-align:left;background:none;border:0;border-radius:6px;padding:4px 6px;color:inherit;cursor:pointer;display:grid;grid-template-columns:10px minmax(0,1fr);gap:2px 8px;align-items:baseline;width:100%}
+.ob-v50 .map-row i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.ob-v50 .map-row small{grid-column:2}
+.ob-v50 .map-it{border-left:3px solid var(--color-border-line);padding-left:8px;display:flex;flex-direction:column;gap:3px;margin-top:4px}
+.ob-v50 .map-lg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--cds-font-size-caption)}
+.ob-v50 .btn-main{font:inherit;align-self:flex-start;background:var(--color-fg);color:var(--color-bg);border:0;border-radius:8px;padding:6px 14px;cursor:pointer}
+.ob-v50 .nd:focus-visible{outline:2px solid var(--color-fg)}
+@media (max-width:1000px){.ob-v50 .map-wrap{grid-template-columns:minmax(0,1fr)}.ob-v50 .map-panel{max-height:none}}
 </style>
 <div class="ob">
 <header id="cabecera">
@@ -596,6 +627,10 @@ svg text{fill:currentColor}
 <div class="sleg xp-leg"></div>
 <div class="hb xp-bars" data-source="casos_partido" style="min-height:160px"></div>
 <span class="muted">Cuenta casos de esta lista, no personas ni dinero, y la lista no es un censo: un partido con más años de gobierno y más territorio tendrá más filas. Úsalo como orientación, no como clasificación.</span>
+</div>
+<div class="card" id="cx-mapa" data-source="casos casos_alrededor casos_relaciones">
+<h2>Mapa de tramas</h2>
+<div class="map-b"></div>
 </div>
 <div class="card" id="cx-alr" data-source="casos_alrededor casos_relaciones">
 <h2>Quién queda fuera: alrededor de los casos</h2>

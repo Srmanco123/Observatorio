@@ -28,7 +28,10 @@ Sin color de marca: el acento es la propia tinta. El color se reserva para los d
 - 23 Migas «Sección › Página» e índice «En esta página» que sigue el scroll (≥ 1240 px) · v50
 - 75 Baldosas de portada: una pregunta por sección · v50
 - «Lo último»: seis casos con cambio más reciente, abre la ficha · v50
-- 46 Resumen arriba y detalle plegado: las dos primeras tarjetas abiertas, el resto plegadas (se pliega recortando la altura, sin ocultar, para que las gráficas midan bien) · v50
+- Todas las gráficas abiertas; solo las tablas de más de 12 filas se recortan con «Ver la tabla completa» · v51 (el plegado de tarjetas de v50 se retiró: escondía las gráficas)
+- Mapa de tramas: página propia con todos los casos e implicados, zoom, buscador y panel lateral al pulsar · v51
+- Chip «se puede pulsar» en las tarjetas interactivas · v51
+- Menú lateral con todas las páginas siempre a la vista; baldosas de portada con enlace a cada página · v51
 - Anterior / siguiente al pie de cada página · v50
 - Cabecera de página: título + una línea de entradilla · v50
 - KPI con filete superior y cifra en mono · v50
@@ -37,6 +40,7 @@ Sin color de marca: el acento es la propia tinta. El color se reserva para los d
 - Buscador global de personas, casos, empresas y medios (ya existía)
 
 ## Piezas descartadas
+- Plegar tarjetas enteras (v50): Manuel lo encontró poco visual
 - Mega-menú y dos filas de pestañas arriba (se eligió columna lateral)
 - Cambiar a un tema con color de marca (terracota, Boletín): el acento podía confundirse con un partido
 
@@ -48,3 +52,4 @@ Sin color de marca: el acento es la propia tinta. El color se reserva para los d
 
 ## Historial
 - v50 · 18/12/2026 · Reestructuración: 6 secciones por pregunta, columna lateral, portada nueva, detalle plegado, índice de página, tema tinta y papel.
+- v51 · 18/12/2026 · Más visual: gráficas abiertas, Mapa de tramas, menú desplegado, menos texto a la vista.

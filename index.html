@@ -495,7 +495,7 @@ svg text{fill:currentColor}
 <section class="main">
 <div class="card" id="congreso-grupos">
 <h2>Por grupo parlamentario</h2>
-<span class="muted">Mediana de ahorro e inversiones declarados y media de inmuebles por diputado. Composición de la XV legislatura (2023-2026); el Congreso salido de las elecciones del 29/11/2026 todavía no está incorporado.</span>
+<span class="muted">Mediana de ahorro e inversiones declarados y media de inmuebles por diputado. Diputados electos el 29/11/2026 según el escrutinio provisional publicado en prensa, a falta de la proclamación oficial en el BOE y de la constitución de la cámara el 23/12/2026; puede haber renuncias. Las declaraciones de bienes son las de la legislatura anterior y solo existen para quienes repiten: los nuevos no han declarado todavía. El sueldo se añadirá cuando se asignen los cargos.</span>
 <div class="seg cg-sel"><button type="button" data-m="mediana_activos" aria-pressed="true">Ahorro e inversiones</button><button type="button" data-m="media_propiedades" aria-pressed="false">Inmuebles</button><button type="button" data-m="mediana_rentas" aria-pressed="false">Rentas</button></div>
 <div class="hb cg-bars" data-source="congreso_grupo"></div>
 </div>
@@ -966,8 +966,9 @@ description: 'Por grupo parlamentario: diputados, mediana de ahorro e inversione
 inputs: ['congreso'],
 fn: (congreso) => d3.rollups(congreso, (v) => ({
 n: v.length,
+declaran: v.filter((d) => d.fecha_declaracion != null || d.activos_financieros != null).length,
 mediana_activos: Math.round((d3.median(v.filter((d) => d.activos_financieros != null), (d) => Number(d.activos_financieros)) || 0) * 100) / 100,
-media_propiedades: Math.round(d3.mean(v, (d) => Number(d.propiedades || 0)) * 10) / 10,
+media_propiedades: Math.round((d3.mean(v.filter((d) => d.propiedades != null), (d) => Number(d.propiedades)) || 0) * 10) / 10,
 mediana_rentas: Math.round((d3.median(v.filter((d) => d.rentas_anuales != null), (d) => Number(d.rentas_anuales)) || 0) * 100) / 100
 }), (d) => d.grupo).map(([grupo, o]) => ({grupo, ...o}))
 });
@@ -1279,7 +1280,7 @@ const met = dash.params().cg || 'mediana_activos';
 root.querySelectorAll('.cg-sel button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.m === met)));
 if (CG.status === 'ok') {
 const rows = CG.data.slice().sort((a, b) => b[met] - a[met]);
-hbars($('.cg-bars'), rows, {label: (r) => r.grupo + ' (' + r.n + ')', value: (r) => Number(r[met]), fmt: met === 'media_propiedades' ? (v) => num(v) : eur, src: 'congreso_grupo', field: met, where: (r) => 'grupo=' + encodeURIComponent(r.grupo)});
+hbars($('.cg-bars'), rows.filter((r) => r.declaran > 0), {label: (r) => r.grupo + ' (declaran ' + r.declaran + ' de ' + r.n + ')', value: (r) => Number(r[met]), fmt: met === 'media_propiedades' ? (v) => num(v) : eur, src: 'congreso_grupo', field: met, where: (r) => 'grupo=' + encodeURIComponent(r.grupo)});
 }
 if (C.status === 'ok') {
 const q = $('.cq').value.trim().toLowerCase();

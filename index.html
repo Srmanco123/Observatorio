@@ -538,6 +538,10 @@ svg text{fill:currentColor}
 <div class="hb xp-bars" data-source="casos_partido" style="min-height:160px"></div>
 <span class="muted">Cuenta casos de esta lista, no personas ni dinero, y la lista no es un censo: un partido con más años de gobierno y más territorio tendrá más filas. Úsalo como orientación, no como clasificación.</span>
 </div>
+<div class="card" id="cx-alr" data-source="casos_alrededor casos_relaciones">
+<h2>Quién queda fuera: alrededor de los casos</h2>
+<span class="muted">Personas con cargo que rodean a los condenados o investigados y que no fueron juzgadas en ese caso: superiores jerárquicos, personas nombradas en la causa sin ser acusadas (en la sentencia, un auto o un informe policial que consta en ella), quien se libró por prescripción, aforamiento o archivo, y partidos condenados como responsables. Solo lo que consta en sentencias, autos o escritos del fiscal, o en prensa que los cita. No es una acusación: no haber sido juzgado no significa haber hecho nada, y cada fila dice por qué.</span>
+<div class="alr-b"></div>
 <div class="card org" id="casos-lista">
 <h2>Casos</h2>
 <span class="muted">Estado procesal a la fecha indicada en cada fila. Los casos abiertos pueden haber cambiado desde entonces. Verde: absolución, archivo o condena anulada.</span>
@@ -1938,6 +1942,7 @@ return c;
 dash.onData(draw);
 })();
 </script>
+</div>
 <footer class="ob-pie">Observatorio del Gobierno · Datos recopilados de fuentes públicas (BOE, Congreso, CGPJ, INE, Ministerio del Interior, Plataforma de Contratación, prensa contrastada…); cada dato enlaza a su fuente. Las deducciones están marcadas y desactivadas por defecto. Si ves un error, abre una incidencia en el repositorio.</footer>
 </body>
 </html>

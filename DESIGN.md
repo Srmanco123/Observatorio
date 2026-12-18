@@ -1,0 +1,50 @@
+# DESIGN.md — Observatorio del Gobierno (v50, 18/12/2026)
+
+## Tema
+Tinta y papel · estilo «bordes visibles» · sigue el modo claro/oscuro del sistema.
+Sin color de marca: el acento es la propia tinta. El color se reserva para los datos (partidos, situación judicial, criterios).
+
+## Tokens
+- Paleta: los tokens del tipo Data del artefacto (`--color-bg`, `--color-panel`, `--color-fg`, `--color-fg-muted`, `--color-border-line`, `--color-ok/warn/bad`). `--color-accent` = `--color-fg`.
+- Colores de partido: mapa `PC` de secciones.js. No cambian con el tema.
+- Fuentes: títulos `--font-anthropic-serif` (600), texto `--font-anthropic-sans`, cifras y migas `--ob-mono` (ui-monospace) con `tabular-nums`. No se cargan fuentes externas.
+- Radios: tarjetas y baldosas 10 px; píldoras 999 px; botones del menú 8 px.
+- Movimiento: hover 180 ms ease-out; todo se para con `prefers-reduced-motion`.
+- Cortes: ≤ 860 px móvil (barra inferior + cajón); ≥ 1240 px índice de página a la derecha.
+
+## Estructura (secciones → páginas)
+- Inicio
+- Quién manda: Gobiernos · Congreso · Elecciones · Instituciones · Partidos y tránsfugas (incluye «Cambios de partido»)
+- Tu comunidad: Gobierno regional · Patrimonio de consejeros · Gobierno e instituciones
+- El dinero: Presupuesto · Contratos · Coste del Gobierno · Público y privado · Fundaciones
+- Cuentas pendientes: Casos · Quién queda fuera · Por partido y gobierno · Lo que tarda la justicia · Patrimonio declarado · Viviendas y coches · Puertas giratorias
+- Quién lo cuenta: Los medios · Quién les paga · Falsedades probadas · Pleitos con políticos
+- El país en cifras: 7 páginas
+- Fuentes y método: al pie de la columna lateral
+
+## Piezas en uso
+- 26 Columna lateral con secciones y páginas de la sección activa · v50
+- 82 Barra inferior fija en móvil; «Más» abre la columna como cajón con velo (Esc cierra) · v50
+- 23 Migas «Sección › Página» e índice «En esta página» que sigue el scroll (≥ 1240 px) · v50
+- 75 Baldosas de portada: una pregunta por sección · v50
+- «Lo último»: seis casos con cambio más reciente, abre la ficha · v50
+- 46 Resumen arriba y detalle plegado: las dos primeras tarjetas abiertas, el resto plegadas (se pliega recortando la altura, sin ocultar, para que las gráficas midan bien) · v50
+- Anterior / siguiente al pie de cada página · v50
+- Cabecera de página: título + una línea de entradilla · v50
+- KPI con filete superior y cifra en mono · v50
+- Mapa de relaciones izquierda→derecha (Pleitos) como patrón preferido de Manuel
+- Cronología 1996-2026 entera en portada («no me la acortes»)
+- Buscador global de personas, casos, empresas y medios (ya existía)
+
+## Piezas descartadas
+- Mega-menú y dos filas de pestañas arriba (se eligió columna lateral)
+- Cambiar a un tema con color de marca (terracota, Boletín): el acento podía confundirse con un partido
+
+## Reglas de esta app
+- No tocar datos ni cálculos al cambiar el aspecto. Los identificadores de página antiguos se conservan (`pid`) para que los enlaces sigan funcionando.
+- Mismo criterio para todos los partidos; presunción de inocencia; nunca datos personales; nada de expansion.com ni datosmacro.
+- Todo se publica en el artefacto y en GitHub (Srmanco123/Observatorio) después de cada cambio.
+- Comprobación: 0 errores y sin desbordamiento horizontal en todas las páginas a 1400 y 390 px, y con una comunidad seleccionada.
+
+## Historial
+- v50 · 18/12/2026 · Reestructuración: 6 secciones por pregunta, columna lateral, portada nueva, detalle plegado, índice de página, tema tinta y papel.

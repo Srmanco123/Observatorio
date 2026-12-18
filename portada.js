@@ -32,7 +32,7 @@ root.addEventListener('click', (e) => { const tr = e.target.closest('#congreso-t
 let hist = [];
 const open = (tipo, id) => { const i = hist.findIndex((h) => h.tipo === tipo && h.id === id); const wasOpen = hist.length > 0; hist = i >= 0 ? hist.slice(0, i + 1) : [...hist, {tipo, id}].slice(-6); if (!wasOpen) placeF(); ficha(); $('.pt-ficha').scrollTop = 0; };
 let lastY = 0; document.addEventListener('pointerdown', (e) => { lastY = e.pageY; }, true);
-const placeF = () => { const f = $('.pt-ficha'); const ob = root.getBoundingClientRect().top + window.scrollY; const vh = window.innerHeight || 800; let y = lastY - ob - 60; y = Math.max(8, y); f.style.top = y + 'px'; f.style.maxHeight = Math.min(vh * 0.85, 760) + 'px'; };
+const placeF = () => { const f = $('.pt-ficha'); const ob = root.getBoundingClientRect().top + window.scrollY; const vh = window.innerHeight || 800; let y = window.scrollY - ob + Math.max(12, vh * 0.05); y = Math.max(8, y); f.style.top = y + 'px'; f.style.maxHeight = Math.min(vh * 0.85, 760) + 'px'; };
 const closeF = () => { hist = []; ficha(); };
 $('.pt-modal').addEventListener('click', (e) => { if (e.target.classList.contains('pt-modal')) closeF(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && hist.length) closeF(); });
